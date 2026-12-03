@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from decimal import Decimal
-from uuid import UUID, uuid7
+from uuid import UUID, uuid4
 
 import psycopg
 from psycopg.types.json import Jsonb
@@ -78,7 +78,7 @@ class NewProduct:
 
 def new_product(command: CreateProduct, timestamp: datetime) -> NewProduct:
     return NewProduct(
-        id=uuid7(),
+        id=uuid4(),
         sku=command.sku,
         name=command.name.strip(),
         description=(command.description or "").strip() or None,
@@ -140,8 +140,8 @@ def create_products(session: Session, commands: list[CreateProduct]) -> list[New
     """Store every product in one transaction: all of them or none. There is no limit
     on the number of products.
 
-    The products share one creation time, and their UUIDv7 ids increase in request
-    order, so sorting by createdAt or id keeps the request order. The SKUs must be
+    The products share one creation time and have random UUIDv4 ids. Sorting
+    by createdAt uses id as a tiebreaker and does not preserve batch request order. The SKUs must be
     distinct; the API rejects repeated SKUs before calling this. If any SKU is already
     used, including by a soft-deleted product or by a concurrent request that committed
     first, nothing is created and DuplicateSkus lists every such SKU in request order.

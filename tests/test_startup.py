@@ -10,7 +10,7 @@ startup may proceed and can observe the application while it waits.
 import re
 import time
 from pathlib import Path
-from uuid import uuid7
+from uuid import uuid4
 
 import httpx
 import pytest
@@ -170,7 +170,7 @@ def test_upgrade_from_the_first_release_preserves_existing_products(blank_databa
     which uses a sample SKU. Startup applies the seed without touching them."""
     engine = blank_database.engine
     migrate(engine, "0001")
-    own, clash = uuid7(), uuid7()
+    own, clash = uuid4(), uuid4()
     with engine.begin() as connection:
         for product_id, sku, name in [(own, "USER-1", "Own product"), (clash, "DEMO-MOUSE-001", "My mouse")]:
             connection.execute(text("""

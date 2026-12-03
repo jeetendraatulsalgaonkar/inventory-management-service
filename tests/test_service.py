@@ -5,7 +5,7 @@ Statements are inspected structurally with SQLAlchemy's ClauseElement.compare(),
 which ignores SQL formatting and parameter naming. Only rules that must hold even
 when PostgreSQL is unavailable are checked here. For creation: every product of a
 request, however many, streamed with one COPY in one transaction, one creation time,
-ids in request order, and the translation of a unique violation into every taken
+distinct random UUIDv4 ids, and the translation of a unique violation into every taken
 SKU. For reads: the soft-delete filter, identical
 criteria for the count and the page, the id tiebreaker, and the snapshot. For soft
 deletion: all or nothing, the state each product is left in, its timestamps, and the
@@ -19,7 +19,7 @@ import time
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 from types import SimpleNamespace
-from uuid import uuid7
+from uuid import uuid4
 
 import psycopg
 import pytest
@@ -113,7 +113,7 @@ def test_create_maps_the_command_to_a_new_product(fake_session, payload):
     (product,) = create_products(fake_session, [command])
 
     assert ("commit",) in fake_session.events
-    assert product.id.version == 7
+    assert product.id.version == 4
     assert product.sku == "LAP-DELL-1"
     assert product.name == "Dell XPS"                 # trimmed
     assert product.description is None                # blank becomes null
@@ -163,20 +163,20 @@ def test_create_has_no_batch_limit(fake_session, payload, count):
     assert [event[0] for event in fake_session.events] == ["begin", "connection", "copy", "commit"]
 
 
-def test_create_gives_a_request_one_time_and_ids_in_request_order(fake_session, payload):
+def test_create_gives_a_request_one_time_and_distinct_uuid4_ids(fake_session, payload):
     products = create_products(fake_session, many_commands(payload, 5000))
-    # One creation time for the request; UUIDv7 ids then keep the request order when
-    # products are sorted by createdAt (ties broken by id) or by id.
+    # One creation time for the request; random UUIDv4 ids are distinct.
+    # Ordering within a timestamp is determined by the id tiebreaker.
     assert len({(product.created_at, product.updated_at) for product in products}) == 1
     ids = [product.id for product in products]
     assert len(set(ids)) == 5000
-    assert ids == sorted(ids)
+    assert all(product_id.version == 4 for product_id in ids)
 
 
 def test_create_gives_products_of_separate_requests_distinct_ids(fake_session, payload):
     ids = [create_products(fake_session, commands(payload, "A-1"))[0].id for _ in range(50)]
     assert len(set(ids)) == 50
-    assert ids == sorted(ids)                          # UUIDv7 sorts by creation time
+    assert all(product_id.version == 4 for product_id in ids)
 
 
 def test_create_trims_the_description(fake_session, payload):
@@ -306,24 +306,24 @@ def test_create_propagates_a_failed_sku_lookup(fake_session, payload):
 # ---------------------------------------------------------------------------
 
 def test_get_returns_the_product(fake_session):
-    product = Product(id=uuid7())
+    product = Product(id=uuid4())
     fake_session.results.append(product)
     assert get_product(fake_session, product.id) is product
 
 
 def test_get_looks_up_the_requested_id_and_excludes_deleted_products(fake_session):
-    product_id = uuid7()
+    product_id = uuid4()
     fake_session.results.append(Product(id=product_id))
     get_product(fake_session, product_id)
     (statement,) = fake_session.statements
     assert has_criterion(statement, Product.id == product_id)
-    assert not has_criterion(statement, Product.id == uuid7())
+    assert not has_criterion(statement, Product.id == uuid4())
     assert has_criterion(statement, NOT_DELETED)
 
 
 def test_get_raises_not_found_for_missing_or_deleted_products(fake_session):
     # The query excludes deleted rows, so both cases arrive as "no row".
-    product_id = uuid7()
+    product_id = uuid4()
     fake_session.results.append(None)
     with pytest.raises(ProductNotFound) as raised:
         get_product(fake_session, product_id)
@@ -340,7 +340,7 @@ def run_list(fake_session, total, rows=(), **params):
 
 
 def test_list_reads_count_and_page_from_one_snapshot(fake_session):
-    run_list(fake_session, total=1, rows=[Product(id=uuid7())])
+    run_list(fake_session, total=1, rows=[Product(id=uuid4())])
     kinds = [event[0] for event in fake_session.events]
     # One transaction holds both queries (FakeSession rejects queries outside one) ...
     assert kinds.count("begin") == 1
@@ -351,7 +351,7 @@ def test_list_reads_count_and_page_from_one_snapshot(fake_session):
 
 
 def test_list_returns_the_page_and_total(fake_session):
-    rows = [Product(id=uuid7()), Product(id=uuid7())]
+    rows = [Product(id=uuid4()), Product(id=uuid4())]
     assert run_list(fake_session, total=41, rows=rows) == ProductSlice(rows, 41)
 
 
@@ -394,7 +394,7 @@ CREATED = datetime(2025, 3, 1, 12, 0, tzinfo=UTC)
 def active_product(**changes) -> Product:
     """A stored product that is not deleted, as the locking query returns it."""
     values = dict(
-        id=uuid7(), sku="LAP-DELL-1", status="ACTIVE", created_at=CREATED,
+        id=uuid4(), sku="LAP-DELL-1", status="ACTIVE", created_at=CREATED,
         updated_at=CREATED + timedelta(days=1), deleted_at=None, version=3,
     )
     return Product(**values | changes)
@@ -427,7 +427,7 @@ def test_delete_marks_every_product_deleted_in_one_transaction(fake_session):
 
 
 def test_delete_locks_the_requested_products_that_are_not_deleted(fake_session):
-    ids = [uuid7(), uuid7()]
+    ids = [uuid4(), uuid4()]
     run_delete(fake_session, ids, [active_product(id=product_id) for product_id in ids])
     (statement,) = fake_session.statements
     assert has_criterion(statement, Product.id.in_(ids))
@@ -460,7 +460,7 @@ def test_delete_with_missing_products_changes_nothing(fake_session, found):
 
 
 def test_delete_reports_missing_ids_in_request_order(fake_session):
-    first, second, third = uuid7(), uuid7(), uuid7()
+    first, second, third = uuid4(), uuid4(), uuid4()
     with pytest.raises(ProductsNotFound) as raised:
         run_delete(fake_session, [third, first, second], [active_product(id=first)])
     assert raised.value.product_ids == [third, second]

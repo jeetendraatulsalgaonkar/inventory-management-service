@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from threading import Barrier
 import time
-from uuid import UUID, uuid7
+from uuid import UUID, uuid4
 
 import httpx
 import pytest
@@ -122,18 +122,19 @@ def test_batch_is_created_atomically_in_request_order(database, client, payload)
             "SELECT id, sku, created_at, updated_at, status, version, xmin::text AS tx "
             "FROM products WHERE sku LIKE 'BATCH-%' ORDER BY id"
         )).all()
-    # Stored in one transaction, with one creation time, and ids in request order.
-    assert [row.sku for row in rows] == ["BATCH-C", "BATCH-A", "BATCH-B"]
-    assert [str(row.id) for row in rows] == [item["id"] for item in created]
+    # Stored in one transaction, with one creation time and distinct random ids.
+    assert {row.sku for row in rows} == {"BATCH-C", "BATCH-A", "BATCH-B"}
+    assert {row.sku: str(row.id) for row in rows} == {item["sku"]: item["id"] for item in created}
+    assert all(row.id.version == 4 for row in rows)
     assert len({row.tx for row in rows}) == 1
     assert len({(row.created_at, row.updated_at) for row in rows}) == 1
     assert {(row.status, row.version) for row in rows} == {("ACTIVE", 0)}
     # Every product reads back exactly as the create response showed it ...
     for item in created:
         assert client.get(f"{PRODUCTS}/{item['id']}").json(parse_float=Decimal) == item
-    # ... and sorting by createdAt (ties broken by id) keeps the request order.
+    # ... and sorting by createdAt breaks timestamp ties by random id.
     listed = client.get(PRODUCTS, params={"search": "batch", "sort": "createdAt"}).json(parse_float=Decimal)
-    assert listed["items"] == created
+    assert listed["items"] == sorted(created, key=lambda item: UUID(item["id"]))
 
 
 @pytest.mark.parametrize("taken", ["seeded", "soft-deleted"])
@@ -245,7 +246,7 @@ def test_ten_thousand_products_are_created_in_one_request(database, client, payl
         listed = client.get(PRODUCTS, params={"search": "BULK-", "sort": "createdAt", "size": 100, "page": page})
         body = listed.json(parse_float=Decimal)
         assert body["totalItems"] == 10_000
-        assert body["items"] == created[(page - 1) * 100:page * 100]      # request order
+        assert body["items"] == sorted(created, key=lambda item: UUID(item["id"]))[(page - 1) * 100:page * 100]
 
 
 def test_a_large_request_with_one_taken_sku_creates_nothing(database, client, payload):
@@ -929,7 +930,7 @@ def test_delete_is_all_or_nothing(database, client, absent):
         assert delete_ids(client, [keyboard]).status_code == 204
         gone = keyboard
     else:
-        gone = uuid7()
+        gone = uuid4()
     before = rows_by_id(engine)
 
     response = delete_ids(client, [laptop, gone, mouse])

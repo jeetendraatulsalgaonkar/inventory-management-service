@@ -1,10 +1,10 @@
 # Inventory Management Service
 
-Inventory Management Service is a product catalog API built with Python 3.14, FastAPI, Pydantic v2, SQLAlchemy 2.0, PostgreSQL 18, and Alembic. It implements **Create Products** (one or more per request), **Get Product by ID**, **List Products** with search, filters, sorting, and pagination, and **Soft-delete Products**. Python 3.14 supplies the standard-library UUIDv7 generator. The schema uses no PostgreSQL 17/18-specific features; the full test suite also passes on PostgreSQL 16.
+Inventory Management Service is a product catalog API built with Python 3.12 or newer, FastAPI, Pydantic v2, SQLAlchemy 2.0, PostgreSQL 18, and Alembic. It implements **Create Products** (one or more per request), **Get Product by ID**, **List Products** with search, filters, sorting, and pagination, and **Soft-delete Products**. New products use the standard-library UUIDv4 generator. Existing UUIDv7 identifiers remain valid; no database migration is needed. The schema uses no PostgreSQL 17/18-specific features; the full test suite also passes on PostgreSQL 16.
 
 ## Run Python directly on Windows
 
-Install Python 3.14 and PostgreSQL 18, and start the local PostgreSQL service. Using `psql` or pgAdmin as a PostgreSQL administrator, create a development role and an empty database once:
+Install Python 3.12 or newer and PostgreSQL 18, and start the local PostgreSQL service. Using `psql` or pgAdmin as a PostgreSQL administrator, create a development role and an empty database once:
 
 ```sql
 CREATE ROLE inventra LOGIN PASSWORD 'inventra_dev';
@@ -14,7 +14,7 @@ CREATE DATABASE inventra OWNER inventra;
 These credentials are for local development. From the project root, run the following PowerShell commands, adjusting `DATABASE_URL` if your local credentials or port differ:
 
 ```powershell
-py -3.14 -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 $env:DATABASE_URL = 'postgresql+psycopg://inventra:inventra_dev@127.0.0.1:5432/inventra?connect_timeout=5'
 .\.venv\Scripts\python.exe -m uvicorn inventory_management_service.main:app --reload
@@ -22,11 +22,11 @@ $env:DATABASE_URL = 'postgresql+psycopg://inventra:inventra_dev@127.0.0.1:5432/i
 
 Open [Swagger UI](http://localhost:8000/docs) to try requests, [ReDoc](http://localhost:8000/redoc) for the API reference, or [OpenAPI JSON](http://localhost:8000/openapi.json) to import into an API client. Stop the server with Ctrl+C. Set `DATABASE_URL` again whenever starting from a new terminal.
 
-On macOS or Linux use `python3.14 -m venv .venv`, `.venv/bin/python`, and `export DATABASE_URL=...` (see the next section for a complete walkthrough). Run migrations from the project root. Revision `0001` is an Alembic baseline for an empty database. Existing Flyway-managed Inventra databases require a separate adoption plan. The baseline downgrade drops the products table and is intended for disposable databases.
+On macOS or Linux use `python3.12 -m venv .venv`, `.venv/bin/python`, and `export DATABASE_URL=...` (see the next section for a complete walkthrough). Run migrations from the project root. Revision `0001` is an Alembic baseline for an empty database. Existing Flyway-managed Inventra databases require a separate adoption plan. The baseline downgrade drops the products table and is intended for disposable databases.
 
 ## Run on Linux without Docker or root (PostgreSQL 16)
 
-These commands create a throwaway PostgreSQL cluster owned by your user under `/tmp/inventra-pg`, so they need neither Docker nor `sudo`. They were used to verify this project with Python 3.14 and PostgreSQL 16 on Ubuntu 24.04. Adjust `PG_BIN` if `pg_config --bindir` reports a different directory, and pick another port if 5432 is taken.
+These commands create a throwaway PostgreSQL cluster owned by your user under `/tmp/inventra-pg`, so they need neither Docker nor `sudo`. The original walkthrough was verified with Python 3.14 and PostgreSQL 16 on Ubuntu 24.04; the commands below target Python 3.12. Adjust `PG_BIN` if `pg_config --bindir` reports a different directory, and pick another port if 5432 is taken.
 
 ```bash
 # One-time: PostgreSQL cluster, development database, and dedicated test database/role.
@@ -45,7 +45,7 @@ psql -h 127.0.0.1 -U postgres -d inventra_test -v ON_ERROR_STOP=1 -f tests/init-
 unset PGPASSWORD
 
 # One-time: Python environment (from the project root).
-python3.14 -m venv .venv
+python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 
 # Verify: database-independent unit tests, then the full verification against PostgreSQL.
@@ -117,9 +117,9 @@ curl -s -X POST http://localhost:8000/api/v1/products -H 'Content-Type: applicat
   -d '[{"sku":"lap-dell-2","name":"Dell XPS 13","category":"ELECTRONICS","price":{"amount":1199.5,"currency":"EUR"},"unitOfMeasure":"PIECE","attributes":{}}]'
 ```
 
-The request is atomic: the products are stored in one transaction, so either every product is created or none is, however many there are. They share one `createdAt`, and their UUIDv7 ids increase in request order, so sorting by `createdAt` or `id` keeps the request order. See [Large requests](#large-requests) for how large requests are processed and how long they take.
+The request is atomic: the products are stored in one transaction, so either every product is created or none is, however many there are. They share one `createdAt`, and their UUIDv4 ids are random. Chronological sorting uses `createdAt`, with `id` as a deterministic tiebreaker; products from the same batch share a timestamp and are not guaranteed to appear in request order. See [Large requests](#large-requests) for how large requests are processed and how long they take.
 
-- **201 Created** returns a JSON array of the created products, in request order. Each has a UUIDv7 `id`, canonical `sku`, `status: ACTIVE`, UTC `createdAt` and `updatedAt`, and optimistic-locking `version: 0`. Read a product at `/api/v1/products/{id}` ([Get a product](#get-a-product)). The response has no `Location` header, because a request can create several resources.
+- **201 Created** returns a JSON array of the created products, in request order. Each has a UUIDv4 `id`, canonical `sku`, `status: ACTIVE`, UTC `createdAt` and `updatedAt`, and optimistic-locking `version: 0`. Read a product at `/api/v1/products/{id}` ([Get a product](#get-a-product)). The response has no `Location` header, because a request can create several resources.
 - **400 Bad Request**: nothing was created. The `detail` names the cause:
 
   | Request | `type` | `detail` |

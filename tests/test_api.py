@@ -14,7 +14,7 @@ import logging
 from datetime import UTC, datetime, timedelta, timezone
 from decimal import Decimal
 from types import SimpleNamespace
-from uuid import UUID, uuid7
+from uuid import UUID, uuid4
 
 import psycopg
 import pytest
@@ -60,7 +60,7 @@ def stored_product(**changes) -> Product:
     """A fully populated product, as the services return it."""
     created = datetime(2025, 3, 1, 12, 0, 0, 123456, tzinfo=UTC)
     values = dict(
-        id=uuid7(), sku="LAP-DELL-1", name="Dell XPS", description=None, category="ELECTRONICS",
+        id=uuid4(), sku="LAP-DELL-1", name="Dell XPS", description=None, category="ELECTRONICS",
         price_amount=Decimal("1499.9900"), price_currency="EUR", unit_of_measure="PIECE",
         attributes={"brand": "Dell"}, status="ACTIVE", created_at=created, updated_at=created,
         deleted_at=None, version=0,
@@ -226,8 +226,8 @@ def test_create_normalizes_input_end_to_end(client, payload, fake_session):
     first, second = response.json(parse_float=Decimal)
     assert [item["id"] for item in (first, second)] == [str(row[0]) for row in fake_session.copied]
     assert [event[0] for event in fake_session.events] == ["begin", "connection", "copy", "commit"]
-    assert UUID(first["id"]).version == 7
-    assert UUID(first["id"]) < UUID(second["id"])                              # request order
+    assert UUID(first["id"]).version == UUID(second["id"]).version == 4
+    assert UUID(first["id"]) != UUID(second["id"])
     assert "location" not in response.headers
     assert first["sku"] == "LAP-DELL-1"
     assert first["name"] == "Dell XPS"
@@ -755,7 +755,7 @@ def test_get_product_preserves_text_and_attributes(client, services):
 
 
 def test_get_product_not_found(client, services):
-    product_id = uuid7()
+    product_id = uuid4()
     services.get.error = ProductNotFound(product_id)
     response = client.get(f"{PRODUCTS}/{product_id}")
     assert assert_problem(response, 404, "product-not-found") == {
@@ -923,7 +923,7 @@ def test_delete_returns_no_content(client, services):
 
 
 def test_delete_accepts_uuid_spellings(client, services):
-    ids = [uuid7() for _ in range(4)]
+    ids = [uuid4() for _ in range(4)]
     spellings = [str(ids[0]).upper(), ids[1].hex, "{" + str(ids[2]) + "}", "urn:uuid:" + str(ids[3])]
     assert delete_ids(client, spellings).status_code == 204
     assert services.delete.calls == [ids]
@@ -931,7 +931,7 @@ def test_delete_accepts_uuid_spellings(client, services):
 
 @pytest.mark.parametrize("count", [1, 2, MAX_DELETE_BATCH])
 def test_delete_accepts_one_to_the_maximum_number_of_ids(client, services, count):
-    ids = [uuid7() for _ in range(count)]
+    ids = [uuid4() for _ in range(count)]
     assert delete_ids(client, [str(product_id) for product_id in ids]).status_code == 204
     assert services.delete.calls == [ids]
 
@@ -1018,14 +1018,14 @@ def test_delete_reports_every_invalid_id(client, services):
 
 
 def test_delete_reports_invalid_ids_in_index_order(client, services):
-    ids = [str(uuid7()) for _ in range(12)]
+    ids = [str(uuid4()) for _ in range(12)]
     ids[10], ids[2] = "x", "y"
     body = assert_problem(delete_ids(client, ids), 400, "validation-error")
     assert error_fields(body) == ["productIds.2", "productIds.10"]     # numeric, not textual, order
 
 
 def test_delete_rejects_more_than_the_maximum_number_of_ids(client, services):
-    ids = [str(uuid7()) for _ in range(MAX_DELETE_BATCH + 1)]
+    ids = [str(uuid4()) for _ in range(MAX_DELETE_BATCH + 1)]
     body = assert_problem(delete_ids(client, ids), 400, "validation-error")
     assert body["errors"] == [{
         "field": "productIds",
@@ -1062,7 +1062,7 @@ def test_delete_rejects_non_json_media_types(client, services, content_type):
 
 
 def test_delete_not_found_lists_every_missing_id(client, services):
-    missing = [uuid7(), uuid7()]
+    missing = [uuid4(), uuid4()]
     services.delete.error = ProductsNotFound(missing)
     response = delete_ids(client, [SEEDED_ID, *map(str, missing)])
     assert assert_problem(response, 404, "products-not-found") == {
@@ -1096,7 +1096,7 @@ def test_delete_marks_products_deleted_end_to_end(client, fake_session):
 
 
 def test_delete_with_a_missing_product_changes_nothing_end_to_end(client, fake_session):
-    present, missing = stored_product(), uuid7()
+    present, missing = stored_product(), uuid4()
     fake_session.results.append([present])      # the lookup finds only one of the two
     app.dependency_overrides[get_session] = lambda: fake_session
     body = assert_problem(delete_ids(client, [str(missing), str(present.id)]), 404, "products-not-found")
