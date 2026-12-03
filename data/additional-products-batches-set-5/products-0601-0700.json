@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0601",
+    "name": "Graphite Snack Container - Standard",
+    "description": "Standard snack container in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 20.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0602",
+    "name": "Cream Snack Container - Standard",
+    "description": "Standard snack container in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 21.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0603",
+    "name": "Ocean Blue Snack Container - Standard",
+    "description": "Standard snack container in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 22.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0604",
+    "name": "Forest Green Snack Container - Standard",
+    "description": "Standard snack container in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 23.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0605",
+    "name": "Stone Snack Container - Standard",
+    "description": "Standard snack container in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 24.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0606",
+    "name": "Terracotta Snack Container - Standard",
+    "description": "Standard snack container in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 25.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0607",
+    "name": "Sky Blue Snack Container - Standard",
+    "description": "Standard snack container in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 25.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0608",
+    "name": "Camel Snack Container - Standard",
+    "description": "Standard snack container in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 26.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0609",
+    "name": "Mustard Snack Container - Standard",
+    "description": "Standard snack container in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 27.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0610",
+    "name": "Plum Snack Container - Standard",
+    "description": "Standard snack container in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 28.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0611",
+    "name": "Graphite Snack Container - Deluxe",
+    "description": "Deluxe snack container in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 29.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0612",
+    "name": "Cream Snack Container - Deluxe",
+    "description": "Deluxe snack container in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 30.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0613",
+    "name": "Ocean Blue Snack Container - Deluxe",
+    "description": "Deluxe snack container in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 31.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0614",
+    "name": "Forest Green Snack Container - Deluxe",
+    "description": "Deluxe snack container in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 31.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0615",
+    "name": "Stone Snack Container - Deluxe",
+    "description": "Deluxe snack container in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 32.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0616",
+    "name": "Terracotta Snack Container - Deluxe",
+    "description": "Deluxe snack container in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 33.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0617",
+    "name": "Sky Blue Snack Container - Deluxe",
+    "description": "Deluxe snack container in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 34.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0618",
+    "name": "Camel Snack Container - Deluxe",
+    "description": "Deluxe snack container in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 35.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0619",
+    "name": "Mustard Snack Container - Deluxe",
+    "description": "Deluxe snack container in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 36.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0620",
+    "name": "Plum Snack Container - Deluxe",
+    "description": "Deluxe snack container in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 37.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0621",
+    "name": "Graphite Bread Bag - Standard",
+    "description": "Standard bread bag in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 23.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0622",
+    "name": "Cream Bread Bag - Standard",
+    "description": "Standard bread bag in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 24.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0623",
+    "name": "Ocean Blue Bread Bag - Standard",
+    "description": "Standard bread bag in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 25.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0624",
+    "name": "Forest Green Bread Bag - Standard",
+    "description": "Standard bread bag in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 26.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0625",
+    "name": "Stone Bread Bag - Standard",
+    "description": "Standard bread bag in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 27.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0626",
+    "name": "Terracotta Bread Bag - Standard",
+    "description": "Standard bread bag in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 27.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0627",
+    "name": "Sky Blue Bread Bag - Standard",
+    "description": "Standard bread bag in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 28.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0628",
+    "name": "Camel Bread Bag - Standard",
+    "description": "Standard bread bag in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 29.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0629",
+    "name": "Mustard Bread Bag - Standard",
+    "description": "Standard bread bag in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 30.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0630",
+    "name": "Plum Bread Bag - Standard",
+    "description": "Standard bread bag in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 31.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0631",
+    "name": "Graphite Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 32.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0632",
+    "name": "Cream Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 32.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0633",
+    "name": "Ocean Blue Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 33.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0634",
+    "name": "Forest Green Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 34.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0635",
+    "name": "Stone Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 35.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0636",
+    "name": "Terracotta Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 36.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0637",
+    "name": "Sky Blue Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 37.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0638",
+    "name": "Camel Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 38.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0639",
+    "name": "Mustard Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 38.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0640",
+    "name": "Plum Bread Bag - Deluxe",
+    "description": "Deluxe bread bag in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 39.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0641",
+    "name": "Graphite Spice Jar Set - Standard",
+    "description": "Standard spice jar set in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 26.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0642",
+    "name": "Cream Spice Jar Set - Standard",
+    "description": "Standard spice jar set in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 27.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0643",
+    "name": "Ocean Blue Spice Jar Set - Standard",
+    "description": "Standard spice jar set in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 28.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0644",
+    "name": "Forest Green Spice Jar Set - Standard",
+    "description": "Standard spice jar set in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 28.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0645",
+    "name": "Stone Spice Jar Set - Standard",
+    "description": "Standard spice jar set in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 29.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0646",
+    "name": "Terracotta Spice Jar Set - Standard",
+    "description": "Standard spice jar set in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 30.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0647",
+    "name": "Sky Blue Spice Jar Set - Standard",
+    "description": "Standard spice jar set in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 31.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0648",
+    "name": "Camel Spice Jar Set - Standard",
+    "description": "Standard spice jar set in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 32.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0649",
+    "name": "Mustard Spice Jar Set - Standard",
+    "description": "Standard spice jar set in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 33.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0650",
+    "name": "Plum Spice Jar Set - Standard",
+    "description": "Standard spice jar set in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 34.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0651",
+    "name": "Graphite Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 34.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0652",
+    "name": "Cream Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 35.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0653",
+    "name": "Ocean Blue Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 36.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0654",
+    "name": "Forest Green Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 37.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0655",
+    "name": "Stone Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 38.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0656",
+    "name": "Terracotta Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 39.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0657",
+    "name": "Sky Blue Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 39.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0658",
+    "name": "Camel Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 40.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0659",
+    "name": "Mustard Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 41.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0660",
+    "name": "Plum Spice Jar Set - Deluxe",
+    "description": "Deluxe spice jar set in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 42.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0661",
+    "name": "Graphite Food Clip Set - Standard",
+    "description": "Standard food clip set in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 29.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0662",
+    "name": "Cream Food Clip Set - Standard",
+    "description": "Standard food clip set in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 29.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0663",
+    "name": "Ocean Blue Food Clip Set - Standard",
+    "description": "Standard food clip set in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 30.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0664",
+    "name": "Forest Green Food Clip Set - Standard",
+    "description": "Standard food clip set in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 31.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0665",
+    "name": "Stone Food Clip Set - Standard",
+    "description": "Standard food clip set in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 32.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0666",
+    "name": "Terracotta Food Clip Set - Standard",
+    "description": "Standard food clip set in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 33.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0667",
+    "name": "Sky Blue Food Clip Set - Standard",
+    "description": "Standard food clip set in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 34.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0668",
+    "name": "Camel Food Clip Set - Standard",
+    "description": "Standard food clip set in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 35.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0669",
+    "name": "Mustard Food Clip Set - Standard",
+    "description": "Standard food clip set in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 35.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0670",
+    "name": "Plum Food Clip Set - Standard",
+    "description": "Standard food clip set in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 36.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0671",
+    "name": "Graphite Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 37.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0672",
+    "name": "Cream Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 38.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0673",
+    "name": "Ocean Blue Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 39.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0674",
+    "name": "Forest Green Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 40.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0675",
+    "name": "Stone Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 41.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0676",
+    "name": "Terracotta Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 41.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0677",
+    "name": "Sky Blue Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 42.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0678",
+    "name": "Camel Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 43.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0679",
+    "name": "Mustard Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 44.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0680",
+    "name": "Plum Food Clip Set - Deluxe",
+    "description": "Deluxe food clip set in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 45.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0681",
+    "name": "Graphite Produce Bag - Standard",
+    "description": "Standard produce bag in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 31.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0682",
+    "name": "Cream Produce Bag - Standard",
+    "description": "Standard produce bag in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 32.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0683",
+    "name": "Ocean Blue Produce Bag - Standard",
+    "description": "Standard produce bag in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 33.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0684",
+    "name": "Forest Green Produce Bag - Standard",
+    "description": "Standard produce bag in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 34.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0685",
+    "name": "Stone Produce Bag - Standard",
+    "description": "Standard produce bag in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 35.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0686",
+    "name": "Terracotta Produce Bag - Standard",
+    "description": "Standard produce bag in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 36.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0687",
+    "name": "Sky Blue Produce Bag - Standard",
+    "description": "Standard produce bag in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 36.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0688",
+    "name": "Camel Produce Bag - Standard",
+    "description": "Standard produce bag in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 37.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0689",
+    "name": "Mustard Produce Bag - Standard",
+    "description": "Standard produce bag in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 38.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0690",
+    "name": "Plum Produce Bag - Standard",
+    "description": "Standard produce bag in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 39.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0691",
+    "name": "Graphite Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in graphite for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 40.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0692",
+    "name": "Cream Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in cream for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 41.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0693",
+    "name": "Ocean Blue Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in ocean blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 42.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0694",
+    "name": "Forest Green Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in forest green for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 42.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0695",
+    "name": "Stone Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in stone for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 43.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0696",
+    "name": "Terracotta Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in terracotta for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 44.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0697",
+    "name": "Sky Blue Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in sky blue for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 45.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0698",
+    "name": "Camel Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in camel for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 46.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0699",
+    "name": "Mustard Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in mustard for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 47.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0700",
+    "name": "Plum Produce Bag - Deluxe",
+    "description": "Deluxe produce bag in plum for everyday use.",
+    "category": "Food Storage",
+    "price": {
+      "amount": 48.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]

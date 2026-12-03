@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-E9E047544C93-0901",
+    "name": "Black Gift Bag - Standard",
+    "description": "Standard gift bag in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 27.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0902",
+    "name": "Ivory Gift Bag - Standard",
+    "description": "Standard gift bag in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 28.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0903",
+    "name": "Navy Gift Bag - Standard",
+    "description": "Standard gift bag in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 29.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0904",
+    "name": "Olive Gift Bag - Standard",
+    "description": "Standard gift bag in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 30.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0905",
+    "name": "Slate Gift Bag - Standard",
+    "description": "Standard gift bag in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 31.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0906",
+    "name": "Coral Gift Bag - Standard",
+    "description": "Standard gift bag in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 32.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0907",
+    "name": "Sky Blue Gift Bag - Standard",
+    "description": "Standard gift bag in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 33.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0908",
+    "name": "Tan Gift Bag - Standard",
+    "description": "Standard gift bag in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 34.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0909",
+    "name": "Amber Gift Bag - Standard",
+    "description": "Standard gift bag in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 35.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0910",
+    "name": "Violet Gift Bag - Standard",
+    "description": "Standard gift bag in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 36.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0911",
+    "name": "Black Gift Bag - Premium",
+    "description": "Premium gift bag in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 37.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0912",
+    "name": "Ivory Gift Bag - Premium",
+    "description": "Premium gift bag in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 38.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0913",
+    "name": "Navy Gift Bag - Premium",
+    "description": "Premium gift bag in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 40.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0914",
+    "name": "Olive Gift Bag - Premium",
+    "description": "Premium gift bag in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 41.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0915",
+    "name": "Slate Gift Bag - Premium",
+    "description": "Premium gift bag in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 42.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0916",
+    "name": "Coral Gift Bag - Premium",
+    "description": "Premium gift bag in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 43.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0917",
+    "name": "Sky Blue Gift Bag - Premium",
+    "description": "Premium gift bag in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 44.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0918",
+    "name": "Tan Gift Bag - Premium",
+    "description": "Premium gift bag in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 45.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0919",
+    "name": "Amber Gift Bag - Premium",
+    "description": "Premium gift bag in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 46.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0920",
+    "name": "Violet Gift Bag - Premium",
+    "description": "Premium gift bag in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 47.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0921",
+    "name": "Black Ribbon Set - Standard",
+    "description": "Standard ribbon set in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 30.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0922",
+    "name": "Ivory Ribbon Set - Standard",
+    "description": "Standard ribbon set in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 31.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0923",
+    "name": "Navy Ribbon Set - Standard",
+    "description": "Standard ribbon set in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 32.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0924",
+    "name": "Olive Ribbon Set - Standard",
+    "description": "Standard ribbon set in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 33.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0925",
+    "name": "Slate Ribbon Set - Standard",
+    "description": "Standard ribbon set in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 34.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0926",
+    "name": "Coral Ribbon Set - Standard",
+    "description": "Standard ribbon set in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 35.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0927",
+    "name": "Sky Blue Ribbon Set - Standard",
+    "description": "Standard ribbon set in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 36.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0928",
+    "name": "Tan Ribbon Set - Standard",
+    "description": "Standard ribbon set in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 37.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0929",
+    "name": "Amber Ribbon Set - Standard",
+    "description": "Standard ribbon set in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 38.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0930",
+    "name": "Violet Ribbon Set - Standard",
+    "description": "Standard ribbon set in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 39.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0931",
+    "name": "Black Ribbon Set - Premium",
+    "description": "Premium ribbon set in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 40.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0932",
+    "name": "Ivory Ribbon Set - Premium",
+    "description": "Premium ribbon set in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 41.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0933",
+    "name": "Navy Ribbon Set - Premium",
+    "description": "Premium ribbon set in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 42.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0934",
+    "name": "Olive Ribbon Set - Premium",
+    "description": "Premium ribbon set in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 44.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0935",
+    "name": "Slate Ribbon Set - Premium",
+    "description": "Premium ribbon set in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 45.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0936",
+    "name": "Coral Ribbon Set - Premium",
+    "description": "Premium ribbon set in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 46.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0937",
+    "name": "Sky Blue Ribbon Set - Premium",
+    "description": "Premium ribbon set in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 47.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0938",
+    "name": "Tan Ribbon Set - Premium",
+    "description": "Premium ribbon set in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 48.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0939",
+    "name": "Amber Ribbon Set - Premium",
+    "description": "Premium ribbon set in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 49.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0940",
+    "name": "Violet Ribbon Set - Premium",
+    "description": "Premium ribbon set in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 50.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0941",
+    "name": "Black Gift Box - Standard",
+    "description": "Standard gift box in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 33.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0942",
+    "name": "Ivory Gift Box - Standard",
+    "description": "Standard gift box in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 34.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0943",
+    "name": "Navy Gift Box - Standard",
+    "description": "Standard gift box in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 35.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0944",
+    "name": "Olive Gift Box - Standard",
+    "description": "Standard gift box in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 36.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0945",
+    "name": "Slate Gift Box - Standard",
+    "description": "Standard gift box in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 37.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0946",
+    "name": "Coral Gift Box - Standard",
+    "description": "Standard gift box in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 38.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0947",
+    "name": "Sky Blue Gift Box - Standard",
+    "description": "Standard gift box in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 39.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0948",
+    "name": "Tan Gift Box - Standard",
+    "description": "Standard gift box in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 40.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0949",
+    "name": "Amber Gift Box - Standard",
+    "description": "Standard gift box in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 41.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0950",
+    "name": "Violet Gift Box - Standard",
+    "description": "Standard gift box in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 42.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0951",
+    "name": "Black Gift Box - Premium",
+    "description": "Premium gift box in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 43.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0952",
+    "name": "Ivory Gift Box - Premium",
+    "description": "Premium gift box in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 44.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0953",
+    "name": "Navy Gift Box - Premium",
+    "description": "Premium gift box in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 45.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0954",
+    "name": "Olive Gift Box - Premium",
+    "description": "Premium gift box in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 46.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0955",
+    "name": "Slate Gift Box - Premium",
+    "description": "Premium gift box in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 48.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0956",
+    "name": "Coral Gift Box - Premium",
+    "description": "Premium gift box in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 49.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0957",
+    "name": "Sky Blue Gift Box - Premium",
+    "description": "Premium gift box in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 50.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0958",
+    "name": "Tan Gift Box - Premium",
+    "description": "Premium gift box in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 51.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0959",
+    "name": "Amber Gift Box - Premium",
+    "description": "Premium gift box in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 52.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0960",
+    "name": "Violet Gift Box - Premium",
+    "description": "Premium gift box in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 53.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0961",
+    "name": "Black Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 36.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0962",
+    "name": "Ivory Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 37.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0963",
+    "name": "Navy Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 38.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0964",
+    "name": "Olive Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 39.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0965",
+    "name": "Slate Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 40.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0966",
+    "name": "Coral Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 41.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0967",
+    "name": "Sky Blue Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 42.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0968",
+    "name": "Tan Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 43.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0969",
+    "name": "Amber Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 44.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0970",
+    "name": "Violet Wrapping Paper Pack - Standard",
+    "description": "Standard wrapping paper pack in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 45.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0971",
+    "name": "Black Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 46.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0972",
+    "name": "Ivory Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 47.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0973",
+    "name": "Navy Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 48.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0974",
+    "name": "Olive Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 49.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0975",
+    "name": "Slate Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 50.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0976",
+    "name": "Coral Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 52.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0977",
+    "name": "Sky Blue Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 53.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0978",
+    "name": "Tan Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 54.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0979",
+    "name": "Amber Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 55.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0980",
+    "name": "Violet Wrapping Paper Pack - Premium",
+    "description": "Premium wrapping paper pack in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 56.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0981",
+    "name": "Black Gift Tag Set - Standard",
+    "description": "Standard gift tag set in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 39.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0982",
+    "name": "Ivory Gift Tag Set - Standard",
+    "description": "Standard gift tag set in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 40.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0983",
+    "name": "Navy Gift Tag Set - Standard",
+    "description": "Standard gift tag set in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 41.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0984",
+    "name": "Olive Gift Tag Set - Standard",
+    "description": "Standard gift tag set in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 42.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0985",
+    "name": "Slate Gift Tag Set - Standard",
+    "description": "Standard gift tag set in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 43.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0986",
+    "name": "Coral Gift Tag Set - Standard",
+    "description": "Standard gift tag set in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 44.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0987",
+    "name": "Sky Blue Gift Tag Set - Standard",
+    "description": "Standard gift tag set in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 45.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0988",
+    "name": "Tan Gift Tag Set - Standard",
+    "description": "Standard gift tag set in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 46.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0989",
+    "name": "Amber Gift Tag Set - Standard",
+    "description": "Standard gift tag set in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 47.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0990",
+    "name": "Violet Gift Tag Set - Standard",
+    "description": "Standard gift tag set in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 48.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0991",
+    "name": "Black Gift Tag Set - Premium",
+    "description": "Premium gift tag set in black for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 49.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0992",
+    "name": "Ivory Gift Tag Set - Premium",
+    "description": "Premium gift tag set in ivory for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 50.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0993",
+    "name": "Navy Gift Tag Set - Premium",
+    "description": "Premium gift tag set in navy for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 51.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0994",
+    "name": "Olive Gift Tag Set - Premium",
+    "description": "Premium gift tag set in olive for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 52.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0995",
+    "name": "Slate Gift Tag Set - Premium",
+    "description": "Premium gift tag set in slate for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 53.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0996",
+    "name": "Coral Gift Tag Set - Premium",
+    "description": "Premium gift tag set in coral for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 54.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0997",
+    "name": "Sky Blue Gift Tag Set - Premium",
+    "description": "Premium gift tag set in sky blue for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 56.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0998",
+    "name": "Tan Gift Tag Set - Premium",
+    "description": "Premium gift tag set in tan for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 57.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0999",
+    "name": "Amber Gift Tag Set - Premium",
+    "description": "Premium gift tag set in amber for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 58.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-1000",
+    "name": "Violet Gift Tag Set - Premium",
+    "description": "Premium gift tag set in violet for everyday use.",
+    "category": "Gift Packaging",
+    "price": {
+      "amount": 59.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  }
+]

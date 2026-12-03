@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0201",
+    "name": "Black Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 14.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0202",
+    "name": "Ivory Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 15.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0203",
+    "name": "Navy Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 16.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0204",
+    "name": "Olive Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 17.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0205",
+    "name": "Slate Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 18.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0206",
+    "name": "Coral Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 19.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0207",
+    "name": "Sky Blue Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 20.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0208",
+    "name": "Tan Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 21.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0209",
+    "name": "Amber Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 22.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0210",
+    "name": "Violet Picnic Basket - Standard - Series 4",
+    "description": "Standard picnic basket in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0211",
+    "name": "Black Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0212",
+    "name": "Ivory Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0213",
+    "name": "Navy Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0214",
+    "name": "Olive Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0215",
+    "name": "Slate Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0216",
+    "name": "Coral Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0217",
+    "name": "Sky Blue Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0218",
+    "name": "Tan Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0219",
+    "name": "Amber Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0220",
+    "name": "Violet Picnic Basket - Premium - Series 4",
+    "description": "Premium picnic basket in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0221",
+    "name": "Black Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 17.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0222",
+    "name": "Ivory Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 18.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0223",
+    "name": "Navy Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 19.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0224",
+    "name": "Olive Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 20.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0225",
+    "name": "Slate Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 21.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0226",
+    "name": "Coral Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 22.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0227",
+    "name": "Sky Blue Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0228",
+    "name": "Tan Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0229",
+    "name": "Amber Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 25.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0230",
+    "name": "Violet Outdoor Cushion - Standard - Series 4",
+    "description": "Standard outdoor cushion in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0231",
+    "name": "Black Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0232",
+    "name": "Ivory Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0233",
+    "name": "Navy Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0234",
+    "name": "Olive Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0235",
+    "name": "Slate Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0236",
+    "name": "Coral Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0237",
+    "name": "Sky Blue Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0238",
+    "name": "Tan Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0239",
+    "name": "Amber Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0240",
+    "name": "Violet Outdoor Cushion - Premium - Series 4",
+    "description": "Premium outdoor cushion in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 37.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0241",
+    "name": "Black Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 20.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0242",
+    "name": "Ivory Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 21.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0243",
+    "name": "Navy Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 22.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0244",
+    "name": "Olive Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0245",
+    "name": "Slate Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0246",
+    "name": "Coral Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 25.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0247",
+    "name": "Sky Blue Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0248",
+    "name": "Tan Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0249",
+    "name": "Amber Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0250",
+    "name": "Violet Patio Lantern - Standard - Series 4",
+    "description": "Standard patio lantern in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0251",
+    "name": "Black Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0252",
+    "name": "Ivory Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0253",
+    "name": "Navy Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0254",
+    "name": "Olive Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0255",
+    "name": "Slate Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0256",
+    "name": "Coral Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0257",
+    "name": "Sky Blue Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 37.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0258",
+    "name": "Tan Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 38.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0259",
+    "name": "Amber Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 39.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0260",
+    "name": "Violet Patio Lantern - Premium - Series 4",
+    "description": "Premium patio lantern in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 40.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0261",
+    "name": "Black Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0262",
+    "name": "Ivory Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0263",
+    "name": "Navy Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 25.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0264",
+    "name": "Olive Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0265",
+    "name": "Slate Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0266",
+    "name": "Coral Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0267",
+    "name": "Sky Blue Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0268",
+    "name": "Tan Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0269",
+    "name": "Amber Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0270",
+    "name": "Violet Planter Stand - Standard - Series 4",
+    "description": "Standard planter stand in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0271",
+    "name": "Black Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0272",
+    "name": "Ivory Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0273",
+    "name": "Navy Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0274",
+    "name": "Olive Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0275",
+    "name": "Slate Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 38.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0276",
+    "name": "Coral Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 39.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0277",
+    "name": "Sky Blue Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 40.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0278",
+    "name": "Tan Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 41.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0279",
+    "name": "Amber Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 42.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0280",
+    "name": "Violet Planter Stand - Premium - Series 4",
+    "description": "Premium planter stand in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 43.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0281",
+    "name": "Black Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0282",
+    "name": "Ivory Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0283",
+    "name": "Navy Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0284",
+    "name": "Olive Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0285",
+    "name": "Slate Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0286",
+    "name": "Coral Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0287",
+    "name": "Sky Blue Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0288",
+    "name": "Tan Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0289",
+    "name": "Amber Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0290",
+    "name": "Violet Garden Kneeling Pad - Standard - Series 4",
+    "description": "Standard garden kneeling pad in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0291",
+    "name": "Black Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0292",
+    "name": "Ivory Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 37.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0293",
+    "name": "Navy Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 38.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0294",
+    "name": "Olive Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 39.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0295",
+    "name": "Slate Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 40.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0296",
+    "name": "Coral Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 42.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0297",
+    "name": "Sky Blue Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 43.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0298",
+    "name": "Tan Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 44.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0299",
+    "name": "Amber Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 45.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0300",
+    "name": "Violet Garden Kneeling Pad - Premium - Series 4",
+    "description": "Premium garden kneeling pad in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 46.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

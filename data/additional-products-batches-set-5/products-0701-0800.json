@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0701",
+    "name": "Graphite Brush Holder - Standard",
+    "description": "Standard brush holder in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 22.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0702",
+    "name": "Cream Brush Holder - Standard",
+    "description": "Standard brush holder in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 23.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0703",
+    "name": "Ocean Blue Brush Holder - Standard",
+    "description": "Standard brush holder in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 24.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0704",
+    "name": "Forest Green Brush Holder - Standard",
+    "description": "Standard brush holder in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 25.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0705",
+    "name": "Stone Brush Holder - Standard",
+    "description": "Standard brush holder in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 26.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0706",
+    "name": "Terracotta Brush Holder - Standard",
+    "description": "Standard brush holder in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 27.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0707",
+    "name": "Sky Blue Brush Holder - Standard",
+    "description": "Standard brush holder in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 27.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0708",
+    "name": "Camel Brush Holder - Standard",
+    "description": "Standard brush holder in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 28.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0709",
+    "name": "Mustard Brush Holder - Standard",
+    "description": "Standard brush holder in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 29.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0710",
+    "name": "Plum Brush Holder - Standard",
+    "description": "Standard brush holder in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 30.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0711",
+    "name": "Graphite Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 31.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0712",
+    "name": "Cream Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 32.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0713",
+    "name": "Ocean Blue Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 33.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0714",
+    "name": "Forest Green Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 33.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0715",
+    "name": "Stone Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 34.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0716",
+    "name": "Terracotta Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 35.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0717",
+    "name": "Sky Blue Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 36.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0718",
+    "name": "Camel Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 37.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0719",
+    "name": "Mustard Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 38.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0720",
+    "name": "Plum Brush Holder - Deluxe",
+    "description": "Deluxe brush holder in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 38.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0721",
+    "name": "Graphite Yarn Basket - Standard",
+    "description": "Standard yarn basket in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 25.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0722",
+    "name": "Cream Yarn Basket - Standard",
+    "description": "Standard yarn basket in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 26.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0723",
+    "name": "Ocean Blue Yarn Basket - Standard",
+    "description": "Standard yarn basket in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 27.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0724",
+    "name": "Forest Green Yarn Basket - Standard",
+    "description": "Standard yarn basket in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 28.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0725",
+    "name": "Stone Yarn Basket - Standard",
+    "description": "Standard yarn basket in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 28.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0726",
+    "name": "Terracotta Yarn Basket - Standard",
+    "description": "Standard yarn basket in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 29.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0727",
+    "name": "Sky Blue Yarn Basket - Standard",
+    "description": "Standard yarn basket in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 30.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0728",
+    "name": "Camel Yarn Basket - Standard",
+    "description": "Standard yarn basket in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 31.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0729",
+    "name": "Mustard Yarn Basket - Standard",
+    "description": "Standard yarn basket in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 32.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0730",
+    "name": "Plum Yarn Basket - Standard",
+    "description": "Standard yarn basket in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 33.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0731",
+    "name": "Graphite Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 34.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0732",
+    "name": "Cream Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 34.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0733",
+    "name": "Ocean Blue Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 35.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0734",
+    "name": "Forest Green Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 36.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0735",
+    "name": "Stone Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 37.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0736",
+    "name": "Terracotta Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 38.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0737",
+    "name": "Sky Blue Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 39.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0738",
+    "name": "Camel Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 40.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0739",
+    "name": "Mustard Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 40.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0740",
+    "name": "Plum Yarn Basket - Deluxe",
+    "description": "Deluxe yarn basket in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 41.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0741",
+    "name": "Graphite Craft Supply Case - Standard",
+    "description": "Standard craft supply case in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 28.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0742",
+    "name": "Cream Craft Supply Case - Standard",
+    "description": "Standard craft supply case in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 29.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0743",
+    "name": "Ocean Blue Craft Supply Case - Standard",
+    "description": "Standard craft supply case in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 30.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0744",
+    "name": "Forest Green Craft Supply Case - Standard",
+    "description": "Standard craft supply case in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 30.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0745",
+    "name": "Stone Craft Supply Case - Standard",
+    "description": "Standard craft supply case in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 31.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0746",
+    "name": "Terracotta Craft Supply Case - Standard",
+    "description": "Standard craft supply case in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 32.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0747",
+    "name": "Sky Blue Craft Supply Case - Standard",
+    "description": "Standard craft supply case in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 33.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0748",
+    "name": "Camel Craft Supply Case - Standard",
+    "description": "Standard craft supply case in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 34.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0749",
+    "name": "Mustard Craft Supply Case - Standard",
+    "description": "Standard craft supply case in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 35.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0750",
+    "name": "Plum Craft Supply Case - Standard",
+    "description": "Standard craft supply case in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 35.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0751",
+    "name": "Graphite Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 36.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0752",
+    "name": "Cream Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 37.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0753",
+    "name": "Ocean Blue Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 38.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0754",
+    "name": "Forest Green Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 39.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0755",
+    "name": "Stone Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 40.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0756",
+    "name": "Terracotta Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 41.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0757",
+    "name": "Sky Blue Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 41.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0758",
+    "name": "Camel Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 42.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0759",
+    "name": "Mustard Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 43.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0760",
+    "name": "Plum Craft Supply Case - Deluxe",
+    "description": "Deluxe craft supply case in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 44.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0761",
+    "name": "Graphite Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 31.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0762",
+    "name": "Cream Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 31.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0763",
+    "name": "Ocean Blue Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 32.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0764",
+    "name": "Forest Green Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 33.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0765",
+    "name": "Stone Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 34.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0766",
+    "name": "Terracotta Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 35.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0767",
+    "name": "Sky Blue Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 36.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0768",
+    "name": "Camel Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 37.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0769",
+    "name": "Mustard Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 37.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0770",
+    "name": "Plum Ribbon Organizer - Standard",
+    "description": "Standard ribbon organizer in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 38.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0771",
+    "name": "Graphite Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 39.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0772",
+    "name": "Cream Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 40.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0773",
+    "name": "Ocean Blue Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 41.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0774",
+    "name": "Forest Green Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 42.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0775",
+    "name": "Stone Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 42.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0776",
+    "name": "Terracotta Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 43.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0777",
+    "name": "Sky Blue Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 44.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0778",
+    "name": "Camel Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 45.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0779",
+    "name": "Mustard Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 46.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0780",
+    "name": "Plum Ribbon Organizer - Deluxe",
+    "description": "Deluxe ribbon organizer in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 47.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0781",
+    "name": "Graphite Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 33.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0782",
+    "name": "Cream Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 34.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0783",
+    "name": "Ocean Blue Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 35.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0784",
+    "name": "Forest Green Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 36.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0785",
+    "name": "Stone Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 37.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0786",
+    "name": "Terracotta Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 38.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0787",
+    "name": "Sky Blue Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 38.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0788",
+    "name": "Camel Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 39.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0789",
+    "name": "Mustard Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 40.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0790",
+    "name": "Plum Paper Storage Folder - Standard",
+    "description": "Standard paper storage folder in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 41.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0791",
+    "name": "Graphite Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in graphite for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 42.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0792",
+    "name": "Cream Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in cream for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 43.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0793",
+    "name": "Ocean Blue Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in ocean blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 44.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0794",
+    "name": "Forest Green Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in forest green for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 44.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0795",
+    "name": "Stone Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in stone for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 45.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0796",
+    "name": "Terracotta Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in terracotta for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 46.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0797",
+    "name": "Sky Blue Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in sky blue for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 47.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0798",
+    "name": "Camel Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in camel for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 48.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0799",
+    "name": "Mustard Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in mustard for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 49.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0800",
+    "name": "Plum Paper Storage Folder - Deluxe",
+    "description": "Deluxe paper storage folder in plum for everyday use.",
+    "category": "Craft Organization",
+    "price": {
+      "amount": 49.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]

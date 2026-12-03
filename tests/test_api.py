@@ -3,33 +3,43 @@
 The session dependency is replaced, and the service functions are stubbed where
 main.py looks them up. These tests pin down status codes, headers, the product
 representation, validation rules, and problem documents for Create Products (a JSON
-array of products, created atomically), Get Product by ID, List Products, and
-Soft-delete Products. The service logic is unit
-tested in test_service.py, and test_postgres.py runs the whole stack against PostgreSQL.
+array of products, each created or rejected on its own), Get Product by ID, List
+Products, and Soft-delete Products. The service logic is unit tested in
+test_service.py, and test_postgres.py runs the whole stack against PostgreSQL.
 """
 
 import asyncio
 import json
 import logging
+import re
+import time
 from datetime import UTC, datetime, timedelta, timezone
 from decimal import Decimal
 from types import SimpleNamespace
 from uuid import UUID, uuid4
 
-import psycopg
 import pytest
 from fastapi.testclient import TestClient
+from pydantic import ValidationError
 
 from inventory_management_service.db import get_session
-from inventory_management_service.main import MAX_LISTED_ERRORS, PRODUCTS, app, product_json
+from inventory_management_service.main import PRODUCTS, app, product_json
 from inventory_management_service.models import Product
 from inventory_management_service.schemas import (
     MAX_DELETE_BATCH,
+    CreateProduct,
+    CreateProductsResult,
     ProductSort,
     SortDirection,
     Unit,
 )
-from inventory_management_service.service import DuplicateSkus, ProductNotFound, ProductsNotFound, ProductSlice
+from inventory_management_service.service import (
+    COPY_COLUMNS,
+    CreatedProducts,
+    ProductNotFound,
+    ProductsNotFound,
+    ProductSlice,
+)
 
 PROBLEM_MEDIA = "application/problem+json"
 SEEDED_ID = "01a1b052-ec7c-76db-a862-e0da4baa5110"
@@ -90,7 +100,7 @@ class ServiceStub:
 def services(monkeypatch):
     """Stub the four product services with realistic default results."""
     stubs = SimpleNamespace(
-        create=ServiceStub(lambda commands: [stored_product(sku=command.sku) for command in commands]),
+        create=ServiceStub(lambda commands: CreatedProducts([stored_product(sku=command.sku) for command in commands], [])),
         get=ServiceStub(lambda product_id: stored_product(id=product_id)),
         list=ServiceStub(ProductSlice([], 0)),
         delete=ServiceStub(None),
@@ -132,47 +142,73 @@ NUMBER_LEXEMES = {"parse_int": Number, "parse_float": Number}
 
 
 # ---------------------------------------------------------------------------
-# Create Products: success
+# Create Products: helpers
 # ---------------------------------------------------------------------------
+
+# Every create outcome has exactly these members: the 201 body, and the members
+# that the 400 and 409 problem documents add.
+OUTCOME_FIELDS = {"createdCount", "rejectedCount", "createdProducts", "rejectedProducts", "processingTime"}
+PROCESSING_TIME = re.compile(r"[0-9]+\.[0-9]{2} seconds|[0-9]+ minutes?, [0-9]+ seconds?")
+PROBLEM_FIELDS = {"type", "title", "status", "detail", "instance"}
+
 
 def post_products(client, *products):
     """POST the given product documents as the JSON array that the endpoint expects."""
     return client.post(PRODUCTS, json=list(products))
 
 
-def test_create_returns_created_products_in_request_order(client, payload, services):
-    products = [stored_product(sku="LAP-DELL-1"), stored_product(sku="BOX-1", price_amount=Decimal("0.5000"))]
-    services.create.result = products
-    response = post_products(client, payload, payload | {"sku": "box-1"})
-    assert response.status_code == 201, response.text
-    assert response.headers["content-type"] == "application/json"
-    # Several products are created, so no single Location applies; each item has its id.
+def service_taking(*taken):
+    """A create service for which the given canonical SKUs are already used."""
+    def create(commands):
+        return CreatedProducts(
+            created=[stored_product(sku=command.sku) for command in commands if command.sku not in taken],
+            taken=[command.sku for command in commands if command.sku in taken],
+        )
+    return create
+
+
+def assert_outcome(response, status, created, rejected):
+    """Assert the status and the outcome members, and return the body.
+
+    ``created`` and ``rejected`` list the SKUs expected in createdProducts and rejectedProducts.
+    """
+    assert response.status_code == status, response.text
+    body = response.json()
+    if status == 201:
+        assert response.headers["content-type"] == "application/json"
+        assert set(body) == OUTCOME_FIELDS
+    else:
+        assert response.headers["content-type"] == PROBLEM_MEDIA
+        assert set(body) == OUTCOME_FIELDS | PROBLEM_FIELDS
     assert "location" not in response.headers
-    data = response.json(parse_float=Decimal)
-    assert isinstance(data, list)
-    assert [item["id"] for item in data] == [str(product.id) for product in products]
-    assert data[0] == {
-        "id": str(products[0].id),
-        "sku": "LAP-DELL-1",
-        "name": "Dell XPS",
-        "description": None,
-        "category": "ELECTRONICS",
-        "price": {"amount": Decimal("1499.99"), "currency": "EUR"},
-        "unitOfMeasure": "PIECE",
-        "attributes": {"brand": "Dell"},
-        "status": "ACTIVE",
-        "createdAt": "2025-03-01T12:00:00.123456Z",
-        "updatedAt": "2025-03-01T12:00:00.123456Z",
-        "version": 0,
-    }
-    assert (data[1]["sku"], data[1]["price"]["amount"]) == ("BOX-1", Decimal("0.5"))
+    assert body["createdProducts"] == list(created)
+    assert body["rejectedProducts"] == list(rejected)
+    assert (body["createdCount"], body["rejectedCount"]) == (len(created), len(rejected))
+    assert PROCESSING_TIME.fullmatch(body["processingTime"]), body["processingTime"]
+    # The documented schema describes every outcome.
+    CreateProductsResult.model_validate(body)
+    return body
 
 
-def test_create_of_one_product_is_an_array_of_one(client, payload, services):
-    response = post_products(client, payload)
-    assert response.status_code == 201, response.text
-    (item,) = response.json()
-    assert set(item) == PRODUCT_FIELDS
+# ---------------------------------------------------------------------------
+# Create Products: every product created (201)
+# ---------------------------------------------------------------------------
+
+def test_create_returns_the_outcome(client, payload, services):
+    response = post_products(client, payload, payload | {"sku": "box-1"})
+    body = assert_outcome(response, 201, ["LAP-DELL-1", "BOX-1"], [])
+    assert list(body) == ["createdCount", "rejectedCount", "createdProducts", "rejectedProducts", "processingTime"]
+    assert (body["createdCount"], body["rejectedCount"]) == (2, 0)
+
+
+def test_create_reports_the_skus_the_service_created(client, payload, services):
+    # The SKUs come from the stored products, in their order.
+    services.create.result = CreatedProducts([stored_product(sku="LAP-DELL-1"), stored_product(sku="BOX-1")], [])
+    assert_outcome(post_products(client, payload, payload | {"sku": "box-1"}), 201, ["LAP-DELL-1", "BOX-1"], [])
+
+
+def test_create_of_one_product(client, payload, services):
+    assert_outcome(post_products(client, payload), 201, ["LAP-DELL-1"], [])
     assert len(services.create.calls) == 1 and len(services.create.calls[0]) == 1
 
 
@@ -192,11 +228,10 @@ def test_create_passes_canonical_commands_to_service_in_order(client, payload, s
 
 @pytest.mark.parametrize("count", [1, 2, 100, 101, 10_000])
 def test_create_accepts_any_number_of_products(client, payload, services, count):
-    response = post_products(client, *(payload | {"sku": f"SKU-{n}"} for n in range(count)))
-    assert response.status_code == 201, response.text
-    assert [item["sku"] for item in response.json()] == [f"SKU-{n}" for n in range(count)]
+    skus = [f"SKU-{n}" for n in range(count)]
+    assert_outcome(post_products(client, *(payload | {"sku": sku} for sku in skus)), 201, skus, [])
     (commands,) = services.create.calls                 # one service call for the whole request
-    assert [command.sku for command in commands] == [f"SKU-{n}" for n in range(count)]
+    assert [command.sku for command in commands] == skus
 
 
 def test_create_validates_off_the_event_loop(client, payload, services, monkeypatch):
@@ -218,26 +253,22 @@ def test_create_validates_off_the_event_loop(client, payload, services, monkeypa
     assert loops == [None]
 
 
-def test_create_normalizes_input_end_to_end(client, payload, fake_session):
-    """Run the real create service on a fake session: request to response, no stubs."""
+def test_create_stores_normalized_input_end_to_end(client, payload, fake_session):
+    """Run the real create service on a fake session: request to stored rows, no stubs."""
     app.dependency_overrides[get_session] = lambda: fake_session
     response = post_products(client, payload, payload | {"sku": "lap-dell-2", "description": " 13-inch "})
-    assert response.status_code == 201, response.text
-    first, second = response.json(parse_float=Decimal)
-    assert [item["id"] for item in (first, second)] == [str(row[0]) for row in fake_session.copied]
-    assert [event[0] for event in fake_session.events] == ["begin", "connection", "copy", "commit"]
-    assert UUID(first["id"]).version == UUID(second["id"]).version == 4
-    assert UUID(first["id"]) != UUID(second["id"])
-    assert "location" not in response.headers
-    assert first["sku"] == "LAP-DELL-1"
-    assert first["name"] == "Dell XPS"
-    assert first["description"] is None
-    assert first["category"] == "ELECTRONICS"
-    assert first["price"] == {"amount": Decimal("999999999999999.9999"), "currency": "EUR"}
+    assert_outcome(response, 201, ["LAP-DELL-1", "LAP-DELL-2"], [])
+    assert [event[0] for event in fake_session.events] == [
+        "begin", "connection", "execute", "copy-types", "copy", "execute", "commit",   # one transaction
+    ]
+    first, second = (dict(zip(COPY_COLUMNS, row)) for row in fake_session.copied)
+    assert first["id"].version == second["id"].version == 4
+    assert first["id"] != second["id"]
+    assert (first["name"], first["description"], first["category"]) == ("Dell XPS", None, "ELECTRONICS")
+    assert first["price_amount"] == Decimal("999999999999999.9999")
     assert (first["status"], first["version"]) == ("ACTIVE", 0)
-    assert first["createdAt"] == first["updatedAt"] == second["createdAt"]     # one time per request
-    assert first["createdAt"].endswith("Z")
-    assert (second["sku"], second["description"]) == ("LAP-DELL-2", "13-inch")
+    assert first["created_at"] == first["updated_at"] == second["created_at"]  # one time per request
+    assert second["description"] == "13-inch"
 
 
 @pytest.mark.parametrize("content_type", [
@@ -255,7 +286,7 @@ def test_create_accepts_json_media_types(client, payload, services, content_type
     {"sku": "a.b_c-d"},
     {"sku": "9LIVES"},
     {"name": "n" * 255},
-    {"name": "Käse 🧀"},
+    {"name": "KÃ¤se ðŸ§€"},
     {"description": None},
     {"description": "d" * 2000},
     {"category": "c" * 100},
@@ -269,12 +300,13 @@ def test_create_accepts_json_media_types(client, payload, services, content_type
     {"attributes": {}},
     {"attributes": {str(n): "" for n in range(50)}},
     {"attributes": {"k" * 64: "v" * 255}},
-    {"attributes": {"origin": "Zürich"}},
+    {"attributes": {"origin": "ZÃ¼rich"}},
 ], ids=lambda changes: json.dumps(changes, ensure_ascii=False)[:40])
 def test_create_accepts_boundary_values(client, payload, services, changes):
     response = post_products(client, payload | changes)
     assert response.status_code == 201, response.text
-    assert len(services.create.calls) == 1
+    assert response.json()["rejectedProducts"] == []
+    assert len(services.create.calls[0]) == 1
 
 
 def test_create_description_is_optional(client, payload, services):
@@ -290,7 +322,204 @@ def test_create_accepts_every_unit_of_measure(client, payload, services, unit):
 
 
 # ---------------------------------------------------------------------------
-# Create Products: missing, null, empty, or non-array body
+# Create Products: processing time
+# ---------------------------------------------------------------------------
+
+def test_processing_time_covers_the_work_of_the_request(client, payload, services, processing_seconds):
+    # A service that takes 300 ms: the reported time includes it and cannot exceed what
+    # the client measured around the whole request (beyond rounding to hundredths).
+    def slow(commands):
+        time.sleep(0.3)
+        return CreatedProducts([stored_product(sku=command.sku) for command in commands], [])
+
+    services.create.result = slow
+    started = time.perf_counter()
+    body = assert_outcome(post_products(client, payload), 201, ["LAP-DELL-1"], [])
+    measured = time.perf_counter() - started
+    assert 0.3 <= processing_seconds(body["processingTime"]) <= measured + 0.005
+
+
+def test_processing_time_includes_validation(client, payload, services, monkeypatch, processing_seconds):
+    from inventory_management_service import main
+    original = main.validate_products
+
+    def slow_validation(body):
+        time.sleep(0.2)
+        return original(body)
+
+    monkeypatch.setattr(main, "validate_products", slow_validation)
+    assert processing_seconds(post_products(client, payload).json()["processingTime"]) >= 0.2
+
+
+def use_clock(monkeypatch, *readings):
+    """Make the processing clock return exactly these readings, in order."""
+    from inventory_management_service import main
+    remaining = iter(readings)
+    monkeypatch.setattr(main, "clock", lambda: next(remaining))
+
+
+@pytest.mark.parametrize(("elapsed", "expected"), [
+    (0.0, "0.00 seconds"),
+    (0.004, "0.00 seconds"),
+    (0.006, "0.01 seconds"),
+    (1.234, "1.23 seconds"),
+    (12.466, "12.47 seconds"),
+    (59.99, "59.99 seconds"),
+    (59.994, "59.99 seconds"),
+    (59.996, "1 minute, 0 seconds"),     # rounded first: never "60.00 seconds"
+    (60.0, "1 minute, 0 seconds"),
+    (61.4, "1 minute, 1 second"),        # singular units
+    (62.0, "1 minute, 2 seconds"),
+    (119.6, "2 minutes, 0 seconds"),
+    (121.0, "2 minutes, 1 second"),
+    (125.7, "2 minutes, 6 seconds"),
+    (3599.4, "59 minutes, 59 seconds"),
+    (3661.2, "61 minutes, 1 second"),    # minutes keep counting past an hour
+])
+def test_processing_time_is_in_seconds_then_minutes_and_seconds(
+        client, payload, services, monkeypatch, processing_seconds, elapsed, expected):
+    use_clock(monkeypatch, 1000.0, 1000.0 + elapsed)
+    body = assert_outcome(post_products(client, payload), 201, ["LAP-DELL-1"], [])
+    assert body["processingTime"] == expected
+    assert abs(processing_seconds(expected) - elapsed) <= (0.005 if elapsed < 59.995 else 0.5)
+
+
+@pytest.mark.parametrize(("taken", "status"), [((), 201), (("LAP-DELL-1",), 409), (None, 400)], ids=["201", "409", "400"])
+def test_every_outcome_reports_the_processing_time(client, payload, services, monkeypatch, taken, status):
+    services.create.result = service_taking(*(taken or ()))
+    use_clock(monkeypatch, 0.0, 75.2)
+    response = post_products(client, payload if taken is not None else {})
+    assert response.status_code == status, response.text
+    assert response.json()["processingTime"] == "1 minute, 15 seconds"
+
+
+def test_the_clock_is_read_when_the_body_is_received_and_when_the_response_is_built(
+        client, payload, services, monkeypatch):
+    # Exactly two readings; a third would fail with StopIteration (a 500).
+    use_clock(monkeypatch, 5.0, 7.5)
+    assert post_products(client, payload).json()["processingTime"] == "2.50 seconds"
+
+
+def test_rejected_request_bodies_do_not_report_an_outcome(client, services):
+    # A body that is not an array of products is rejected as a whole, before any processing.
+    for raw in ("", "null", "[]", "{}"):
+        assert set(post_raw(client, raw).json()) == PROBLEM_FIELDS
+
+
+# ---------------------------------------------------------------------------
+# Create Products: some products rejected, the others created (201)
+# ---------------------------------------------------------------------------
+
+def test_create_with_taken_skus_creates_the_others(client, payload, services):
+    services.create.result = service_taking("B-2", "D-4")
+    response = post_products(client, *(payload | {"sku": sku} for sku in ["A-1", "b-2", "C-3", " d-4 "]))
+    assert_outcome(response, 201, ["A-1", "C-3"], ["B-2", "D-4"])
+
+
+def test_create_with_invalid_products_creates_the_valid_ones(client, payload, services):
+    products = [
+        payload | {"sku": "A-1"},
+        payload | {"sku": "b-2", "price": {"amount": "-1", "currency": "EUR"}},
+        payload | {"sku": "C-3"},
+    ]
+    assert_outcome(post_products(client, *products), 201, ["A-1", "C-3"], ["B-2"])
+    # Invalid products never reach the service.
+    assert [command.sku for command in services.create.calls[0]] == ["A-1", "C-3"]
+
+
+def test_create_with_repeated_skus_creates_the_first(client, payload, services):
+    skus = ["A-1", "a-1", "B-2", " A-1 ", "b-2"]
+    assert_outcome(post_products(client, *(payload | {"sku": sku} for sku in skus)), 201,
+                   ["A-1", "B-2"], ["A-1", "A-1", "B-2"])
+    # SKUs are compared after trimming and uppercasing; the service gets each SKU once.
+    assert [command.sku for command in services.create.calls[0]] == ["A-1", "B-2"]
+
+
+def test_an_invalid_product_does_not_claim_its_sku(client, payload, services):
+    # The first product with the SKU is invalid, so the second, valid one is created.
+    assert_outcome(post_products(client, payload | {"sku": "A-1", "name": " "}, payload | {"sku": "a-1", "name": "Valid"}),
+                   201, ["A-1"], ["A-1"])
+    assert [command.name for command in services.create.calls[0]] == ["Valid"]
+
+
+def test_one_created_product_among_many_rejections_is_enough_for_201(client, payload, services):
+    services.create.result = service_taking(*(f"SKU-{n}" for n in range(1, 500)))
+    products = [payload | {"sku": f"SKU-{n}"} for n in range(500)] + [{"sku": f"BAD-{n}"} for n in range(500)]
+    body = assert_outcome(post_products(client, *products), 201, ["SKU-0"], [
+        *(f"SKU-{n}" for n in range(1, 500)), *(f"BAD-{n}" for n in range(500)),
+    ])
+    assert (body["createdCount"], body["rejectedCount"]) == (1, 999)
+
+
+def test_every_kind_of_rejection_is_listed_in_request_order(client, payload, services):
+    services.create.result = service_taking("TAKEN-1")
+    products = [
+        payload | {"sku": "taken-1"},                    # 0: taken by a stored product
+        None,                                           # 1: not an object
+        payload | {"sku": "new-1"},                     # 2: created
+        payload | {"sku": "NEW-1"},                     # 3: repeats product 2
+        payload | {"sku": "bad sku"},                   # 4: invalid SKU
+        payload | {"sku": "new-2", "unitOfMeasure": 1}, # 5: invalid type
+        payload | {"sku": "new-3"},                     # 6: created
+    ]
+    assert_outcome(post_products(client, *products), 201, ["NEW-1", "NEW-3"],
+                   ["TAKEN-1", None, "NEW-1", "bad sku", "NEW-2"])
+
+
+def test_partial_creation_end_to_end(client, payload, fake_session):
+    """The real service on a fake session in which one SKU is already stored."""
+    fake_session.stored_skus.add("B-2")
+    app.dependency_overrides[get_session] = lambda: fake_session
+    products = [payload | {"sku": sku} for sku in ("A-1", "b-2", "C-3")] + [payload | {"sku": "D-4", "name": ""}]
+    assert_outcome(post_products(client, *products), 201, ["A-1", "C-3"], ["B-2", "D-4"])
+    # Only the created products were stored.
+    assert [row[1] for row in fake_session.copied] == ["A-1", "C-3"]
+
+
+# ---------------------------------------------------------------------------
+# Create Products: no product created (409 or 400)
+# ---------------------------------------------------------------------------
+
+def test_create_with_every_sku_taken_is_a_conflict(client, payload, services):
+    services.create.result = service_taking("A-1", "B-2")
+    response = post_products(client, payload | {"sku": "a-1"}, payload | {"sku": "B-2"}, payload | {"sku": "b-2"})
+    body = assert_outcome(response, 409, [], ["A-1", "B-2", "B-2"])
+    assert {key: body[key] for key in PROBLEM_FIELDS} == {
+        "type": "urn:inventra:problem:duplicate-sku",
+        "title": "Duplicate SKU",
+        "status": 409,
+        "detail": "No product was created: 3 product(s) have a SKU that is already used.",
+        "instance": PRODUCTS,
+    }
+
+
+def test_create_with_taken_and_invalid_products_only_is_a_conflict(client, payload, services):
+    services.create.result = service_taking("A-1")
+    body = assert_outcome(post_products(client, payload | {"sku": "A-1"}, {"sku": "B-2"}), 409, [], ["A-1", "B-2"])
+    assert body["detail"] == "No product was created: 1 product(s) have a SKU that is already used and 1 product(s) are invalid."
+
+
+def test_create_with_every_product_invalid_is_a_bad_request(client, payload, services):
+    body = assert_outcome(post_products(client, payload | {"name": " "}, 42), 400, [], ["LAP-DELL-1", None])
+    assert {key: body[key] for key in PROBLEM_FIELDS} == {
+        "type": "urn:inventra:problem:validation-error",
+        "title": "Validation failed",
+        "status": 400,
+        "detail": "No product was created: all 2 product(s) are invalid.",
+        "instance": PRODUCTS,
+    }
+    assert services.create.calls == [[]]               # nothing to store
+
+
+def test_create_conflict_end_to_end_stores_nothing(client, payload, fake_session):
+    fake_session.stored_skus |= {"A-1", "B-2"}
+    app.dependency_overrides[get_session] = lambda: fake_session
+    assert_outcome(post_products(client, payload | {"sku": "a-1"}, payload | {"sku": "b-2"}), 409, [], ["A-1", "B-2"])
+    assert fake_session.copied == []
+
+
+# ---------------------------------------------------------------------------
+# Create Products: missing, null, empty, or non-array body (400)
 # ---------------------------------------------------------------------------
 
 EXPECTED_BODY = "Send a JSON array of at least 1 product."
@@ -306,7 +535,7 @@ def test_create_rejects_a_missing_body(client, services, raw, content_type):
     assert body["title"] == "Malformed request body"
     assert body["detail"] == f"The request body is missing. {EXPECTED_BODY}"
     assert body["instance"] == PRODUCTS
-    assert "errors" not in body
+    assert set(body) == PROBLEM_FIELDS
     assert services.create.calls == []
 
 
@@ -322,7 +551,7 @@ def test_create_rejects_an_empty_list(client, services, raw):
     body = assert_problem(post_raw(client, raw), 400, "validation-error")
     assert body["title"] == "Validation failed"
     assert body["detail"] == f"The product list is empty. {EXPECTED_BODY}"
-    assert "errors" not in body
+    assert set(body) == PROBLEM_FIELDS
     assert services.create.calls == []
 
 
@@ -369,97 +598,29 @@ def test_create_rejects_invalid_json(client, services, raw):
 
 
 # ---------------------------------------------------------------------------
-# Create Products: large rejections and repeated SKUs
+# Create Products: invalid products
+#
+# The response lists only the SKU of an invalid product. Each rule is checked twice:
+# the API rejects the product (a request with only that product gets a 400), and the
+# validation error names the field that breaks the rule.
 # ---------------------------------------------------------------------------
 
-def test_create_lists_at_most_the_first_errors_of_a_large_request(client, services):
-    # Every element is invalid. The response stays small, lists the first errors in
-    # index order, and counts all of them.
-    count = 50_000
-    body = assert_problem(post_raw(client, "[" + ",".join(["null"] * count) + "]"), 400, "malformed-request")
-    assert len(body["errors"]) == MAX_LISTED_ERRORS
-    assert error_fields(body) == [str(index) for index in range(MAX_LISTED_ERRORS)]
-    assert body["detail"] == (
-        f"The request contains {count} invalid field(s) in {count} product(s). "
-        f"The first {MAX_LISTED_ERRORS} are listed. No product was created."
-    )
-    assert services.create.calls == []
+def assert_invalid(client, services, product, field):
+    response = post_products(client, product)
+    body = assert_problem(response, 400, "validation-error")
+    assert (body["createdCount"], body["rejectedCount"]) == (0, 1)
+    assert services.create.calls == [[]]               # nothing reached the service
+    with pytest.raises(ValidationError) as raised:
+        CreateProduct.model_validate(product)
+    fields = [".".join(map(str, error["loc"])) for error in raised.value.errors()]
+    assert any(name.startswith(field) for name in fields), fields
 
 
-@pytest.mark.parametrize(("count", "listed"), [(MAX_LISTED_ERRORS, True), (MAX_LISTED_ERRORS + 1, False)])
-def test_create_lists_every_error_up_to_the_limit(client, payload, services, count, listed):
-    products = [payload | {"sku": f"SKU-{n}", "name": " "} for n in range(count)]
-    body = assert_problem(post_products(client, *products), 400, "validation-error")
-    assert len(body["errors"]) == min(count, MAX_LISTED_ERRORS)
-    assert ("are listed" not in body["detail"]) is listed
-    assert body["detail"].startswith(f"The request contains {count} invalid field(s) in {count} product(s).")
-
-
-def test_create_reports_a_bad_product_at_the_end_of_a_large_request(client, payload, services):
-    products = [payload | {"sku": f"SKU-{n}"} for n in range(20_000)]
-    products[-1] = products[-1] | {"price": {"amount": "-1", "currency": "EUR"}}
-    body = assert_problem(post_products(client, *products), 400, "validation-error")
-    assert error_fields(body) == ["19999.price.amount"]
-    assert services.create.calls == []
-
-
-def test_create_finds_repeated_skus_far_apart_in_a_large_request(client, payload, services):
-    products = [payload | {"sku": f"SKU-{n}"} for n in range(20_000)]
-    products[19_999] = products[19_999] | {"sku": "sku-3"}
-    body = assert_problem(post_products(client, *products), 400, "validation-error")
-    assert body["errors"] == [{"field": "19999.sku", "message": "repeats the SKU 'SKU-3' of product 3"}]
-
-
-@pytest.mark.parametrize("second_sku", ["LAP-DELL-1", "lap-dell-1", "  Lap-Dell-1  "])
-def test_create_rejects_repeated_skus(client, payload, services, second_sku):
-    # SKUs are compared after trimming and uppercasing, as they are stored.
-    body = assert_problem(post_products(client, payload, payload | {"sku": second_sku}), 400, "validation-error")
-    assert body["errors"] == [{"field": "1.sku", "message": "repeats the SKU 'LAP-DELL-1' of product 0"}]
-    assert body["detail"] == "The request contains 1 invalid field(s) in 1 product(s). No product was created."
-    assert services.create.calls == []
-
-
-def test_create_reports_every_repeated_sku(client, payload, services):
-    skus = ["A-1", "B-2", "a-1", "C-3", "b-2", "A-1"]
-    body = assert_problem(post_products(client, *(payload | {"sku": sku} for sku in skus)), 400, "validation-error")
-    assert body["errors"] == [
-        {"field": "2.sku", "message": "repeats the SKU 'A-1' of product 0"},
-        {"field": "4.sku", "message": "repeats the SKU 'B-2' of product 1"},
-        {"field": "5.sku", "message": "repeats the SKU 'A-1' of product 0"},
-    ]
-    assert body["detail"] == "The request contains 3 invalid field(s) in 3 product(s). No product was created."
-
-
-def test_create_reports_invalid_fields_before_repeated_skus(client, payload, services):
-    # Repeats are checked once every product is valid; a fixed request then reports them.
-    body = assert_problem(post_products(client, payload, payload | {"name": " "}), 400, "validation-error")
-    assert error_fields(body) == ["1.name"]
-
-
-# ---------------------------------------------------------------------------
-# Create Products: malformed products (400 malformed-request)
-# ---------------------------------------------------------------------------
-
-@pytest.mark.parametrize("element", [None, 1, "product", True, [], [{}]], ids=repr)
-def test_create_rejects_an_element_that_is_not_an_object(client, payload, services, element):
-    body = assert_problem(post_products(client, payload, element), 400, "malformed-request")
-    assert body["errors"] == [{"field": "1", "message": "must be a product object"}]
-    assert body["detail"] == "The request contains 1 invalid field(s) in 1 product(s). No product was created."
-    assert services.create.calls == []
-
-
-def test_create_rejects_a_list_of_nulls(client, services):
-    body = assert_problem(post_raw(client, "[null, null]"), 400, "malformed-request")
-    assert body["errors"] == [
-        {"field": "0", "message": "must be a product object"},
-        {"field": "1", "message": "must be a product object"},
-    ]
-
-
-def test_create_does_not_expose_internal_model_names(client, payload, services):
-    response = post_products(client, payload, None, payload | {"price": 5})
-    assert "CreateProduct" not in response.text
-    assert error_fields(assert_problem(response, 400, "malformed-request")) == ["1", "2.price"]
+@pytest.mark.parametrize(("element", "kind"), [
+    (None, "null"), (1, "number"), ("product", "string"), (True, "boolean"), ([], "array"), ([{}], "array"),
+], ids=repr)
+def test_create_rejects_an_element_that_is_not_an_object(client, payload, services, element, kind):
+    assert_outcome(post_products(client, payload, element), 201, ["LAP-DELL-1"], [None])
 
 
 @pytest.mark.parametrize(("changes", "field"), [
@@ -481,21 +642,15 @@ def test_create_does_not_expose_internal_model_names(client, payload, services):
     ({"price": {"amount": 1, "currency": "EUR", "tax": 1}}, "price.tax"),
 ])
 def test_create_rejects_wrong_types_and_unknown_properties(client, payload, services, changes, field):
-    body = assert_problem(post_products(client, payload | changes), 400, "malformed-request")
-    assert f"0.{field}" in error_fields(body)
-    assert services.create.calls == []
+    assert_invalid(client, services, payload | changes, field)
 
-
-# ---------------------------------------------------------------------------
-# Create Products: invalid values (400 validation-error)
-# ---------------------------------------------------------------------------
 
 @pytest.mark.parametrize(("changes", "field"), [
     ({"sku": "-invalid"}, "sku"),
     ({"sku": "_A"}, "sku"),
     ({"sku": "A B"}, "sku"),
     ({"sku": "a/b"}, "sku"),
-    ({"sku": "É1"}, "sku"),
+    ({"sku": "Ã‰1"}, "sku"),
     ({"sku": "   "}, "sku"),
     ({"sku": "a" * 65}, "sku"),
     ({"sku": " " + "A" * 64}, "sku"),               # the limit applies before trimming
@@ -532,86 +687,91 @@ def test_create_rejects_wrong_types_and_unknown_properties(client, payload, serv
     ({"attributes": {str(n): "" for n in range(51)}}, "attributes"),
 ], ids=lambda value: json.dumps(value, ensure_ascii=False)[:40] if isinstance(value, dict) else value)
 def test_create_rejects_invalid_values(client, payload, services, changes, field):
-    body = assert_problem(post_products(client, payload | changes), 400, "validation-error")
-    assert body["title"] == "Validation failed"
-    assert any(name.startswith(f"0.{field}") for name in error_fields(body)), body
-    assert services.create.calls == []
+    assert_invalid(client, services, payload | changes, field)
 
 
 @pytest.mark.parametrize("field", ["sku", "name", "category", "price", "unitOfMeasure", "attributes"])
 def test_create_requires_field(client, payload, services, field):
     del payload[field]
-    body = assert_problem(post_products(client, payload), 400, "validation-error")
-    assert body["errors"] == [{"field": f"0.{field}", "message": "Field required"}]
+    assert_invalid(client, services, payload, field)
 
 
 @pytest.mark.parametrize("field", ["amount", "currency"])
 def test_create_requires_price_field(client, payload, services, field):
     del payload["price"][field]
-    body = assert_problem(post_products(client, payload), 400, "validation-error")
-    assert body["errors"] == [{"field": f"0.price.{field}", "message": "Field required"}]
+    assert_invalid(client, services, payload, f"price.{field}")
 
 
-def test_create_reports_every_invalid_field_sorted(client, payload, services):
-    changes = {"sku": "-", "name": " ", "price": {"amount": -1, "currency": "ZZZ"}}
-    body = assert_problem(post_products(client, payload | changes), 400, "validation-error")
-    assert error_fields(body) == ["0.name", "0.price.amount", "0.price.currency", "0.sku"]
-    assert body["detail"] == "The request contains 4 invalid field(s) in 1 product(s). No product was created."
+@pytest.mark.parametrize(("sku", "reported"), [
+    (" lap-1 ", "LAP-1"),              # a valid SKU is reported canonical, even if another field is invalid
+    ("bad sku", "bad sku"),            # an invalid SKU string is reported as sent
+    ("a" * 65, "a" * 65),
+    (None, None),                      # not a string
+    (5, None),
+    (["A-1"], None),
+])
+def test_create_reports_the_sku_of_an_invalid_product(client, payload, services, sku, reported):
+    assert_outcome(post_products(client, payload | {"sku": sku, "name": ""}), 400, [], [reported])
 
 
-def test_create_one_invalid_product_rejects_the_whole_batch(client, payload, services):
-    products = [payload | {"sku": f"SKU-{n}"} for n in range(5)]
-    products[3] = products[3] | {"price": {"amount": "-1", "currency": "EUR"}}
-    body = assert_problem(post_products(client, *products), 400, "validation-error")
-    assert error_fields(body) == ["3.price.amount"]
-    assert body["detail"] == "The request contains 1 invalid field(s) in 1 product(s). No product was created."
-    assert services.create.calls == []
+def test_create_reports_a_product_without_a_sku_with_a_null_sku(client, payload, services):
+    del payload["sku"]
+    assert_outcome(post_products(client, payload, payload | {"sku": "A-1"}), 201, ["A-1"], [None])
 
 
-def test_create_reports_invalid_fields_of_every_product_in_index_order(client, payload, services):
+def test_create_rejects_invalid_products_wherever_they_are(client, payload, services):
     products = [payload | {"sku": f"SKU-{n}"} for n in range(12)]
     for index in (11, 2, 10):
         products[index] = products[index] | {"name": " ", "category": ""}
-    body = assert_problem(post_products(client, *products), 400, "validation-error")
-    # Indexes sort numerically (2 before 10), then fields by name.
-    assert error_fields(body) == [
-        "2.category", "2.name", "10.category", "10.name", "11.category", "11.name",
-    ]
-    assert body["detail"] == "The request contains 6 invalid field(s) in 3 product(s). No product was created."
-
-
-def test_create_requires_every_field_of_an_empty_product(client, services):
-    body = assert_problem(post_products(client, {}), 400, "validation-error")
-    assert error_fields(body) == [
-        "0.attributes", "0.category", "0.name", "0.price", "0.sku", "0.unitOfMeasure",
-    ]
-
-
-def test_create_type_errors_make_the_whole_request_malformed(client, payload, services):
-    # One wrong JSON type, in any product, classifies the request as malformed, but
-    # every error is still listed.
-    body = assert_problem(
-        post_products(client, payload | {"name": " "}, payload | {"sku": "other", "category": 5}),
-        400, "malformed-request",
+    assert_outcome(
+        post_products(client, *products), 201,
+        [f"SKU-{n}" for n in range(12) if n not in (2, 10, 11)], ["SKU-2", "SKU-10", "SKU-11"],
     )
-    assert error_fields(body) == ["0.name", "1.category"]
-    assert body["detail"] == "The request contains 2 invalid field(s) in 2 product(s). No product was created."
 
 
-def test_create_rejects_lone_surrogates(client, payload, services):
+@pytest.mark.parametrize("field", ["name", "attributes"])
+def test_create_rejects_lone_surrogates(client, payload, services, field):
     # Lone UTF-16 surrogates are valid JSON escapes but cannot be stored as text.
-    raw = json.dumps([payload | {"name": "PLACEHOLDER"}]).replace("PLACEHOLDER", "\\ud800")
-    assert error_fields(assert_problem(post_raw(client, raw), 400, "validation-error")) == ["0.name"]
-
-    raw = json.dumps([payload | {"attributes": {"PLACEHOLDER": "x"}}]).replace("PLACEHOLDER", "\\udfff")
+    changes = {"name": "PLACEHOLDER"} if field == "name" else {"attributes": {"PLACEHOLDER": "x"}}
+    raw = json.dumps([payload | changes]).replace("PLACEHOLDER", "\\ud800")
     response = post_raw(client, raw)
-    body = assert_problem(response, 400, "validation-error")
-    assert error_fields(body)[0].startswith("0.attributes.")
-    response.content.decode("utf-8")   # the error document itself is valid UTF-8
+    assert_outcome(response, 400, [], ["LAP-DELL-1"])
+    response.content.decode("utf-8")   # the document itself is valid UTF-8
+
+
+def test_create_reports_a_sku_with_lone_surrogates_as_valid_utf8(client, payload, services):
+    raw = json.dumps([payload | {"sku": "PLACEHOLDER"}, payload]).replace("PLACEHOLDER", "A\\ud800")
+    response = post_raw(client, raw)
+    response.content.decode("utf-8")
+    assert_outcome(response, 201, ["LAP-DELL-1"], ["A?"])    # as field names are sanitized
 
 
 # ---------------------------------------------------------------------------
-# Create Products: media type, conflict, unexpected failure, methods
+# Create Products: large requests
+# ---------------------------------------------------------------------------
+
+def test_create_lists_every_rejection_of_a_large_request(client, services):
+    count = 50_000
+    body = assert_problem(post_raw(client, "[" + ",".join(["null"] * count) + "]"), 400, "validation-error")
+    assert body["rejectedProducts"] == [None] * count
+    assert body["rejectedCount"] == count
+    assert body["detail"] == f"No product was created: all {count} product(s) are invalid."
+
+
+def test_create_rejects_only_the_bad_product_at_the_end_of_a_large_request(client, payload, services):
+    products = [payload | {"sku": f"SKU-{n}"} for n in range(20_000)]
+    products[-1] = products[-1] | {"price": {"amount": "-1", "currency": "EUR"}}
+    assert_outcome(post_products(client, *products), 201, [f"SKU-{n}" for n in range(19_999)], ["SKU-19999"])
+
+
+def test_create_finds_repeated_skus_far_apart_in_a_large_request(client, payload, services):
+    products = [payload | {"sku": f"SKU-{n}"} for n in range(20_000)]
+    products[19_999] = products[19_999] | {"sku": "sku-3"}
+    assert_outcome(post_products(client, *products), 201, [f"SKU-{n}" for n in range(19_999)], ["SKU-3"])
+
+
+# ---------------------------------------------------------------------------
+# Create Products: media type, unexpected failure, methods
 # ---------------------------------------------------------------------------
 
 @pytest.mark.parametrize("content_type", [
@@ -622,20 +782,6 @@ def test_create_rejects_non_json_media_types(client, payload, services, content_
     assert body["title"] == "Unsupported Media Type"
     assert body["detail"] == "Send the products as JSON."
     assert services.create.calls == []
-
-
-def test_create_duplicate_skus(client, payload, services):
-    services.create.error = DuplicateSkus(["LAP-DELL-1", "BOX-1"])
-    response = post_products(client, payload, payload | {"sku": "box-1"}, payload | {"sku": "new-1"})
-    assert assert_problem(response, 409, "duplicate-sku") == {
-        "type": "urn:inventra:problem:duplicate-sku",
-        "title": "Duplicate SKU",
-        "status": 409,
-        "detail": "Products with these SKUs already exist: LAP-DELL-1, BOX-1. No product was created.",
-        "instance": PRODUCTS,
-        "skus": ["LAP-DELL-1", "BOX-1"],
-    }
-    assert "location" not in response.headers
 
 
 def test_create_unexpected_failure_is_generic_and_logged(client, payload, services, caplog):
@@ -653,23 +799,6 @@ def test_create_unexpected_failure_is_generic_and_logged(client, payload, servic
     # The details go to the log instead of the client.
     logged = [record.exc_info[1] for record in caplog.records if record.exc_info]
     assert [str(error) for error in logged] == ["connection to 10.0.0.5 failed: password=secret"]
-
-
-def test_create_duplicate_sku_end_to_end_creates_nothing(client, payload, fake_session):
-    """The real service on a fake session whose insert hits the unique SKU constraint."""
-    class SkuViolation(psycopg.errors.UniqueViolation):
-        diag = SimpleNamespace(constraint_name="uk_products_sku")
-
-    fake_session.commit_error = SkuViolation("duplicate key value violates unique constraint")
-    fake_session.results.append(["BOX-1"])                     # the SKU lookup after the rollback
-    app.dependency_overrides[get_session] = lambda: fake_session
-    response = post_products(client, payload, payload | {"sku": " box-1 "})
-    body = assert_problem(response, 409, "duplicate-sku")
-    assert body["skus"] == ["BOX-1"]
-    assert fake_session.copied == []                           # the COPY rolled back
-    assert [event[0] for event in fake_session.events] == [
-        "begin", "connection", "copy", "rollback", "begin", "scalars", "commit",  # then the read-only lookup
-    ]
 
 
 @pytest.mark.parametrize("method", ["PUT", "PATCH"])
@@ -746,12 +875,12 @@ def test_get_product_returns_every_non_deleted_status(client, services, status):
 
 def test_get_product_preserves_text_and_attributes(client, services):
     services.get.result = stored_product(
-        name="Käse 🧀", description="Aged 12 months", attributes={"origin": "Zürich", "note": ""},
+        name="KÃ¤se ðŸ§€", description="Aged 12 months", attributes={"origin": "ZÃ¼rich", "note": ""},
     )
     data = client.get(f"{PRODUCTS}/{SEEDED_ID}").json()
-    assert data["name"] == "Käse 🧀"
+    assert data["name"] == "KÃ¤se ðŸ§€"
     assert data["description"] == "Aged 12 months"
-    assert data["attributes"] == {"origin": "Zürich", "note": ""}
+    assert data["attributes"] == {"origin": "ZÃ¼rich", "note": ""}
 
 
 def test_get_product_not_found(client, services):
@@ -1106,10 +1235,10 @@ def test_delete_with_a_missing_product_changes_nothing_end_to_end(client, fake_s
 
 
 # ---------------------------------------------------------------------------
-# One product representation across create, get, and list
+# One product representation across get and list
 # ---------------------------------------------------------------------------
 
-ENDPOINTS = ["create", "get", "list"]
+ENDPOINTS = ["get", "list"]
 
 
 def represent(client, services, payload, endpoint, product, **json_hooks):
@@ -1117,23 +1246,14 @@ def represent(client, services, payload, endpoint, product, **json_hooks):
 
     By default numbers parse as Decimal; pass NUMBER_LEXEMES to see their exact text.
     """
-    if endpoint == "create":
-        services.create.result = [product]
-        response = client.post(PRODUCTS, json=[payload])
-        expected_status = 201
-    elif endpoint == "get":
+    if endpoint == "get":
         services.get.result = product
         response = client.get(f"{PRODUCTS}/{product.id}")
-        expected_status = 200
     else:
         services.list.result = ProductSlice([product], 1)
         response = client.get(PRODUCTS)
-        expected_status = 200
-    assert response.status_code == expected_status, response.text
+    assert response.status_code == 200, response.text
     body = json.loads(response.text, **(json_hooks or {"parse_float": Decimal}))
-    if endpoint == "create":
-        (item,) = body
-        return item
     return body["items"][0] if endpoint == "list" else body
 
 
@@ -1148,8 +1268,8 @@ def test_id_is_present_and_identifies_the_product(client, services, payload, end
 
 def test_every_endpoint_returns_the_same_representation(client, services, payload):
     product = stored_product(description="Business laptop", attributes={"ram": "16 GB"}, version=2)
-    create, get, listed = (represent(client, services, payload, endpoint, product) for endpoint in ENDPOINTS)
-    assert create == get == listed
+    get, listed = (represent(client, services, payload, endpoint, product) for endpoint in ENDPOINTS)
+    assert get == listed
 
 
 @pytest.mark.parametrize("endpoint", ["get", "list"])
@@ -1176,7 +1296,7 @@ def test_amount_is_an_exact_json_number(client, services, payload, endpoint, sto
 
 @pytest.mark.parametrize("text", [
     'quote " and backslash \\', "tab\tnew line\ncarriage return\r", "control \x01\x1f\x7f",
-    "Käse 🧀 中文", "line separators \u2028\u2029", "</script><script>", "",
+    "KÃ¤se ðŸ§€ ä¸­æ–‡", "line separators \u2028\u2029", "</script><script>", "",
 ])
 def test_serializer_round_trips_any_text(text):
     product = stored_product(
@@ -1214,11 +1334,14 @@ def test_openapi(client):
     assert "PriceResponse" in schema["components"]["schemas"]
     for code in ("400", "409", "415", "500"):
         assert "application/problem+json" in operation["responses"][code]["content"]
-    conflict = operation["responses"]["409"]["content"]["application/problem+json"]["schema"]
-    assert conflict["properties"]["skus"] == {"type": "array", "items": {"type": "string"}}
+    # A 400 or 409 without any created product carries the outcome members of the 201 response.
+    for code in ("400", "409"):
+        members = operation["responses"][code]["content"]["application/problem+json"]["schema"]["properties"]
+        assert OUTCOME_FIELDS <= set(members)
+        assert members["rejectedProducts"]["items"] == {"type": ["string", "null"]}
 
 
-def test_openapi_create_operation_takes_and_returns_arrays(client):
+def test_openapi_create_operation(client):
     schema = client.get("/openapi.json").json()
     operation = schema["paths"][PRODUCTS]["post"]
     assert operation["requestBody"]["required"]
@@ -1227,10 +1350,18 @@ def test_openapi_create_operation_takes_and_returns_arrays(client):
     assert "maxItems" not in body                       # any number of products
     assert body["items"] == {"$ref": "#/components/schemas/CreateProduct"}
     created = operation["responses"]["201"]
-    assert created["content"]["application/json"]["schema"]["items"] == {"$ref": "#/components/schemas/ProductResponse"}
-    assert created["content"]["application/json"]["schema"]["type"] == "array"
+    assert created["content"]["application/json"]["schema"] == {"$ref": "#/components/schemas/CreateProductsResult"}
     assert "headers" not in created                     # no single Location for several products
     components = schema["components"]["schemas"]
+    result = components["CreateProductsResult"]
+    assert set(result["properties"]) == set(result["required"]) == OUTCOME_FIELDS
+    properties = result["properties"]
+    assert (properties["createdProducts"]["type"], properties["createdProducts"]["items"]) == ("array", {"type": "string"})
+    assert properties["rejectedProducts"]["items"] == {"anyOf": [{"type": "string"}, {"type": "null"}]}
+    assert properties["processingTime"]["type"] == "string"
+    assert properties["processingTime"]["pattern"] == f"^({PROCESSING_TIME.pattern})$"
+    assert properties["processingTime"]["examples"] == ["0.94 seconds", "2 minutes, 5 seconds"]
+    assert {"Rejection", "RejectionReason", "FieldError"}.isdisjoint(components)
     # Every referenced request definition is registered.
     product = components["CreateProduct"]
     assert set(product["required"]) == {"sku", "name", "category", "price", "unitOfMeasure", "attributes"}

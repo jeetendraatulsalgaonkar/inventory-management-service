@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0801",
+    "name": "Graphite Hand Towel - Standard",
+    "description": "Standard hand towel in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 24.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0802",
+    "name": "Cream Hand Towel - Standard",
+    "description": "Standard hand towel in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 25.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0803",
+    "name": "Ocean Blue Hand Towel - Standard",
+    "description": "Standard hand towel in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 26.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0804",
+    "name": "Forest Green Hand Towel - Standard",
+    "description": "Standard hand towel in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 27.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0805",
+    "name": "Stone Hand Towel - Standard",
+    "description": "Standard hand towel in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 28.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0806",
+    "name": "Terracotta Hand Towel - Standard",
+    "description": "Standard hand towel in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 29.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0807",
+    "name": "Sky Blue Hand Towel - Standard",
+    "description": "Standard hand towel in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 29.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0808",
+    "name": "Camel Hand Towel - Standard",
+    "description": "Standard hand towel in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 30.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0809",
+    "name": "Mustard Hand Towel - Standard",
+    "description": "Standard hand towel in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 31.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0810",
+    "name": "Plum Hand Towel - Standard",
+    "description": "Standard hand towel in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 32.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0811",
+    "name": "Graphite Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 33.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0812",
+    "name": "Cream Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 34.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0813",
+    "name": "Ocean Blue Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 34.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0814",
+    "name": "Forest Green Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 35.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0815",
+    "name": "Stone Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 36.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0816",
+    "name": "Terracotta Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 37.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0817",
+    "name": "Sky Blue Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 38.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0818",
+    "name": "Camel Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 39.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0819",
+    "name": "Mustard Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 40.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0820",
+    "name": "Plum Hand Towel - Deluxe",
+    "description": "Deluxe hand towel in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 40.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0821",
+    "name": "Graphite Tea Towel - Standard",
+    "description": "Standard tea towel in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 27.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0822",
+    "name": "Cream Tea Towel - Standard",
+    "description": "Standard tea towel in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 28.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0823",
+    "name": "Ocean Blue Tea Towel - Standard",
+    "description": "Standard tea towel in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 29.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0824",
+    "name": "Forest Green Tea Towel - Standard",
+    "description": "Standard tea towel in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 30.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0825",
+    "name": "Stone Tea Towel - Standard",
+    "description": "Standard tea towel in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 30.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0826",
+    "name": "Terracotta Tea Towel - Standard",
+    "description": "Standard tea towel in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 31.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0827",
+    "name": "Sky Blue Tea Towel - Standard",
+    "description": "Standard tea towel in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 32.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0828",
+    "name": "Camel Tea Towel - Standard",
+    "description": "Standard tea towel in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 33.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0829",
+    "name": "Mustard Tea Towel - Standard",
+    "description": "Standard tea towel in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 34.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0830",
+    "name": "Plum Tea Towel - Standard",
+    "description": "Standard tea towel in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 35.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0831",
+    "name": "Graphite Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 36.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0832",
+    "name": "Cream Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 36.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0833",
+    "name": "Ocean Blue Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 37.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0834",
+    "name": "Forest Green Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 38.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0835",
+    "name": "Stone Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 39.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0836",
+    "name": "Terracotta Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 40.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0837",
+    "name": "Sky Blue Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 41.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0838",
+    "name": "Camel Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 41.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0839",
+    "name": "Mustard Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 42.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0840",
+    "name": "Plum Tea Towel - Deluxe",
+    "description": "Deluxe tea towel in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 43.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0841",
+    "name": "Graphite Table Runner - Standard",
+    "description": "Standard table runner in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 30.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0842",
+    "name": "Cream Table Runner - Standard",
+    "description": "Standard table runner in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 31.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0843",
+    "name": "Ocean Blue Table Runner - Standard",
+    "description": "Standard table runner in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 31.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0844",
+    "name": "Forest Green Table Runner - Standard",
+    "description": "Standard table runner in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 32.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0845",
+    "name": "Stone Table Runner - Standard",
+    "description": "Standard table runner in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 33.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0846",
+    "name": "Terracotta Table Runner - Standard",
+    "description": "Standard table runner in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 34.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0847",
+    "name": "Sky Blue Table Runner - Standard",
+    "description": "Standard table runner in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 35.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0848",
+    "name": "Camel Table Runner - Standard",
+    "description": "Standard table runner in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 36.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0849",
+    "name": "Mustard Table Runner - Standard",
+    "description": "Standard table runner in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 37.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0850",
+    "name": "Plum Table Runner - Standard",
+    "description": "Standard table runner in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 37.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0851",
+    "name": "Graphite Table Runner - Deluxe",
+    "description": "Deluxe table runner in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 38.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0852",
+    "name": "Cream Table Runner - Deluxe",
+    "description": "Deluxe table runner in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 39.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0853",
+    "name": "Ocean Blue Table Runner - Deluxe",
+    "description": "Deluxe table runner in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 40.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0854",
+    "name": "Forest Green Table Runner - Deluxe",
+    "description": "Deluxe table runner in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 41.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0855",
+    "name": "Stone Table Runner - Deluxe",
+    "description": "Deluxe table runner in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 42.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0856",
+    "name": "Terracotta Table Runner - Deluxe",
+    "description": "Deluxe table runner in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 43.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0857",
+    "name": "Sky Blue Table Runner - Deluxe",
+    "description": "Deluxe table runner in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 43.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0858",
+    "name": "Camel Table Runner - Deluxe",
+    "description": "Deluxe table runner in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 44.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0859",
+    "name": "Mustard Table Runner - Deluxe",
+    "description": "Deluxe table runner in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 45.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0860",
+    "name": "Plum Table Runner - Deluxe",
+    "description": "Deluxe table runner in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 46.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0861",
+    "name": "Graphite Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 33.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0862",
+    "name": "Cream Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 33.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0863",
+    "name": "Ocean Blue Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 34.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0864",
+    "name": "Forest Green Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 35.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0865",
+    "name": "Stone Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 36.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0866",
+    "name": "Terracotta Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 37.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0867",
+    "name": "Sky Blue Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 38.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0868",
+    "name": "Camel Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 38.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0869",
+    "name": "Mustard Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 39.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0870",
+    "name": "Plum Fabric Placemat - Standard",
+    "description": "Standard fabric placemat in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 40.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0871",
+    "name": "Graphite Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 41.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0872",
+    "name": "Cream Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 42.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0873",
+    "name": "Ocean Blue Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 43.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0874",
+    "name": "Forest Green Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 44.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0875",
+    "name": "Stone Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 44.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0876",
+    "name": "Terracotta Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 45.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0877",
+    "name": "Sky Blue Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 46.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0878",
+    "name": "Camel Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 47.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0879",
+    "name": "Mustard Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 48.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0880",
+    "name": "Plum Fabric Placemat - Deluxe",
+    "description": "Deluxe fabric placemat in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 49.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0881",
+    "name": "Graphite Chair Pad - Standard",
+    "description": "Standard chair pad in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 35.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0882",
+    "name": "Cream Chair Pad - Standard",
+    "description": "Standard chair pad in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 36.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0883",
+    "name": "Ocean Blue Chair Pad - Standard",
+    "description": "Standard chair pad in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 37.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0884",
+    "name": "Forest Green Chair Pad - Standard",
+    "description": "Standard chair pad in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 38.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0885",
+    "name": "Stone Chair Pad - Standard",
+    "description": "Standard chair pad in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 39.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0886",
+    "name": "Terracotta Chair Pad - Standard",
+    "description": "Standard chair pad in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 40.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0887",
+    "name": "Sky Blue Chair Pad - Standard",
+    "description": "Standard chair pad in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 40.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0888",
+    "name": "Camel Chair Pad - Standard",
+    "description": "Standard chair pad in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 41.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0889",
+    "name": "Mustard Chair Pad - Standard",
+    "description": "Standard chair pad in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 42.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0890",
+    "name": "Plum Chair Pad - Standard",
+    "description": "Standard chair pad in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 43.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0891",
+    "name": "Graphite Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in graphite for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 44.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0892",
+    "name": "Cream Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in cream for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 45.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0893",
+    "name": "Ocean Blue Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in ocean blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 45.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0894",
+    "name": "Forest Green Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in forest green for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 46.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0895",
+    "name": "Stone Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in stone for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 47.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0896",
+    "name": "Terracotta Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in terracotta for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 48.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0897",
+    "name": "Sky Blue Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in sky blue for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 49.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0898",
+    "name": "Camel Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in camel for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 50.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0899",
+    "name": "Mustard Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in mustard for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 51.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0900",
+    "name": "Plum Chair Pad - Deluxe",
+    "description": "Deluxe chair pad in plum for everyday use.",
+    "category": "Home Textiles",
+    "price": {
+      "amount": 51.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0101",
+    "name": "Black Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 12.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0102",
+    "name": "Ivory Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 13.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0103",
+    "name": "Navy Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 14.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0104",
+    "name": "Olive Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 15.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0105",
+    "name": "Slate Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 16.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0106",
+    "name": "Coral Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 17.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0107",
+    "name": "Sky Blue Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 18.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0108",
+    "name": "Tan Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 19.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0109",
+    "name": "Amber Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0110",
+    "name": "Violet Camera Strap - Standard - Series 4",
+    "description": "Standard camera strap in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0111",
+    "name": "Black Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0112",
+    "name": "Ivory Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0113",
+    "name": "Navy Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0114",
+    "name": "Olive Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0115",
+    "name": "Slate Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0116",
+    "name": "Coral Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0117",
+    "name": "Sky Blue Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0118",
+    "name": "Tan Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0119",
+    "name": "Amber Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0120",
+    "name": "Violet Camera Strap - Premium - Series 4",
+    "description": "Premium camera strap in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0121",
+    "name": "Black Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 15.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0122",
+    "name": "Ivory Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 16.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0123",
+    "name": "Navy Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 17.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0124",
+    "name": "Olive Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 18.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0125",
+    "name": "Slate Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 19.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0126",
+    "name": "Coral Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 20.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0127",
+    "name": "Sky Blue Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0128",
+    "name": "Tan Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0129",
+    "name": "Amber Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0130",
+    "name": "Violet Lens Pouch - Standard - Series 4",
+    "description": "Standard lens pouch in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0131",
+    "name": "Black Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0132",
+    "name": "Ivory Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0133",
+    "name": "Navy Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0134",
+    "name": "Olive Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0135",
+    "name": "Slate Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0136",
+    "name": "Coral Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0137",
+    "name": "Sky Blue Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0138",
+    "name": "Tan Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0139",
+    "name": "Amber Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0140",
+    "name": "Violet Lens Pouch - Premium - Series 4",
+    "description": "Premium lens pouch in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0141",
+    "name": "Black Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 18.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0142",
+    "name": "Ivory Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 19.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0143",
+    "name": "Navy Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 20.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0144",
+    "name": "Olive Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0145",
+    "name": "Slate Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0146",
+    "name": "Coral Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0147",
+    "name": "Sky Blue Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0148",
+    "name": "Tan Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0149",
+    "name": "Amber Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0150",
+    "name": "Violet Tripod Bag - Standard - Series 4",
+    "description": "Standard tripod bag in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0151",
+    "name": "Black Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0152",
+    "name": "Ivory Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0153",
+    "name": "Navy Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0154",
+    "name": "Olive Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0155",
+    "name": "Slate Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0156",
+    "name": "Coral Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0157",
+    "name": "Sky Blue Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0158",
+    "name": "Tan Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 36.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0159",
+    "name": "Amber Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 37.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0160",
+    "name": "Violet Tripod Bag - Premium - Series 4",
+    "description": "Premium tripod bag in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 38.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0161",
+    "name": "Black Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0162",
+    "name": "Ivory Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0163",
+    "name": "Navy Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0164",
+    "name": "Olive Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0165",
+    "name": "Slate Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0166",
+    "name": "Coral Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0167",
+    "name": "Sky Blue Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0168",
+    "name": "Tan Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0169",
+    "name": "Amber Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0170",
+    "name": "Violet Memory Card Case - Standard - Series 4",
+    "description": "Standard memory card case in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0171",
+    "name": "Black Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0172",
+    "name": "Ivory Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0173",
+    "name": "Navy Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0174",
+    "name": "Olive Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0175",
+    "name": "Slate Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 36.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0176",
+    "name": "Coral Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 37.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0177",
+    "name": "Sky Blue Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 38.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0178",
+    "name": "Tan Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 39.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0179",
+    "name": "Amber Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 40.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0180",
+    "name": "Violet Memory Card Case - Premium - Series 4",
+    "description": "Premium memory card case in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 41.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0181",
+    "name": "Black Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0182",
+    "name": "Ivory Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0183",
+    "name": "Navy Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0184",
+    "name": "Olive Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0185",
+    "name": "Slate Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0186",
+    "name": "Coral Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0187",
+    "name": "Sky Blue Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0188",
+    "name": "Tan Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0189",
+    "name": "Amber Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0190",
+    "name": "Violet Lens Cleaning Kit - Standard - Series 4",
+    "description": "Standard lens cleaning kit in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0191",
+    "name": "Black Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0192",
+    "name": "Ivory Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0193",
+    "name": "Navy Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 37.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0194",
+    "name": "Olive Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 38.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0195",
+    "name": "Slate Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 39.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0196",
+    "name": "Coral Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 40.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0197",
+    "name": "Sky Blue Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 41.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0198",
+    "name": "Tan Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 42.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0199",
+    "name": "Amber Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 43.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0200",
+    "name": "Violet Lens Cleaning Kit - Premium - Series 4",
+    "description": "Premium lens cleaning kit in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 44.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

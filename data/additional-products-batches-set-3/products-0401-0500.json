@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-E9E047544C93-0401",
+    "name": "Black Key Rack - Standard",
+    "description": "Standard key rack in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 18.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0402",
+    "name": "Ivory Key Rack - Standard",
+    "description": "Standard key rack in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 19.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0403",
+    "name": "Navy Key Rack - Standard",
+    "description": "Standard key rack in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 20.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0404",
+    "name": "Olive Key Rack - Standard",
+    "description": "Standard key rack in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 21.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0405",
+    "name": "Slate Key Rack - Standard",
+    "description": "Standard key rack in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 22.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0406",
+    "name": "Coral Key Rack - Standard",
+    "description": "Standard key rack in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 23.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0407",
+    "name": "Sky Blue Key Rack - Standard",
+    "description": "Standard key rack in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 24.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0408",
+    "name": "Tan Key Rack - Standard",
+    "description": "Standard key rack in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 25.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0409",
+    "name": "Amber Key Rack - Standard",
+    "description": "Standard key rack in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 26.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0410",
+    "name": "Violet Key Rack - Standard",
+    "description": "Standard key rack in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0411",
+    "name": "Black Key Rack - Premium",
+    "description": "Premium key rack in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0412",
+    "name": "Ivory Key Rack - Premium",
+    "description": "Premium key rack in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0413",
+    "name": "Navy Key Rack - Premium",
+    "description": "Premium key rack in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0414",
+    "name": "Olive Key Rack - Premium",
+    "description": "Premium key rack in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0415",
+    "name": "Slate Key Rack - Premium",
+    "description": "Premium key rack in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0416",
+    "name": "Coral Key Rack - Premium",
+    "description": "Premium key rack in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0417",
+    "name": "Sky Blue Key Rack - Premium",
+    "description": "Premium key rack in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0418",
+    "name": "Tan Key Rack - Premium",
+    "description": "Premium key rack in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0419",
+    "name": "Amber Key Rack - Premium",
+    "description": "Premium key rack in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0420",
+    "name": "Violet Key Rack - Premium",
+    "description": "Premium key rack in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0421",
+    "name": "Black Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 21.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0422",
+    "name": "Ivory Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 22.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0423",
+    "name": "Navy Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 23.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0424",
+    "name": "Olive Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 24.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0425",
+    "name": "Slate Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 25.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0426",
+    "name": "Coral Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 26.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0427",
+    "name": "Sky Blue Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0428",
+    "name": "Tan Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0429",
+    "name": "Amber Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0430",
+    "name": "Violet Shoe Organizer - Standard",
+    "description": "Standard shoe organizer in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0431",
+    "name": "Black Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0432",
+    "name": "Ivory Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0433",
+    "name": "Navy Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0434",
+    "name": "Olive Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0435",
+    "name": "Slate Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0436",
+    "name": "Coral Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0437",
+    "name": "Sky Blue Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0438",
+    "name": "Tan Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0439",
+    "name": "Amber Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0440",
+    "name": "Violet Shoe Organizer - Premium",
+    "description": "Premium shoe organizer in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0441",
+    "name": "Black Shelf Basket - Standard",
+    "description": "Standard shelf basket in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 24.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0442",
+    "name": "Ivory Shelf Basket - Standard",
+    "description": "Standard shelf basket in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 25.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0443",
+    "name": "Navy Shelf Basket - Standard",
+    "description": "Standard shelf basket in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 26.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0444",
+    "name": "Olive Shelf Basket - Standard",
+    "description": "Standard shelf basket in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0445",
+    "name": "Slate Shelf Basket - Standard",
+    "description": "Standard shelf basket in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0446",
+    "name": "Coral Shelf Basket - Standard",
+    "description": "Standard shelf basket in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0447",
+    "name": "Sky Blue Shelf Basket - Standard",
+    "description": "Standard shelf basket in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0448",
+    "name": "Tan Shelf Basket - Standard",
+    "description": "Standard shelf basket in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0449",
+    "name": "Amber Shelf Basket - Standard",
+    "description": "Standard shelf basket in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0450",
+    "name": "Violet Shelf Basket - Standard",
+    "description": "Standard shelf basket in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0451",
+    "name": "Black Shelf Basket - Premium",
+    "description": "Premium shelf basket in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0452",
+    "name": "Ivory Shelf Basket - Premium",
+    "description": "Premium shelf basket in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0453",
+    "name": "Navy Shelf Basket - Premium",
+    "description": "Premium shelf basket in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0454",
+    "name": "Olive Shelf Basket - Premium",
+    "description": "Premium shelf basket in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0455",
+    "name": "Slate Shelf Basket - Premium",
+    "description": "Premium shelf basket in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0456",
+    "name": "Coral Shelf Basket - Premium",
+    "description": "Premium shelf basket in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 39.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0457",
+    "name": "Sky Blue Shelf Basket - Premium",
+    "description": "Premium shelf basket in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0458",
+    "name": "Tan Shelf Basket - Premium",
+    "description": "Premium shelf basket in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0459",
+    "name": "Amber Shelf Basket - Premium",
+    "description": "Premium shelf basket in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 42.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0460",
+    "name": "Violet Shelf Basket - Premium",
+    "description": "Premium shelf basket in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 44.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0461",
+    "name": "Black Drawer Insert - Standard",
+    "description": "Standard drawer insert in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0462",
+    "name": "Ivory Drawer Insert - Standard",
+    "description": "Standard drawer insert in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0463",
+    "name": "Navy Drawer Insert - Standard",
+    "description": "Standard drawer insert in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0464",
+    "name": "Olive Drawer Insert - Standard",
+    "description": "Standard drawer insert in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0465",
+    "name": "Slate Drawer Insert - Standard",
+    "description": "Standard drawer insert in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0466",
+    "name": "Coral Drawer Insert - Standard",
+    "description": "Standard drawer insert in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0467",
+    "name": "Sky Blue Drawer Insert - Standard",
+    "description": "Standard drawer insert in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0468",
+    "name": "Tan Drawer Insert - Standard",
+    "description": "Standard drawer insert in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0469",
+    "name": "Amber Drawer Insert - Standard",
+    "description": "Standard drawer insert in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0470",
+    "name": "Violet Drawer Insert - Standard",
+    "description": "Standard drawer insert in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0471",
+    "name": "Black Drawer Insert - Premium",
+    "description": "Premium drawer insert in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0472",
+    "name": "Ivory Drawer Insert - Premium",
+    "description": "Premium drawer insert in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0473",
+    "name": "Navy Drawer Insert - Premium",
+    "description": "Premium drawer insert in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 39.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0474",
+    "name": "Olive Drawer Insert - Premium",
+    "description": "Premium drawer insert in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0475",
+    "name": "Slate Drawer Insert - Premium",
+    "description": "Premium drawer insert in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0476",
+    "name": "Coral Drawer Insert - Premium",
+    "description": "Premium drawer insert in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 42.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0477",
+    "name": "Sky Blue Drawer Insert - Premium",
+    "description": "Premium drawer insert in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 43.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0478",
+    "name": "Tan Drawer Insert - Premium",
+    "description": "Premium drawer insert in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 44.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0479",
+    "name": "Amber Drawer Insert - Premium",
+    "description": "Premium drawer insert in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 45.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0480",
+    "name": "Violet Drawer Insert - Premium",
+    "description": "Premium drawer insert in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 46.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0481",
+    "name": "Black Mail Holder - Standard",
+    "description": "Standard mail holder in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0482",
+    "name": "Ivory Mail Holder - Standard",
+    "description": "Standard mail holder in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0483",
+    "name": "Navy Mail Holder - Standard",
+    "description": "Standard mail holder in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0484",
+    "name": "Olive Mail Holder - Standard",
+    "description": "Standard mail holder in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0485",
+    "name": "Slate Mail Holder - Standard",
+    "description": "Standard mail holder in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0486",
+    "name": "Coral Mail Holder - Standard",
+    "description": "Standard mail holder in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0487",
+    "name": "Sky Blue Mail Holder - Standard",
+    "description": "Standard mail holder in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0488",
+    "name": "Tan Mail Holder - Standard",
+    "description": "Standard mail holder in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0489",
+    "name": "Amber Mail Holder - Standard",
+    "description": "Standard mail holder in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0490",
+    "name": "Violet Mail Holder - Standard",
+    "description": "Standard mail holder in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 39.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0491",
+    "name": "Black Mail Holder - Premium",
+    "description": "Premium mail holder in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0492",
+    "name": "Ivory Mail Holder - Premium",
+    "description": "Premium mail holder in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0493",
+    "name": "Navy Mail Holder - Premium",
+    "description": "Premium mail holder in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 42.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0494",
+    "name": "Olive Mail Holder - Premium",
+    "description": "Premium mail holder in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 43.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0495",
+    "name": "Slate Mail Holder - Premium",
+    "description": "Premium mail holder in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 44.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0496",
+    "name": "Coral Mail Holder - Premium",
+    "description": "Premium mail holder in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 45.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0497",
+    "name": "Sky Blue Mail Holder - Premium",
+    "description": "Premium mail holder in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 46.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0498",
+    "name": "Tan Mail Holder - Premium",
+    "description": "Premium mail holder in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 47.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0499",
+    "name": "Amber Mail Holder - Premium",
+    "description": "Premium mail holder in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 48.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0500",
+    "name": "Violet Mail Holder - Premium",
+    "description": "Premium mail holder in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 49.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  }
+]

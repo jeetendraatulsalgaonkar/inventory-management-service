@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0501",
+    "name": "Graphite Plant Mister - Standard",
+    "description": "Standard plant mister in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 18.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0502",
+    "name": "Cream Plant Mister - Standard",
+    "description": "Standard plant mister in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 19.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0503",
+    "name": "Ocean Blue Plant Mister - Standard",
+    "description": "Standard plant mister in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 20.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0504",
+    "name": "Forest Green Plant Mister - Standard",
+    "description": "Standard plant mister in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 21.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0505",
+    "name": "Stone Plant Mister - Standard",
+    "description": "Standard plant mister in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 22.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0506",
+    "name": "Terracotta Plant Mister - Standard",
+    "description": "Standard plant mister in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 23.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0507",
+    "name": "Sky Blue Plant Mister - Standard",
+    "description": "Standard plant mister in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 24.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0508",
+    "name": "Camel Plant Mister - Standard",
+    "description": "Standard plant mister in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 24.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0509",
+    "name": "Mustard Plant Mister - Standard",
+    "description": "Standard plant mister in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 25.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0510",
+    "name": "Plum Plant Mister - Standard",
+    "description": "Standard plant mister in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 26.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0511",
+    "name": "Graphite Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 27.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0512",
+    "name": "Cream Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 28.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0513",
+    "name": "Ocean Blue Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 29.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0514",
+    "name": "Forest Green Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 29.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0515",
+    "name": "Stone Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 30.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0516",
+    "name": "Terracotta Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 31.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0517",
+    "name": "Sky Blue Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 32.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0518",
+    "name": "Camel Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 33.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0519",
+    "name": "Mustard Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 34.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0520",
+    "name": "Plum Plant Mister - Deluxe",
+    "description": "Deluxe plant mister in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 35.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0521",
+    "name": "Graphite Propagation Vase - Standard",
+    "description": "Standard propagation vase in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 21.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0522",
+    "name": "Cream Propagation Vase - Standard",
+    "description": "Standard propagation vase in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 22.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0523",
+    "name": "Ocean Blue Propagation Vase - Standard",
+    "description": "Standard propagation vase in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 23.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0524",
+    "name": "Forest Green Propagation Vase - Standard",
+    "description": "Standard propagation vase in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 24.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0525",
+    "name": "Stone Propagation Vase - Standard",
+    "description": "Standard propagation vase in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 25.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0526",
+    "name": "Terracotta Propagation Vase - Standard",
+    "description": "Standard propagation vase in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 25.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0527",
+    "name": "Sky Blue Propagation Vase - Standard",
+    "description": "Standard propagation vase in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 26.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0528",
+    "name": "Camel Propagation Vase - Standard",
+    "description": "Standard propagation vase in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 27.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0529",
+    "name": "Mustard Propagation Vase - Standard",
+    "description": "Standard propagation vase in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 28.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0530",
+    "name": "Plum Propagation Vase - Standard",
+    "description": "Standard propagation vase in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 29.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0531",
+    "name": "Graphite Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 30.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0532",
+    "name": "Cream Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 31.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0533",
+    "name": "Ocean Blue Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 31.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0534",
+    "name": "Forest Green Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 32.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0535",
+    "name": "Stone Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 33.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0536",
+    "name": "Terracotta Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 34.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0537",
+    "name": "Sky Blue Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 35.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0538",
+    "name": "Camel Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 36.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0539",
+    "name": "Mustard Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 36.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0540",
+    "name": "Plum Propagation Vase - Deluxe",
+    "description": "Deluxe propagation vase in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 37.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0541",
+    "name": "Graphite Pot Saucer - Standard",
+    "description": "Standard pot saucer in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 24.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0542",
+    "name": "Cream Pot Saucer - Standard",
+    "description": "Standard pot saucer in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 25.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0543",
+    "name": "Ocean Blue Pot Saucer - Standard",
+    "description": "Standard pot saucer in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 26.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0544",
+    "name": "Forest Green Pot Saucer - Standard",
+    "description": "Standard pot saucer in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 26.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0545",
+    "name": "Stone Pot Saucer - Standard",
+    "description": "Standard pot saucer in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 27.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0546",
+    "name": "Terracotta Pot Saucer - Standard",
+    "description": "Standard pot saucer in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 28.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0547",
+    "name": "Sky Blue Pot Saucer - Standard",
+    "description": "Standard pot saucer in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 29.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0548",
+    "name": "Camel Pot Saucer - Standard",
+    "description": "Standard pot saucer in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 30.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0549",
+    "name": "Mustard Pot Saucer - Standard",
+    "description": "Standard pot saucer in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 31.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0550",
+    "name": "Plum Pot Saucer - Standard",
+    "description": "Standard pot saucer in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 32.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0551",
+    "name": "Graphite Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 32.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0552",
+    "name": "Cream Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 33.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0553",
+    "name": "Ocean Blue Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 34.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0554",
+    "name": "Forest Green Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 35.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0555",
+    "name": "Stone Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 36.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0556",
+    "name": "Terracotta Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 37.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0557",
+    "name": "Sky Blue Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 38.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0558",
+    "name": "Camel Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 38.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0559",
+    "name": "Mustard Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 39.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0560",
+    "name": "Plum Pot Saucer - Deluxe",
+    "description": "Deluxe pot saucer in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 40.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0561",
+    "name": "Graphite Plant Support Ring - Standard",
+    "description": "Standard plant support ring in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 27.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0562",
+    "name": "Cream Plant Support Ring - Standard",
+    "description": "Standard plant support ring in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 28.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0563",
+    "name": "Ocean Blue Plant Support Ring - Standard",
+    "description": "Standard plant support ring in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 28.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0564",
+    "name": "Forest Green Plant Support Ring - Standard",
+    "description": "Standard plant support ring in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 29.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0565",
+    "name": "Stone Plant Support Ring - Standard",
+    "description": "Standard plant support ring in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 30.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0566",
+    "name": "Terracotta Plant Support Ring - Standard",
+    "description": "Standard plant support ring in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 31.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0567",
+    "name": "Sky Blue Plant Support Ring - Standard",
+    "description": "Standard plant support ring in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 32.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0568",
+    "name": "Camel Plant Support Ring - Standard",
+    "description": "Standard plant support ring in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 33.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0569",
+    "name": "Mustard Plant Support Ring - Standard",
+    "description": "Standard plant support ring in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 33.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0570",
+    "name": "Plum Plant Support Ring - Standard",
+    "description": "Standard plant support ring in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 34.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0571",
+    "name": "Graphite Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 35.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0572",
+    "name": "Cream Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 36.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0573",
+    "name": "Ocean Blue Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 37.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0574",
+    "name": "Forest Green Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 38.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0575",
+    "name": "Stone Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 39.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0576",
+    "name": "Terracotta Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 39.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0577",
+    "name": "Sky Blue Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 40.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0578",
+    "name": "Camel Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 41.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0579",
+    "name": "Mustard Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 42.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0580",
+    "name": "Plum Plant Support Ring - Deluxe",
+    "description": "Deluxe plant support ring in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 43.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0581",
+    "name": "Graphite Seed Storage Box - Standard",
+    "description": "Standard seed storage box in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 29.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0582",
+    "name": "Cream Seed Storage Box - Standard",
+    "description": "Standard seed storage box in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 30.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0583",
+    "name": "Ocean Blue Seed Storage Box - Standard",
+    "description": "Standard seed storage box in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 31.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0584",
+    "name": "Forest Green Seed Storage Box - Standard",
+    "description": "Standard seed storage box in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 32.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0585",
+    "name": "Stone Seed Storage Box - Standard",
+    "description": "Standard seed storage box in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 33.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0586",
+    "name": "Terracotta Seed Storage Box - Standard",
+    "description": "Standard seed storage box in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 34.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0587",
+    "name": "Sky Blue Seed Storage Box - Standard",
+    "description": "Standard seed storage box in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 35.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0588",
+    "name": "Camel Seed Storage Box - Standard",
+    "description": "Standard seed storage box in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 35.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0589",
+    "name": "Mustard Seed Storage Box - Standard",
+    "description": "Standard seed storage box in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 36.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0590",
+    "name": "Plum Seed Storage Box - Standard",
+    "description": "Standard seed storage box in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 37.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0591",
+    "name": "Graphite Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in graphite for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 38.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0592",
+    "name": "Cream Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in cream for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 39.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0593",
+    "name": "Ocean Blue Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in ocean blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 40.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0594",
+    "name": "Forest Green Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in forest green for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 40.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0595",
+    "name": "Stone Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in stone for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 41.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0596",
+    "name": "Terracotta Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in terracotta for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 42.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0597",
+    "name": "Sky Blue Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in sky blue for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 43.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0598",
+    "name": "Camel Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in camel for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 44.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0599",
+    "name": "Mustard Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in mustard for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 45.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0600",
+    "name": "Plum Seed Storage Box - Deluxe",
+    "description": "Deluxe seed storage box in plum for everyday use.",
+    "category": "Plant Care",
+    "price": {
+      "amount": 46.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]

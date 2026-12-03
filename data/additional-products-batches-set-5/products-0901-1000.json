@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0901",
+    "name": "Graphite Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 26.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0902",
+    "name": "Cream Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 27.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0903",
+    "name": "Ocean Blue Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 28.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0904",
+    "name": "Forest Green Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 29.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0905",
+    "name": "Stone Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 30.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0906",
+    "name": "Terracotta Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 30.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0907",
+    "name": "Sky Blue Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 31.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0908",
+    "name": "Camel Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 32.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0909",
+    "name": "Mustard Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 33.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0910",
+    "name": "Plum Camping Cutlery Case - Standard",
+    "description": "Standard camping cutlery case in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 34.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0911",
+    "name": "Graphite Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 35.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0912",
+    "name": "Cream Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 36.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0913",
+    "name": "Ocean Blue Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 36.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0914",
+    "name": "Forest Green Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 37.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0915",
+    "name": "Stone Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 38.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0916",
+    "name": "Terracotta Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 39.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0917",
+    "name": "Sky Blue Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 40.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0918",
+    "name": "Camel Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 41.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0919",
+    "name": "Mustard Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 42.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0920",
+    "name": "Plum Camping Cutlery Case - Deluxe",
+    "description": "Deluxe camping cutlery case in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 42.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0921",
+    "name": "Graphite Map Pouch - Standard",
+    "description": "Standard map pouch in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 29.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0922",
+    "name": "Cream Map Pouch - Standard",
+    "description": "Standard map pouch in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 30.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0923",
+    "name": "Ocean Blue Map Pouch - Standard",
+    "description": "Standard map pouch in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 31.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0924",
+    "name": "Forest Green Map Pouch - Standard",
+    "description": "Standard map pouch in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 32.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0925",
+    "name": "Stone Map Pouch - Standard",
+    "description": "Standard map pouch in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 32.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0926",
+    "name": "Terracotta Map Pouch - Standard",
+    "description": "Standard map pouch in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 33.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0927",
+    "name": "Sky Blue Map Pouch - Standard",
+    "description": "Standard map pouch in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 34.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0928",
+    "name": "Camel Map Pouch - Standard",
+    "description": "Standard map pouch in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 35.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0929",
+    "name": "Mustard Map Pouch - Standard",
+    "description": "Standard map pouch in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 36.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0930",
+    "name": "Plum Map Pouch - Standard",
+    "description": "Standard map pouch in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 37.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0931",
+    "name": "Graphite Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 37.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0932",
+    "name": "Cream Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 38.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0933",
+    "name": "Ocean Blue Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 39.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0934",
+    "name": "Forest Green Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 40.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0935",
+    "name": "Stone Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 41.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0936",
+    "name": "Terracotta Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 42.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0937",
+    "name": "Sky Blue Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 43.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0938",
+    "name": "Camel Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 43.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0939",
+    "name": "Mustard Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 44.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0940",
+    "name": "Plum Map Pouch - Deluxe",
+    "description": "Deluxe map pouch in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 45.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0941",
+    "name": "Graphite Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 32.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0942",
+    "name": "Cream Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 33.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0943",
+    "name": "Ocean Blue Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 33.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0944",
+    "name": "Forest Green Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 34.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0945",
+    "name": "Stone Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 35.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0946",
+    "name": "Terracotta Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 36.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0947",
+    "name": "Sky Blue Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 37.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0948",
+    "name": "Camel Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 38.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0949",
+    "name": "Mustard Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 39.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0950",
+    "name": "Plum Walking Pole Bag - Standard",
+    "description": "Standard walking pole bag in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 39.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0951",
+    "name": "Graphite Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 40.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0952",
+    "name": "Cream Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 41.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0953",
+    "name": "Ocean Blue Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 42.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0954",
+    "name": "Forest Green Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 43.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0955",
+    "name": "Stone Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 44.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0956",
+    "name": "Terracotta Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 44.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0957",
+    "name": "Sky Blue Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 45.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0958",
+    "name": "Camel Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 46.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0959",
+    "name": "Mustard Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 47.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0960",
+    "name": "Plum Walking Pole Bag - Deluxe",
+    "description": "Deluxe walking pole bag in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 48.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0961",
+    "name": "Graphite Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 34.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0962",
+    "name": "Cream Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 35.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0963",
+    "name": "Ocean Blue Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 36.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0964",
+    "name": "Forest Green Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 37.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0965",
+    "name": "Stone Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 38.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0966",
+    "name": "Terracotta Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 39.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0967",
+    "name": "Sky Blue Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 40.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0968",
+    "name": "Camel Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 40.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0969",
+    "name": "Mustard Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 41.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0970",
+    "name": "Plum Picnic Cutlery Roll - Standard",
+    "description": "Standard picnic cutlery roll in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 42.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0971",
+    "name": "Graphite Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 43.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0972",
+    "name": "Cream Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 44.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0973",
+    "name": "Ocean Blue Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 45.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0974",
+    "name": "Forest Green Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 46.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0975",
+    "name": "Stone Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 46.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0976",
+    "name": "Terracotta Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 47.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0977",
+    "name": "Sky Blue Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 48.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0978",
+    "name": "Camel Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 49.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0979",
+    "name": "Mustard Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 50.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0980",
+    "name": "Plum Picnic Cutlery Roll - Deluxe",
+    "description": "Deluxe picnic cutlery roll in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 51.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0981",
+    "name": "Graphite Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 37.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0982",
+    "name": "Cream Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 38.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0983",
+    "name": "Ocean Blue Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 39.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0984",
+    "name": "Forest Green Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 40.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0985",
+    "name": "Stone Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 41.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0986",
+    "name": "Terracotta Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 41.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0987",
+    "name": "Sky Blue Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 42.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0988",
+    "name": "Camel Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 43.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0989",
+    "name": "Mustard Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 44.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0990",
+    "name": "Plum Outdoor Seat Pad - Standard",
+    "description": "Standard outdoor seat pad in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 45.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0991",
+    "name": "Graphite Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in graphite for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 46.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0992",
+    "name": "Cream Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in cream for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 47.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0993",
+    "name": "Ocean Blue Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in ocean blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 47.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0994",
+    "name": "Forest Green Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in forest green for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 48.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0995",
+    "name": "Stone Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in stone for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 49.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0996",
+    "name": "Terracotta Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in terracotta for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 50.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0997",
+    "name": "Sky Blue Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in sky blue for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 51.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0998",
+    "name": "Camel Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in camel for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 52.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0999",
+    "name": "Mustard Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in mustard for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 53.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-1000",
+    "name": "Plum Outdoor Seat Pad - Deluxe",
+    "description": "Deluxe outdoor seat pad in plum for everyday use.",
+    "category": "Outdoor Accessories",
+    "price": {
+      "amount": 53.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]

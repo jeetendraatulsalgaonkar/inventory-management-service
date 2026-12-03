@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-E9E047544C93-0201",
+    "name": "Black Picnic Basket - Standard",
+    "description": "Standard picnic basket in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 14.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0202",
+    "name": "Ivory Picnic Basket - Standard",
+    "description": "Standard picnic basket in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 15.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0203",
+    "name": "Navy Picnic Basket - Standard",
+    "description": "Standard picnic basket in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 16.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0204",
+    "name": "Olive Picnic Basket - Standard",
+    "description": "Standard picnic basket in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 17.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0205",
+    "name": "Slate Picnic Basket - Standard",
+    "description": "Standard picnic basket in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 18.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0206",
+    "name": "Coral Picnic Basket - Standard",
+    "description": "Standard picnic basket in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 19.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0207",
+    "name": "Sky Blue Picnic Basket - Standard",
+    "description": "Standard picnic basket in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 20.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0208",
+    "name": "Tan Picnic Basket - Standard",
+    "description": "Standard picnic basket in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 21.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0209",
+    "name": "Amber Picnic Basket - Standard",
+    "description": "Standard picnic basket in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 22.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0210",
+    "name": "Violet Picnic Basket - Standard",
+    "description": "Standard picnic basket in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0211",
+    "name": "Black Picnic Basket - Premium",
+    "description": "Premium picnic basket in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0212",
+    "name": "Ivory Picnic Basket - Premium",
+    "description": "Premium picnic basket in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0213",
+    "name": "Navy Picnic Basket - Premium",
+    "description": "Premium picnic basket in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0214",
+    "name": "Olive Picnic Basket - Premium",
+    "description": "Premium picnic basket in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0215",
+    "name": "Slate Picnic Basket - Premium",
+    "description": "Premium picnic basket in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0216",
+    "name": "Coral Picnic Basket - Premium",
+    "description": "Premium picnic basket in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0217",
+    "name": "Sky Blue Picnic Basket - Premium",
+    "description": "Premium picnic basket in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0218",
+    "name": "Tan Picnic Basket - Premium",
+    "description": "Premium picnic basket in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0219",
+    "name": "Amber Picnic Basket - Premium",
+    "description": "Premium picnic basket in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0220",
+    "name": "Violet Picnic Basket - Premium",
+    "description": "Premium picnic basket in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0221",
+    "name": "Black Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 17.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0222",
+    "name": "Ivory Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 18.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0223",
+    "name": "Navy Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 19.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0224",
+    "name": "Olive Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 20.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0225",
+    "name": "Slate Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 21.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0226",
+    "name": "Coral Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 22.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0227",
+    "name": "Sky Blue Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0228",
+    "name": "Tan Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0229",
+    "name": "Amber Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 25.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0230",
+    "name": "Violet Outdoor Cushion - Standard",
+    "description": "Standard outdoor cushion in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0231",
+    "name": "Black Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0232",
+    "name": "Ivory Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0233",
+    "name": "Navy Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0234",
+    "name": "Olive Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0235",
+    "name": "Slate Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0236",
+    "name": "Coral Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0237",
+    "name": "Sky Blue Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0238",
+    "name": "Tan Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0239",
+    "name": "Amber Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0240",
+    "name": "Violet Outdoor Cushion - Premium",
+    "description": "Premium outdoor cushion in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 37.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0241",
+    "name": "Black Patio Lantern - Standard",
+    "description": "Standard patio lantern in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 20.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0242",
+    "name": "Ivory Patio Lantern - Standard",
+    "description": "Standard patio lantern in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 21.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0243",
+    "name": "Navy Patio Lantern - Standard",
+    "description": "Standard patio lantern in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 22.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0244",
+    "name": "Olive Patio Lantern - Standard",
+    "description": "Standard patio lantern in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0245",
+    "name": "Slate Patio Lantern - Standard",
+    "description": "Standard patio lantern in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0246",
+    "name": "Coral Patio Lantern - Standard",
+    "description": "Standard patio lantern in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 25.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0247",
+    "name": "Sky Blue Patio Lantern - Standard",
+    "description": "Standard patio lantern in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0248",
+    "name": "Tan Patio Lantern - Standard",
+    "description": "Standard patio lantern in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0249",
+    "name": "Amber Patio Lantern - Standard",
+    "description": "Standard patio lantern in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0250",
+    "name": "Violet Patio Lantern - Standard",
+    "description": "Standard patio lantern in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0251",
+    "name": "Black Patio Lantern - Premium",
+    "description": "Premium patio lantern in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0252",
+    "name": "Ivory Patio Lantern - Premium",
+    "description": "Premium patio lantern in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0253",
+    "name": "Navy Patio Lantern - Premium",
+    "description": "Premium patio lantern in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0254",
+    "name": "Olive Patio Lantern - Premium",
+    "description": "Premium patio lantern in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0255",
+    "name": "Slate Patio Lantern - Premium",
+    "description": "Premium patio lantern in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0256",
+    "name": "Coral Patio Lantern - Premium",
+    "description": "Premium patio lantern in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0257",
+    "name": "Sky Blue Patio Lantern - Premium",
+    "description": "Premium patio lantern in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 37.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0258",
+    "name": "Tan Patio Lantern - Premium",
+    "description": "Premium patio lantern in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 38.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0259",
+    "name": "Amber Patio Lantern - Premium",
+    "description": "Premium patio lantern in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 39.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0260",
+    "name": "Violet Patio Lantern - Premium",
+    "description": "Premium patio lantern in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 40.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0261",
+    "name": "Black Planter Stand - Standard",
+    "description": "Standard planter stand in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 23.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0262",
+    "name": "Ivory Planter Stand - Standard",
+    "description": "Standard planter stand in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 24.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0263",
+    "name": "Navy Planter Stand - Standard",
+    "description": "Standard planter stand in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 25.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0264",
+    "name": "Olive Planter Stand - Standard",
+    "description": "Standard planter stand in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0265",
+    "name": "Slate Planter Stand - Standard",
+    "description": "Standard planter stand in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0266",
+    "name": "Coral Planter Stand - Standard",
+    "description": "Standard planter stand in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0267",
+    "name": "Sky Blue Planter Stand - Standard",
+    "description": "Standard planter stand in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0268",
+    "name": "Tan Planter Stand - Standard",
+    "description": "Standard planter stand in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0269",
+    "name": "Amber Planter Stand - Standard",
+    "description": "Standard planter stand in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0270",
+    "name": "Violet Planter Stand - Standard",
+    "description": "Standard planter stand in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0271",
+    "name": "Black Planter Stand - Premium",
+    "description": "Premium planter stand in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0272",
+    "name": "Ivory Planter Stand - Premium",
+    "description": "Premium planter stand in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0273",
+    "name": "Navy Planter Stand - Premium",
+    "description": "Premium planter stand in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0274",
+    "name": "Olive Planter Stand - Premium",
+    "description": "Premium planter stand in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0275",
+    "name": "Slate Planter Stand - Premium",
+    "description": "Premium planter stand in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 38.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0276",
+    "name": "Coral Planter Stand - Premium",
+    "description": "Premium planter stand in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 39.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0277",
+    "name": "Sky Blue Planter Stand - Premium",
+    "description": "Premium planter stand in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 40.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0278",
+    "name": "Tan Planter Stand - Premium",
+    "description": "Premium planter stand in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 41.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0279",
+    "name": "Amber Planter Stand - Premium",
+    "description": "Premium planter stand in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 42.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0280",
+    "name": "Violet Planter Stand - Premium",
+    "description": "Premium planter stand in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 43.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0281",
+    "name": "Black Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 26.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0282",
+    "name": "Ivory Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 27.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0283",
+    "name": "Navy Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 28.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0284",
+    "name": "Olive Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 29.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0285",
+    "name": "Slate Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 30.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0286",
+    "name": "Coral Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 31.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0287",
+    "name": "Sky Blue Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 32.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0288",
+    "name": "Tan Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 33.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0289",
+    "name": "Amber Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 34.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0290",
+    "name": "Violet Garden Kneeling Pad - Standard",
+    "description": "Standard garden kneeling pad in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 35.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0291",
+    "name": "Black Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in black for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 36.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0292",
+    "name": "Ivory Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in ivory for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 37.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0293",
+    "name": "Navy Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in navy for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 38.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0294",
+    "name": "Olive Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in olive for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 39.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0295",
+    "name": "Slate Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in slate for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 40.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0296",
+    "name": "Coral Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in coral for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 42.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0297",
+    "name": "Sky Blue Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in sky blue for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 43.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0298",
+    "name": "Tan Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in tan for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 44.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0299",
+    "name": "Amber Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in amber for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 45.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0300",
+    "name": "Violet Garden Kneeling Pad - Premium",
+    "description": "Premium garden kneeling pad in violet for everyday use.",
+    "category": "Outdoor Living",
+    "price": {
+      "amount": 46.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  }
+]

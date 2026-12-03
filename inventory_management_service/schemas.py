@@ -111,22 +111,12 @@ class CreateProducts(RootModel[list[CreateProduct]]):
     root: list[CreateProduct] = Field(
         min_length=1,
         description=(
-            "Products to create: at least one, with distinct SKUs after trimming and uppercasing. "
-            "There is no upper limit. The request is atomic: either every product is created or none is."
+            "Products to create: at least one, with no upper limit. Each product is accepted "
+            "or rejected on its own: invalid products, products whose SKU is already used, and "
+            "products that repeat the SKU of an earlier product of the request are rejected, "
+            "and the others are created."
         ),
     )
-
-    def repeated_skus(self) -> list[tuple[int, int, str]]:
-        """(index, index of the first product with that SKU, SKU) for every product whose
-        canonical SKU an earlier product of the request already uses."""
-        first: dict[str, int] = {}
-        repeats = []
-        for index, product in enumerate(self.root):
-            if product.sku in first:
-                repeats.append((index, first[product.sku], product.sku))
-            else:
-                first[product.sku] = index
-        return repeats
 
 
 MAX_DELETE_BATCH = 100
@@ -167,6 +157,33 @@ class ProductResponse(CreateProduct):
     created_at: datetime = Field(alias="createdAt")
     updated_at: datetime = Field(alias="updatedAt")
     version: int
+
+
+class CreateProductsResult(BaseModel):
+    """Outcome of a create request. Every product of the request is either created or rejected."""
+
+    created_count: int = Field(alias="createdCount")
+    rejected_count: int = Field(alias="rejectedCount")
+    created_products: list[str] = Field(
+        alias="createdProducts", description="SKUs of the created products, in request order.",
+    )
+    rejected_products: list[str | None] = Field(alias="rejectedProducts", description=(
+        "SKUs of the rejected products, one per rejected product, in request order. A SKU is "
+        "canonical (trimmed and uppercased) when it is valid, as sent when it is an invalid "
+        "string, and null when it is missing or not a string."
+    ))
+    processing_time: str = Field(
+        alias="processingTime",
+        pattern=r"^([0-9]+\.[0-9]{2} seconds|[0-9]+ minutes?, [0-9]+ seconds?)$",
+        examples=["0.94 seconds", "2 minutes, 5 seconds"],
+        description=(
+            "Time the server spent on the request, from receiving the complete body to building "
+            "the response: parsing, validation, storage, and the response itself. Network "
+            "transfer is not included. Under a minute, it is seconds with two decimals, such as "
+            "\"12.47 seconds\"; from a minute on, whole minutes and seconds, such as "
+            "\"2 minutes, 5 seconds\"."
+        ),
+    )
 
 
 class ProductSort(StrEnum):

@@ -4,9 +4,10 @@ The services run against FakeSession (see conftest.py), which records every call
 Statements are inspected structurally with SQLAlchemy's ClauseElement.compare(),
 which ignores SQL formatting and parameter naming. Only rules that must hold even
 when PostgreSQL is unavailable are checked here. For creation: every product of a
-request, however many, streamed with one COPY in one transaction, one creation time,
-distinct random UUIDv4 ids, and the translation of a unique violation into every taken
-SKU. For reads: the soft-delete filter, identical
+request, however many, staged with one COPY and moved with one INSERT ... ON CONFLICT
+DO NOTHING in one READ COMMITTED transaction; the products whose SKU is taken
+reported in request order and not stored; one creation time; and distinct random UUIDv4
+ids. For reads: the soft-delete filter, identical
 criteria for the count and the page, the id tiebreaker, and the snapshot. For soft
 deletion: all or nothing, the state each product is left in, its timestamps, and the
 locking query. What the SQL actually returns (search, case-insensitive category,
@@ -18,13 +19,11 @@ import re
 import time
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
-from types import SimpleNamespace
 from uuid import uuid4
 
 import psycopg
 import pytest
 from psycopg.types.json import Jsonb
-from sqlalchemy import String, any_, literal
 from sqlalchemy.dialects import postgresql
 from sqlalchemy.exc import OperationalError
 from sqlalchemy.sql.elements import BooleanClauseList
@@ -32,12 +31,15 @@ from sqlalchemy.sql.elements import BooleanClauseList
 from inventory_management_service.models import Product
 from inventory_management_service.schemas import CreateProduct, ProductQuery
 from inventory_management_service.service import (
-    DuplicateSkus,
+    CreatedProducts,
     ProductNotFound,
     ProductsNotFound,
     ProductSlice,
     COPY_COLUMNS,
     COPY_PRODUCTS,
+    COPY_TYPES,
+    INSERT_PRODUCTS,
+    STAGE_PRODUCTS,
     create_products,
     get_product,
     list_products,
@@ -75,17 +77,6 @@ def query(**params) -> ProductQuery:
     return ProductQuery.model_validate(params)
 
 
-def integrity_error(error_class=psycopg.errors.UniqueViolation, constraint="uk_products_sku"):
-    """A psycopg integrity error, as COPY raises it, naming the violated constraint."""
-
-    class Violation(error_class):
-        @property
-        def diag(self):
-            return SimpleNamespace(constraint_name=constraint)
-
-    return Violation(f"violates constraint {constraint}")
-
-
 # ---------------------------------------------------------------------------
 # create_products
 # ---------------------------------------------------------------------------
@@ -103,14 +94,19 @@ def many_commands(payload, count):
 
 
 def copied(fake_session):
-    """The rows of every COPY, as dicts keyed by column."""
+    """The stored rows, as dicts keyed by column."""
     return [dict(zip(COPY_COLUMNS, row)) for row in fake_session.copied]
+
+
+CREATE_EVENTS = ["begin", "connection", "execute", "copy-types", "copy", "execute", "commit"]
 
 
 def test_create_maps_the_command_to_a_new_product(fake_session, payload):
     command = CreateProduct.model_validate(payload)
     before = datetime.now(UTC)
-    (product,) = create_products(fake_session, [command])
+    result = create_products(fake_session, [command])
+    (product,) = result.created
+    assert result.taken == []
 
     assert ("commit",) in fake_session.events
     assert product.id.version == 4
@@ -128,43 +124,94 @@ def test_create_maps_the_command_to_a_new_product(fake_session, payload):
     assert product.created_at == product.updated_at
     assert product.created_at.tzinfo is UTC
     assert before <= product.created_at <= datetime.now(UTC)
-    # Stored: the row written by COPY holds exactly the returned values.
+    # Stored: the row holds exactly the returned values.
     (row,) = copied(fake_session)
     attributes = row.pop("attributes")
     assert isinstance(attributes, Jsonb) and attributes.obj == {"brand": "Dell"}
     assert row == {column: getattr(product, column) for column in row}
 
 
-def test_create_copies_every_product_in_one_transaction(fake_session, payload):
-    products = create_products(fake_session, commands(payload, "A-1", "B-2", "C-3"))
-    assert [product.sku for product in products] == ["A-1", "B-2", "C-3"]    # request order
+def test_create_stages_and_inserts_every_product_in_one_transaction(fake_session, payload):
+    result = create_products(fake_session, commands(payload, "A-1", "B-2", "C-3"))
+    assert [product.sku for product in result.created] == ["A-1", "B-2", "C-3"]    # request order
     assert [row["sku"] for row in copied(fake_session)] == ["A-1", "B-2", "C-3"]
-    kinds = [event[0] for event in fake_session.events]
-    assert kinds == ["begin", "connection", "copy", "commit"]     # one COPY, one transaction
-    (copy,) = [event for event in fake_session.events if event[0] == "copy"]
-    assert copy[1] == COPY_PRODUCTS
-    assert fake_session.statements == []            # no query when nothing conflicts
+    assert [event[0] for event in fake_session.events] == CREATE_EVENTS
+    statements = [event[1] for event in fake_session.events if event[0] in ("execute", "copy")]
+    assert statements == [STAGE_PRODUCTS, COPY_PRODUCTS, INSERT_PRODUCTS]
 
 
-def test_copy_writes_every_column_that_create_sets():
-    assert COPY_PRODUCTS == (
-        "COPY products (id, sku, name, description, category, price_amount, price_currency, "
-        "unit_of_measure, attributes, status, created_at, updated_at, version) FROM STDIN"
+def test_create_runs_at_read_committed(fake_session, payload):
+    # Under REPEATABLE READ or SERIALIZABLE, ON CONFLICT would fail on a SKU that a
+    # concurrent request committed meanwhile, instead of skipping it.
+    create_products(fake_session, commands(payload, "A-1"))
+    assert fake_session.events[1] == ("connection", {"isolation_level": "READ COMMITTED"})
+
+
+def test_create_statements():
+    columns = (
+        "id, sku, name, description, category, price_amount, price_currency, "
+        "unit_of_measure, attributes, status, created_at, updated_at, version"
+    )
+    assert STAGE_PRODUCTS == "CREATE TEMPORARY TABLE new_products (LIKE products) ON COMMIT DROP"
+    assert COPY_PRODUCTS == f"COPY new_products ({columns}) FROM STDIN (FORMAT BINARY)"
+    assert INSERT_PRODUCTS == (
+        f"INSERT INTO products ({columns}) SELECT {columns} FROM new_products ORDER BY sku "
+        "ON CONFLICT ON CONSTRAINT uk_products_sku DO NOTHING RETURNING sku"
     )
     # Every mapped column except deleted_at, which stays NULL for a new product.
     assert set(COPY_COLUMNS) == {column.name for column in Product.__table__.columns} - {"deleted_at"}
 
 
+def test_binary_copy_declares_the_type_of_every_column(fake_session, payload):
+    create_products(fake_session, commands(payload, "A-1"))
+    assert ("copy-types", COPY_TYPES) in fake_session.events
+    # The declared types are the PostgreSQL types of the mapped columns, without modifiers.
+    aliases = {"timestamp with time zone": "timestamptz", "bigint": "int8"}
+    columns = Product.__table__.columns
+    actual = [
+        aliases.get(name, name) for name in (
+            re.sub(r"\(.*\)", "", columns[column].type.compile(dialect=postgresql.dialect())).lower()
+            for column in COPY_COLUMNS
+        )
+    ]
+    assert list(COPY_TYPES) == actual
+
+
+def test_create_reports_taken_skus_and_stores_the_others(fake_session, payload):
+    fake_session.stored_skus |= {"B-2", "D-4", "UNRELATED"}
+    result = create_products(fake_session, commands(payload, "A-1", "b-2", "C-3", "d-4"))
+    assert [product.sku for product in result.created] == ["A-1", "C-3"]
+    assert result.taken == ["B-2", "D-4"]              # canonical SKUs, in request order
+    assert [row["sku"] for row in copied(fake_session)] == ["A-1", "C-3"]
+    assert [event[0] for event in fake_session.events] == CREATE_EVENTS    # one transaction
+
+
+def test_create_with_every_sku_taken_stores_nothing(fake_session, payload):
+    fake_session.stored_skus |= {"A-1", "B-2"}
+    result = create_products(fake_session, commands(payload, "A-1", "B-2"))
+    assert result == CreatedProducts([], ["A-1", "B-2"])
+    assert fake_session.copied == []
+
+
+def test_create_returns_only_the_products_the_database_stored(fake_session, payload):
+    # The RETURNING rows decide: whatever the database skipped is reported as taken.
+    products = commands(payload, "A-1", "B-2")
+    fake_session.stored_skus.add("B-2")
+    result = create_products(fake_session, products)
+    assert {product.sku for product in result.created} | set(result.taken) == {"A-1", "B-2"}
+    assert not {product.sku for product in result.created} & set(result.taken)
+
+
 @pytest.mark.parametrize("count", [1, 100, 101, 10_000])
 def test_create_has_no_batch_limit(fake_session, payload, count):
-    products = create_products(fake_session, many_commands(payload, count))
-    assert len(products) == len(fake_session.copied) == count
-    # However many products, one COPY in one transaction.
-    assert [event[0] for event in fake_session.events] == ["begin", "connection", "copy", "commit"]
+    result = create_products(fake_session, many_commands(payload, count))
+    assert len(result.created) == len(fake_session.copied) == count
+    # However many products, one COPY and one INSERT in one transaction.
+    assert [event[0] for event in fake_session.events] == CREATE_EVENTS
 
 
 def test_create_gives_a_request_one_time_and_distinct_uuid4_ids(fake_session, payload):
-    products = create_products(fake_session, many_commands(payload, 5000))
+    products = create_products(fake_session, many_commands(payload, 5000)).created
     # One creation time for the request; random UUIDv4 ids are distinct.
     # Ordering within a timestamp is determined by the id tiebreaker.
     assert len({(product.created_at, product.updated_at) for product in products}) == 1
@@ -174,19 +221,19 @@ def test_create_gives_a_request_one_time_and_distinct_uuid4_ids(fake_session, pa
 
 
 def test_create_gives_products_of_separate_requests_distinct_ids(fake_session, payload):
-    ids = [create_products(fake_session, commands(payload, "A-1"))[0].id for _ in range(50)]
+    ids = [create_products(fake_session, commands(payload, f"A-{n}")).created[0].id for n in range(50)]
     assert len(set(ids)) == 50
     assert all(product_id.version == 4 for product_id in ids)
 
 
 def test_create_trims_the_description(fake_session, payload):
     command = CreateProduct.model_validate(payload | {"description": "  15-inch laptop  "})
-    assert create_products(fake_session, [command])[0].description == "15-inch laptop"
+    assert create_products(fake_session, [command]).created[0].description == "15-inch laptop"
 
 
 def test_create_keeps_a_missing_description_null(fake_session, payload):
     del payload["description"]
-    assert create_products(fake_session, [CreateProduct.model_validate(payload)])[0].description is None
+    assert create_products(fake_session, [CreateProduct.model_validate(payload)]).created[0].description is None
 
 
 def test_create_maps_each_command_separately(fake_session, payload):
@@ -195,7 +242,7 @@ def test_create_maps_each_command_separately(fake_session, payload):
         "sku": "box-1", "name": "Box", "description": " Cardboard ", "category": "PACKAGING",
         "price": {"amount": "0.5", "currency": "USD"}, "unitOfMeasure": "BOX", "attributes": {},
     })
-    a, b = create_products(fake_session, [first, second])
+    a, b = create_products(fake_session, [first, second]).created
     assert (a.sku, a.name, a.description, a.unit_of_measure) == ("LAP-DELL-1", "Dell XPS", None, "PIECE")
     assert (b.sku, b.name, b.description, b.category) == ("BOX-1", "Box", "Cardboard", "PACKAGING")
     assert (b.price_amount, b.price_currency, b.unit_of_measure, b.attributes) == (Decimal("0.5"), "USD", "BOX", {})
@@ -203,101 +250,29 @@ def test_create_maps_each_command_separately(fake_session, payload):
 
 
 def test_create_of_no_products_touches_nothing(fake_session):
-    assert create_products(fake_session, []) == []
+    assert create_products(fake_session, []) == CreatedProducts([], [])
     assert fake_session.events == []
 
 
 def test_create_refuses_repeated_skus_without_touching_the_database(fake_session, payload):
-    # The API rejects these with 400. Called directly, the service must not report
-    # its own repeat as a conflict with stored data.
+    # The API rejects these. Called directly, the service must not report its own
+    # repeat as a product taken by stored data.
     with pytest.raises(ValueError, match="distinct"):
         create_products(fake_session, commands(payload, "A-1", "B-2", " a-1 "))
     assert fake_session.events == []
 
 
-def sku_lookup_matches(statement, skus):
-    """The lookup selects the SKU of every stored product with one of `skus`, deleted or not,
-    passing the SKUs as one array parameter."""
-    return (
-        [column.name for column in statement.selected_columns] == ["sku"]
-        and statement.whereclause.compare(Product.sku == any_(literal(skus, postgresql.ARRAY(String))))
-    )
-
-
-def test_create_translates_a_duplicate_sku_into_every_taken_sku(fake_session, payload):
-    fake_session.commit_error = integrity_error()
-    # The lookup after the rollback finds two of the requested SKUs, in any order.
-    fake_session.results.append(["D-4", "B-2"])
-    with pytest.raises(DuplicateSkus) as raised:
-        create_products(fake_session, commands(payload, "A-1", "B-2", "C-3", "d-4"))
-    assert raised.value.skus == ["B-2", "D-4"]        # canonical SKUs, in request order
-    assert fake_session.copied == []                  # the COPY's transaction rolled back
-    assert isinstance(raised.value.__cause__, psycopg.errors.UniqueViolation)
-    # The COPY rolled back; the lookup ran in a new transaction, after it.
-    kinds = [event[0] for event in fake_session.events]
-    assert kinds == ["begin", "connection", "copy", "rollback", "begin", "scalars", "commit"]
-    (lookup,) = fake_session.statements
-    # Soft-deleted products keep their SKU reserved, so the lookup does not filter them out.
-    assert sku_lookup_matches(lookup, ["A-1", "B-2", "C-3", "D-4"])
-    assert not sku_lookup_matches(lookup, ["A-1", "B-2", "C-3"])
-
-
-def test_create_looks_up_any_number_of_skus_with_one_parameter(fake_session, payload):
-    # PostgreSQL accepts at most 65,535 bind parameters per statement.
-    skus = [f"SKU-{n}" for n in range(70_000)]
-    fake_session.commit_error = integrity_error()
-    fake_session.results.append(["SKU-69999"])
-    with pytest.raises(DuplicateSkus) as raised:
-        create_products(fake_session, many_commands(payload, len(skus)))
-    assert raised.value.skus == ["SKU-69999"]
-    (lookup,) = fake_session.statements
-    compiled = lookup.compile(dialect=postgresql.dialect())
-    assert len(compiled.params) == 1
-    assert list(compiled.params.values()) == [skus]
-
-
-def test_create_reraises_a_sku_violation_when_no_sku_is_taken(fake_session, payload):
-    # Products are never physically deleted, so the lookup should find the conflict.
-    # If it does not, the failure is unexpected and must not be hidden.
-    error = integrity_error()
-    fake_session.commit_error = error
-    fake_session.results.append([])
-    with pytest.raises(psycopg.IntegrityError) as raised:
-        create_products(fake_session, commands(payload, "A-1"))
-    assert raised.value is error
-
-
-@pytest.mark.parametrize(("error_class", "constraint"), [
-    (psycopg.errors.UniqueViolation, "pk_products"),                 # unique violation of another constraint
-    (psycopg.errors.CheckViolation, "ck_products_name_not_blank"),   # check violation
-    (psycopg.errors.NotNullViolation, None),                         # not-null violation
-    (psycopg.IntegrityError, None),                                  # driver error without a SQLSTATE
-])
-def test_create_reraises_other_integrity_errors(fake_session, payload, error_class, constraint):
-    fake_session.commit_error = integrity_error(error_class, constraint)
-    with pytest.raises(error_class):
-        create_products(fake_session, commands(payload, "A-1", "B-2"))
-    assert fake_session.statements == []              # no SKU lookup
-
-
 @pytest.mark.parametrize("error", [
-    psycopg.OperationalError("server closed the connection"),       # raised by COPY on the driver
+    psycopg.errors.CheckViolation("violates check constraint"),       # not a SKU conflict
+    psycopg.errors.UniqueViolation("violates pk_products"),           # ON CONFLICT covers only the SKU
+    psycopg.OperationalError("server closed the connection"),
     OperationalError("COMMIT", {}, Exception("server closed the connection")),
-], ids=["driver", "sqlalchemy"])
-def test_create_propagates_database_failures(fake_session, payload, error):
+], ids=["check-violation", "other-unique-violation", "driver", "sqlalchemy"])
+def test_create_propagates_database_failures_and_stores_nothing(fake_session, payload, error):
     fake_session.commit_error = error
     with pytest.raises(type(error)):
-        create_products(fake_session, commands(payload, "A-1"))
-    assert fake_session.statements == []
-
-
-def test_create_propagates_a_failed_sku_lookup(fake_session, payload):
-    fake_session.commit_error = integrity_error()
-    lost = OperationalError("SELECT", {}, Exception("server closed the connection"))
-    fake_session.results.append(lost)
-    with pytest.raises(OperationalError) as raised:
-        create_products(fake_session, commands(payload, "A-1"))
-    assert raised.value is lost
+        create_products(fake_session, commands(payload, "A-1", "B-2"))
+    assert fake_session.copied == []
     assert ("commit",) not in fake_session.events
 
 

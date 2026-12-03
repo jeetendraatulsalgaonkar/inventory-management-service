@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0401",
+    "name": "Black Key Rack - Standard - Series 4",
+    "description": "Standard key rack in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 18.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0402",
+    "name": "Ivory Key Rack - Standard - Series 4",
+    "description": "Standard key rack in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 19.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0403",
+    "name": "Navy Key Rack - Standard - Series 4",
+    "description": "Standard key rack in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 20.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0404",
+    "name": "Olive Key Rack - Standard - Series 4",
+    "description": "Standard key rack in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 21.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0405",
+    "name": "Slate Key Rack - Standard - Series 4",
+    "description": "Standard key rack in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 22.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0406",
+    "name": "Coral Key Rack - Standard - Series 4",
+    "description": "Standard key rack in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 23.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0407",
+    "name": "Sky Blue Key Rack - Standard - Series 4",
+    "description": "Standard key rack in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 24.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0408",
+    "name": "Tan Key Rack - Standard - Series 4",
+    "description": "Standard key rack in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 25.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0409",
+    "name": "Amber Key Rack - Standard - Series 4",
+    "description": "Standard key rack in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 26.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0410",
+    "name": "Violet Key Rack - Standard - Series 4",
+    "description": "Standard key rack in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0411",
+    "name": "Black Key Rack - Premium - Series 4",
+    "description": "Premium key rack in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0412",
+    "name": "Ivory Key Rack - Premium - Series 4",
+    "description": "Premium key rack in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0413",
+    "name": "Navy Key Rack - Premium - Series 4",
+    "description": "Premium key rack in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0414",
+    "name": "Olive Key Rack - Premium - Series 4",
+    "description": "Premium key rack in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0415",
+    "name": "Slate Key Rack - Premium - Series 4",
+    "description": "Premium key rack in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0416",
+    "name": "Coral Key Rack - Premium - Series 4",
+    "description": "Premium key rack in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0417",
+    "name": "Sky Blue Key Rack - Premium - Series 4",
+    "description": "Premium key rack in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0418",
+    "name": "Tan Key Rack - Premium - Series 4",
+    "description": "Premium key rack in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0419",
+    "name": "Amber Key Rack - Premium - Series 4",
+    "description": "Premium key rack in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0420",
+    "name": "Violet Key Rack - Premium - Series 4",
+    "description": "Premium key rack in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0421",
+    "name": "Black Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 21.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0422",
+    "name": "Ivory Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 22.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0423",
+    "name": "Navy Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 23.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0424",
+    "name": "Olive Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 24.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0425",
+    "name": "Slate Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 25.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0426",
+    "name": "Coral Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 26.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0427",
+    "name": "Sky Blue Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0428",
+    "name": "Tan Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0429",
+    "name": "Amber Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0430",
+    "name": "Violet Shoe Organizer - Standard - Series 4",
+    "description": "Standard shoe organizer in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0431",
+    "name": "Black Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0432",
+    "name": "Ivory Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0433",
+    "name": "Navy Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0434",
+    "name": "Olive Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0435",
+    "name": "Slate Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0436",
+    "name": "Coral Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0437",
+    "name": "Sky Blue Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0438",
+    "name": "Tan Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0439",
+    "name": "Amber Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0440",
+    "name": "Violet Shoe Organizer - Premium - Series 4",
+    "description": "Premium shoe organizer in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0441",
+    "name": "Black Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 24.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0442",
+    "name": "Ivory Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 25.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0443",
+    "name": "Navy Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 26.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0444",
+    "name": "Olive Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0445",
+    "name": "Slate Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0446",
+    "name": "Coral Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0447",
+    "name": "Sky Blue Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0448",
+    "name": "Tan Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0449",
+    "name": "Amber Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0450",
+    "name": "Violet Shelf Basket - Standard - Series 4",
+    "description": "Standard shelf basket in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0451",
+    "name": "Black Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0452",
+    "name": "Ivory Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0453",
+    "name": "Navy Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0454",
+    "name": "Olive Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0455",
+    "name": "Slate Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0456",
+    "name": "Coral Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 39.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0457",
+    "name": "Sky Blue Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0458",
+    "name": "Tan Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0459",
+    "name": "Amber Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 42.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0460",
+    "name": "Violet Shelf Basket - Premium - Series 4",
+    "description": "Premium shelf basket in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 44.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0461",
+    "name": "Black Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 27.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0462",
+    "name": "Ivory Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 28.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0463",
+    "name": "Navy Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0464",
+    "name": "Olive Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 30.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0465",
+    "name": "Slate Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0466",
+    "name": "Coral Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0467",
+    "name": "Sky Blue Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0468",
+    "name": "Tan Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0469",
+    "name": "Amber Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0470",
+    "name": "Violet Drawer Insert - Standard - Series 4",
+    "description": "Standard drawer insert in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0471",
+    "name": "Black Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0472",
+    "name": "Ivory Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0473",
+    "name": "Navy Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 39.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0474",
+    "name": "Olive Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0475",
+    "name": "Slate Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0476",
+    "name": "Coral Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 42.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0477",
+    "name": "Sky Blue Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 43.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0478",
+    "name": "Tan Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 44.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0479",
+    "name": "Amber Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 45.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0480",
+    "name": "Violet Drawer Insert - Premium - Series 4",
+    "description": "Premium drawer insert in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 46.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0481",
+    "name": "Black Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 29.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0482",
+    "name": "Ivory Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 31.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0483",
+    "name": "Navy Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 32.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0484",
+    "name": "Olive Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 33.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0485",
+    "name": "Slate Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 34.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0486",
+    "name": "Coral Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 35.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0487",
+    "name": "Sky Blue Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 36.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0488",
+    "name": "Tan Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 37.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0489",
+    "name": "Amber Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 38.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0490",
+    "name": "Violet Mail Holder - Standard - Series 4",
+    "description": "Standard mail holder in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 39.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0491",
+    "name": "Black Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in black for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 40.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0492",
+    "name": "Ivory Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in ivory for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 41.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0493",
+    "name": "Navy Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in navy for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 42.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0494",
+    "name": "Olive Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in olive for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 43.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0495",
+    "name": "Slate Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in slate for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 44.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0496",
+    "name": "Coral Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in coral for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 45.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0497",
+    "name": "Sky Blue Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in sky blue for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 46.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0498",
+    "name": "Tan Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in tan for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 47.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0499",
+    "name": "Amber Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in amber for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 48.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0500",
+    "name": "Violet Mail Holder - Premium - Series 4",
+    "description": "Premium mail holder in violet for everyday use.",
+    "category": "Home Organization",
+    "price": {
+      "amount": 49.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

@@ -117,48 +117,79 @@ curl -s -X POST http://localhost:8000/api/v1/products -H 'Content-Type: applicat
   -d '[{"sku":"lap-dell-2","name":"Dell XPS 13","category":"ELECTRONICS","price":{"amount":1199.5,"currency":"EUR"},"unitOfMeasure":"PIECE","attributes":{}}]'
 ```
 
-The request is atomic: the products are stored in one transaction, so either every product is created or none is, however many there are. They share one `createdAt`, and their UUIDv4 ids are random. Chronological sorting uses `createdAt`, with `id` as a deterministic tiebreaker; products from the same batch share a timestamp and are not guaranteed to appear in request order. See [Large requests](#large-requests) for how large requests are processed and how long they take.
+Each product is created or rejected on its own. A product is rejected when it is invalid, when a stored product already uses its SKU (soft-deleted products keep their SKUs reserved), or when an earlier product of the same request uses its SKU. The other products are created, in one transaction. They share one `createdAt`, and their UUIDv4 ids are random. Chronological sorting uses `createdAt`, with `id` as a deterministic tiebreaker; products from the same batch share a timestamp and are not guaranteed to appear in request order. See [Large requests](#large-requests) for how large requests are processed and how long they take.
 
-- **201 Created** returns a JSON array of the created products, in request order. Each has a UUIDv4 `id`, canonical `sku`, `status: ACTIVE`, UTC `createdAt` and `updatedAt`, and optimistic-locking `version: 0`. Read a product at `/api/v1/products/{id}` ([Get a product](#get-a-product)). The response has no `Location` header, because a request can create several resources.
-- **400 Bad Request**: nothing was created. The `detail` names the cause:
+The response reports the outcome of every product and how long the server took:
 
-  | Request | `type` | `detail` |
-  | --- | --- | --- |
-  | No body, or only whitespace | `malformed-request` | `The request body is missing. Send a JSON array of at least 1 product.` |
-  | JSON `null` | `malformed-request` | `The request body is null. Send a JSON array of at least 1 product.` |
-  | Invalid JSON, including `NaN` and `Infinity` | `malformed-request` | `The request body is not valid JSON. ...` |
-  | A JSON object, such as a single product without the array (the former request format) | `malformed-request` | `The request body must be a JSON array of products, not a single product object. ...` |
-  | A JSON string, number, or boolean | `malformed-request` | `The request body must be a JSON array of products, not a JSON string.` (or `number`, `boolean`) |
-  | `[]` | `validation-error` | `The product list is empty. Send a JSON array of at least 1 product.` |
-  | Invalid products | `malformed-request` if any error is a wrong JSON type, an element that is not an object, or an unknown property; otherwise `validation-error` | `The request contains 3 invalid field(s) in 2 product(s). No product was created.` |
-  | Two products with the same SKU after trimming and uppercasing | `validation-error` | As for invalid products, with `{"field": "2.sku", "message": "repeats the SKU 'LAP-DELL-1' of product 0"}` |
+```json
+{
+  "createdCount": 2,
+  "rejectedCount": 4,
+  "createdProducts": ["MIX-NEW-1", "MIX-NEW-2"],
+  "rejectedProducts": ["MIX-NEW-1", "DEMO-LAPTOP-001", "bad sku", null],
+  "processingTime": "0.03 seconds"
+}
+```
 
-  The number of products never causes a 400. The `errors` entries name each field by the product's zero-based index in the array, such as `0.sku`, `1.price.amount`, or `3` for an element that is not an object. They are sorted by index, then by field. At most the first 1,000 are listed, so that a large rejected request does not produce a huge response; the `detail` still counts all of them and then says `The first 1000 are listed.`
-- **409 Conflict** with `urn:inventra:problem:duplicate-sku` when a SKU is already used, also by a soft-deleted product. `skus` lists every such canonical SKU in request order, not only the first one found. Nothing was created. PostgreSQL enforces uniqueness during insert, including when requests race: a request that inserts a SKU that a concurrent request has inserted but not yet committed waits for it, then returns this 409 if that request committed, at every default isolation level.
-- **415 Unsupported Media Type** covers a body sent without a JSON media type. Unexpected failures return a generic **500**. Errors use RFC 9457 `application/problem+json`.
+This is the response to six products: `mix-new-1`, a repeat of `MIX-NEW-1`, the taken `demo-laptop-001`, one with the invalid SKU `bad sku`, a `null` element, and `mix-new-2`.
+
+- `createdCount` and `rejectedCount` add up to the number of products in the request.
+- `createdProducts` lists the SKUs of the created products, canonical (trimmed and uppercased), in request order. Read a created product with [List products](#list-products), for example `?search=MIX-NEW-1`, and then [Get a product](#get-a-product) by its `id`.
+- `rejectedProducts` lists the SKU of each rejected product, one entry per product, in request order. A SKU can therefore appear in both lists when a request repeats it. A rejected SKU is canonical when it is valid, as sent when it is an invalid string, and `null` when it is missing or not a string.
+- `processingTime` is the time that the server spent on the request: from receiving the complete request body to building the response, covering parsing, validation, storage, and the response itself. Sending the request and the response over the network is not included, so clients measure a longer time. Under a minute, it is given in seconds with two decimals, such as `"0.94 seconds"` or `"12.47 seconds"`. From a minute on, it is given in whole minutes and seconds, such as `"1 minute, 5 seconds"` or `"2 minutes, 0 seconds"`, with singular units for 1. The time is rounded before the unit is chosen, so 59.996 seconds is `"1 minute, 0 seconds"`. Minutes keep counting past an hour, as in `"61 minutes, 1 second"`.
+
+A product is rejected when:
+
+- it breaks the [validation rules](#validation-rules) or is not a JSON object;
+- a stored product, possibly soft-deleted, already uses its SKU, including a product that a concurrent request committed first;
+- an earlier valid product of the same request has the same SKU after trimming and uppercasing. That first product is the one processed, and an invalid product does not claim its SKU.
+
+The response does not say which of these applies to a product, or which field of an invalid product is wrong. Check the product against the validation rules, or send it alone: a request with only invalid products returns 400, and one with only taken SKUs returns 409.
+
+The status code depends on whether anything was created:
+
+- **201 Created** when at least one product was created, even if others were rejected. The response has no `Location` header, because a request can create several resources.
+- **409 Conflict** with `urn:inventra:problem:duplicate-sku` when no product was created and at least one was rejected as `duplicate-sku` or `repeated-sku`.
+- **400 Bad Request** with `urn:inventra:problem:validation-error` when no product was created because every product is invalid.
+
+The 409 and 400 responses are RFC 9457 `application/problem+json` documents. They carry the same outcome members as the 201 response, with `createdCount` 0 and an empty `createdProducts`. Their `detail` counts the products with a taken SKU and the invalid ones, for example `No product was created: 1 product(s) have a SKU that is already used and 1 product(s) are invalid.`
+
+A request whose body is not a non-empty array of products is rejected as a whole with **400**. No product is examined, and the `detail` names the cause:
+
+| Request | `type` | `detail` |
+| --- | --- | --- |
+| No body, or only whitespace | `malformed-request` | `The request body is missing. Send a JSON array of at least 1 product.` |
+| JSON `null` | `malformed-request` | `The request body is null. Send a JSON array of at least 1 product.` |
+| Invalid JSON, including `NaN` and `Infinity` | `malformed-request` | `The request body is not valid JSON. ...` |
+| A JSON object, such as a single product without the array (the former request format) | `malformed-request` | `The request body must be a JSON array of products, not a single product object. ...` |
+| A JSON string, number, or boolean | `malformed-request` | `The request body must be a JSON array of products, not a JSON string.` (or `number`, `boolean`) |
+| `[]` | `validation-error` | `The product list is empty. Send a JSON array of at least 1 product.` |
+
+The number of products never causes a 400. **415 Unsupported Media Type** covers a body sent without a JSON media type. Unexpected failures return a generic **500**.
+
+PostgreSQL decides which SKUs are taken, during the insert itself. When requests race for a SKU, exactly one of them creates it; a request that finds the SKU inserted but not yet committed by another one waits for it, then rejects it as `duplicate-sku` if the other request committed and creates it otherwise. This works at every default isolation level, because create always runs at READ COMMITTED. Products are inserted in SKU order, so concurrent requests with overlapping SKUs in any order cannot deadlock.
 
 ### Large requests
 
 Every step is streamlined for large requests:
 
-- **Storage.** All rows are streamed to PostgreSQL with a single `COPY` in one transaction, instead of one `INSERT` per product or per batch. `COPY` enforces the same constraints, unique index, and row locks as `INSERT`. Measured against the alternatives for 10,000 products, `COPY` took 0.19 s, the previous ORM inserts 2.9 s, and multi-row `INSERT` statements of 100 products each 5.0 s; for 100,000 products, 2.0 s against 23 to 53 s. Splitting the request into separately committed batches would not be faster, and a failure halfway would leave part of the request stored.
-- **Concurrency.** Parsing and validating the body is CPU-bound work in proportion to its size. It runs in a worker thread, like the database work, so the event loop keeps serving other requests while a large request is processed. Concurrent requests run in parallel; the tests create eight batches at the same time.
-- **Validation** uses precompiled patterns and a fast path for currency codes. It checks every product and repeated SKUs across the whole request before anything is stored.
-- **Serialization.** Create, get, and list share one serializer that assembles each product from values encoded by the standard library's C JSON encoder. It keeps exact JSON-number prices, and its output is byte for byte the same as before.
-- **Conflicts.** The SKU lookup after a unique violation passes all SKUs as one array parameter, so it works for any number of products. PostgreSQL accepts at most 65,535 bind parameters per statement.
+- **Storage.** All products of the request are streamed with one binary `COPY` into a temporary staging table. One `INSERT ... SELECT ... ON CONFLICT ON CONSTRAINT uk_products_sku DO NOTHING RETURNING sku` then moves them into `products`. PostgreSQL skips each row whose SKU is taken and returns the SKUs it stored, race-free and in one transaction. The role needs the default `TEMPORARY` privilege on the database; the staging table is dropped at commit. For comparison, 10,000 products took 2.9 s with the previous ORM inserts and 5.0 s with multi-row `INSERT` statements of 100 products each. Per-product `INSERT`s or separately committed batches would not be faster.
+- **Concurrency.** Parsing and validating the body is CPU-bound work in proportion to its size. It runs in a worker thread, like the database work, so the event loop keeps serving other requests while a large request is processed. Concurrent requests run in parallel; the tests create eight batches at the same time, and overlapping batches in opposite orders.
+- **Validation** uses precompiled patterns and a fast path for currency codes.
+- **Response.** The create response lists SKUs, not product representations, so its size stays small: about 15 bytes per product. Get and list share one serializer that assembles each product from values encoded by the standard library's C JSON encoder, with exact JSON-number prices.
 
-End-to-end times over HTTP against one uvicorn process and PostgreSQL 16, measured on a 4-core development VM with shared storage. The range covers repeated runs:
+End-to-end times over HTTP against one uvicorn process and PostgreSQL 16, measured on a 4-core development VM with shared storage. The range covers repeated runs. The client time includes the network transfer; the server time is the reported `processingTime`:
 
-| Products | Request body | Response | Time | Server memory (peak RSS) |
-| --- | --- | --- | --- | --- |
-| 10,000 | 2.4 MB | 4.1 MB | 0.6 to 1.1 s | 150 MB |
-| 50,000 | 12 MB | 21 MB | 4.1 to 4.6 s | 330 MB |
-| 100,000 | 25 MB | 41 MB | 11 to 14 s | 580 MB |
-| 200,000 | 49 MB | 82 MB | about 36 s | 1 GB |
+| Products | Request body | Response | Client time | Server time | Server memory (peak RSS) |
+| --- | --- | --- | --- | --- | --- |
+| 10,000 | 2.4 MB | 0.2 MB | 1.0 to 1.3 s | 0.9 to 1.2 s | 140 MB |
+| 10,000, of which 1,000 SKUs are taken | 2.4 MB | 0.2 MB | 1.0 s | 1.0 s | 140 MB |
+| 50,000 | 12 MB | 0.8 MB | 6.0 to 6.1 s | 5.8 s | 300 MB |
+| 100,000 | 25 MB | 1.7 MB | 12.5 to 19.6 s | 12.3 to 19.1 s | 490 MB |
 
-Up to about 50,000 products, the time grows in proportion to the number of products. Beyond that, Python's garbage collector spends more time on the larger heap. While the VM's disk was contended, some runs took several times longer. Before these changes, 10,000 products took about 3.8 s and 100,000 about 58 s in-process, without HTTP. A test posts 10,000 products to a running server with a 30-second client timeout.
+During periods of disk contention on the VM, some runs took several times longer. Before these changes, 10,000 products took about 3.8 s and 100,000 about 58 s in-process. A test posts 10,000 products to a running server with a 30-second client timeout.
 
-A synchronous request is still limited by server memory, about 5 KB per product at peak, and by the timeouts of proxies and clients. Clients with millions of products, or deployments behind short proxy timeouts, should send them in several requests of, for example, 10,000 to 50,000 products. Each request is atomic on its own. See [Extension points](#extension-points) for an asynchronous import.
+A synchronous request is still limited by server memory, about 5 KB per product at peak, and by the timeouts of proxies and clients. Clients with millions of products, or deployments behind short proxy timeouts, should send them in several requests of, for example, 10,000 to 50,000 products. See [Extension points](#extension-points) for an asynchronous import.
 
 ### Validation rules
 
@@ -176,16 +207,18 @@ The fields of each product follow these rules:
 
 ## Get a product
 
-`GET /api/v1/products/{productId}` returns the product with the same representation as each item of the create response: `id` first, then the product fields, with an exact JSON-number price, canonical SKU, UTC timestamps, and `version`. Create, get, and list share one serializer, so the three representations are identical. `status` can be `ACTIVE`, `INACTIVE`, or `DISCONTINUED`; create always returns `ACTIVE`.
+`GET /api/v1/products/{productId}` returns the product with the same representation as each item of List products: `id` first, then the product fields, with an exact JSON-number price, canonical SKU, UTC timestamps, and `version`. Get and list share one serializer, so both representations are identical. `status` can be `ACTIVE`, `INACTIVE`, or `DISCONTINUED`; every created product starts as `ACTIVE`.
 
 ```bash
 B=http://localhost:8000/api/v1/products
 # A seeded product (sample IDs are fixed by the seed migration).
 curl -s "$B/01a1b052-ec7c-76db-a862-e0da4baa5110"
-# Read a product that a create request returned.
-ID=$(curl -s -X POST "$B" -H 'Content-Type: application/json' \
-  -d '[{"sku":"lap-dell-3","name":"Dell XPS 13","category":"ELECTRONICS","price":{"amount":1199.5,"currency":"EUR"},"unitOfMeasure":"PIECE","attributes":{}}]' \
-  | python3 -c 'import json, sys; print(json.load(sys.stdin)[0]["id"])')
+# Read a product that a create request created: the response lists its SKU,
+# so find the product's id by that SKU, then get it.
+curl -s -X POST "$B" -H 'Content-Type: application/json' \
+  -d '[{"sku":"lap-dell-3","name":"Dell XPS 13","category":"ELECTRONICS","price":{"amount":1199.5,"currency":"EUR"},"unitOfMeasure":"PIECE","attributes":{}}]'
+ID=$(curl -s "$B?search=LAP-DELL-3" \
+  | python3 -c 'import json, sys; print(next(p["id"] for p in json.load(sys.stdin)["items"] if p["sku"] == "LAP-DELL-3"))')
 curl -s "$B/$ID"
 ```
 
@@ -220,7 +253,7 @@ Invoke-RestMethod http://localhost:8000/api/v1/products/01a1b052-ec7c-76db-a862-
 
 Ties in the sort order are always broken by product `id` in the same direction, so the order is total and deterministic. This matters for the sample catalog because all 115 seeded products share one `createdAt`. Text sorting follows the database collation.
 
-Paging uses offsets. Page `n` returns rows `(n - 1) × size + 1` to `n × size` of the ordering as it is when that page is requested. Nothing is kept between requests. This guarantees:
+Paging uses offsets. Page `n` returns rows `(n - 1) Ãƒâ€” size + 1` to `n Ãƒâ€” size` of the ordering as it is when that page is requested. Nothing is kept between requests. This guarantees:
 
 - **Unchanged data:** paging from page 1 to `totalPages` returns every matching product exactly once, in order, and repeating a request returns the same page.
 - **Changes between page requests:** pages can repeat or omit products, by as many positions as there were changes before the current position.
@@ -327,8 +360,8 @@ Some HTTP clients and proxies do not forward a DELETE body; such a request fails
 
 The unit tests need no database:
 
-- `tests/test_api.py` covers the HTTP contract of create, get, list, and soft delete through FastAPI's in-process client with stubbed services: success responses, every validation rule and its boundary values, malformed JSON, unknown properties, media types, 404/405/409/415/500 problem documents, parameter validation, and the OpenAPI document. For create, it covers requests of 1 to 10,000 products returned in request order without a `Location`; validation in a worker thread instead of the event loop; the specific 400 for a missing, whitespace-only, `null`, or empty body, a single object instead of an array, scalars, and invalid JSON; elements that are not objects; errors reported per product index in numeric order, capped at the first 1,000 with the total counted; one invalid product, even the last of 20,000, rejecting the whole request; SKUs repeated after normalization, even far apart; the 409 listing every taken SKU; and a serializer that round-trips any text. It also checks that all three read and create endpoints return the same product representation, including `id` and `status`, with exact JSON-number prices and UTC timestamps. For soft delete, it covers the 204 response, missing and `null` bodies, missing, `null`, empty, oversized, and repeated ID lists, invalid IDs, and the 404 that lists every missing ID, and it runs the real service on a `FakeSession` end to end. Tests compare JSON member sets, not member order.
-- `tests/test_service.py` runs the service layer against an in-memory `FakeSession` (in `tests/conftest.py`): how create commands become the rows of one `COPY` in one transaction, for up to 10,000 products, with one creation time and ids in request order, the translation of a unique violation into every taken SKU (looked up after the rollback with one array parameter, even for 70,000 SKUs, deleted products included), re-raising other integrity and database errors, not-found handling, and the rules that must hold even without PostgreSQL. These are the soft-delete filter, identical criteria for the count and the page, the `id` tiebreaker, and the REPEATABLE READ snapshot. For soft deletion, they check all or nothing with missing IDs reported in request order, the fields it changes and keeps, one deletion time per request that never precedes a product's previous `updated_at`, the READ COMMITTED transaction, and the row-lock query in id order. Statements are compared structurally, not as SQL text. What the filters, search, ordering, and paging actually return is verified against PostgreSQL.
+- `tests/test_api.py` covers the HTTP contract of create, get, list, and soft delete through FastAPI's in-process client with stubbed services: success responses, every validation rule and its boundary values, malformed JSON, unknown properties, media types, 404/405/409/415/500 problem documents, parameter validation, and the OpenAPI document. For create, it covers the outcome members of every response (counts, the SKU lists, and the processing time), checked against the documented schema, for requests of 1 to 10,000 products, without a `Location`. It also covers validation in a worker thread instead of the event loop, and the specific 400 for a missing, whitespace-only, `null`, or empty body, a single object instead of an array, scalars, and invalid JSON. Such rejected bodies report no outcome. For the processing time, it checks that it includes validation and storage and never exceeds the time the client measured. Using a simulated clock, it checks the format from 0 seconds to more than an hour: seconds with two decimals under a minute, then minutes and seconds with singular units, and rounding at the 60-second boundary. It also checks that 201, 409, and 400 all report it, and that the clock is read exactly twice. For partial creation, it covers 201 when at least one product is created alongside taken, invalid, repeated, and non-object products. One created product among 999 rejections is still 201, rejected SKUs are listed in request order, and the reported SKU of an invalid product is canonical, as sent, or null. An invalid product does not claim its SKU. It covers 409 when nothing is created and a SKU is taken, and 400 when every product is invalid, including 50,000 of them. Every validation rule is checked both through the API, which rejects the product, and through the schema, whose error names the field. It also checks that a bad or repeated product at the end of 20,000 is rejected alone, that lone surrogates stay valid UTF-8, and that the serializer round-trips any text. It also checks that get and list return the same product representation, including `id` and `status`, with exact JSON-number prices and UTC timestamps. For soft delete, it covers the 204 response, missing and `null` bodies, missing, `null`, empty, oversized, and repeated ID lists, invalid IDs, and the 404 that lists every missing ID, and it runs the real service on a `FakeSession` end to end. Tests compare JSON member sets, not member order.
+- `tests/test_service.py` runs the service layer against an in-memory `FakeSession` (in `tests/conftest.py`): how create commands become rows staged with one binary `COPY`, with the declared type of every column, and moved with one `INSERT ... ON CONFLICT DO NOTHING` in one READ COMMITTED transaction. They also check that the products whose SKU the database skipped are reported as taken in request order and not returned as created, that 10,000 products need no more statements than one, one creation time and ids in request order, and that database errors store nothing and propagate, not-found handling, and the rules that must hold even without PostgreSQL. These are the soft-delete filter, identical criteria for the count and the page, the `id` tiebreaker, and the REPEATABLE READ snapshot. For soft deletion, they check all or nothing with missing IDs reported in request order, the fields it changes and keeps, one deletion time per request that never precedes a product's previous `updated_at`, the READ COMMITTED transaction, and the row-lock query in id order. Statements are compared structurally, not as SQL text. What the filters, search, ordering, and paging actually return is verified against PostgreSQL.
 - `tests/test_startup.py` checks that startup runs the migrations and stops when they fail. Its PostgreSQL tests start the real application (uvicorn in separate processes) against isolated schemas. They cover a fresh database, repeated restarts after products were edited, soft-deleted, or removed, an upgrade from release `0001` that already holds products (including one with a sample SKU), four concurrent startups under each isolation level, that no request is answered while migrations are in progress (one process and `--workers 2`), and failed migrations that roll back without opening the port. A fixture holds the migration lock so that the tests control when startup may proceed.
 
 Run them from the project root after installing `requirements-dev.txt`.
@@ -385,7 +418,7 @@ After the run, it fails if any test failed, any PostgreSQL test was skipped, no 
 
 The verification touches only the test database: each PostgreSQL test creates its own `test_<random>` schema and drops it. `DATABASE_URL` is removed from the test process after the checks, so no test can reach the development database through the application. One test starts the application with uvicorn on a free port, pointed at its test schema, and stops that process itself. A server you have running on port 8000 is not affected.
 
-The PostgreSQL tests cover Alembic upgrade, downgrade and re-upgrade, committed rows, exact prices, normalized duplicate rejection, and concurrent inserts. For batch creation, they check that a batch is stored in one transaction with one creation time and ids in request order, that a batch with a SKU already used by a seeded, soft-deleted, or earlier-created product stores nothing and lists every taken SKU, that every rejected request (missing, `null`, empty, non-array, invalid, or repeated-SKU) leaves every row unchanged, that 10,000 varied products, including text that `COPY` must escape, are stored exactly as sent in one transaction and read back identically, that a request of 5,000 products with one taken SKU or one invalid product stores nothing, that concurrent disjoint batches all succeed and overlapping ones have one winner, that a batch waiting for another transaction's uncommitted insert of one of its SKUs returns 409 if that transaction commits and 201 if it rolls back, at every default isolation level, and that POST works over HTTP against uvicorn, including 10,000 products within a 30-second client timeout. For reads, they cover create-then-get round trips, hiding soft-deleted products, gap-free and duplicate-free paging over unchanged data for every sort field and direction over the seeded catalog, search (including literal `%`, `_` and `\`), category, price and currency filters checked against `data/sample-products.json`, and UTC output under a non-UTC session time zone. For soft delete, they check that deleted rows stay stored with only `status`, `deleted_at`, `updated_at`, and `version` changed, that Get and List hide them, that a request with an unknown or already deleted ID and a request without product IDs leave every row unchanged, that SKUs stay reserved, that rows written by a server whose clock runs ahead can be deleted, that Get and List show each stored status, that concurrent requests delete a product once, that a request waiting for a locked product reports it as not found if it was deleted meanwhile, at every default isolation level, and that DELETE works over HTTP against uvicorn. For paging under change, they apply creations, soft deletions, sort-key updates, other updates, and filter-membership changes between page requests. Each resulting page must equal the slice of the current ordering, and the tests check the exact repeat or omission that follows. A commit injected between the count and the page query of one request shows that a response never mixes two states. Each test migrates a fresh schema and drops only that schema at cleanup. The fixture requires an explicit test URL and a dedicated `inventra_test` database and role. The role has permission to create schemas in that database and has neither superuser nor CREATEDB privileges. Without the test URL, a plain pytest run reports the PostgreSQL tests as skipped; `--require-postgres` refuses to run instead.
+The PostgreSQL tests cover Alembic upgrade, downgrade and re-upgrade, committed rows, exact prices, normalized duplicate rejection, and concurrent inserts. For creation, they check that a request is stored in one transaction with one creation time and ids in request order. They check that products whose SKU a seeded, soft-deleted, or earlier-created product uses are rejected while the others are created, and that exactly the created rows are added. They cover every kind of rejection in one request, and that a request that creates nothing (all taken, taken and invalid, all invalid) or whose body is rejected leaves every row unchanged. They check that 10,000 varied products, including text with tabs, backslashes, and line breaks, are stored exactly as sent and read back identically, and that 10,000 products with 1,000 taken SKUs and one invalid product create the other 8,999. Concurrent disjoint requests all succeed, and concurrent requests sharing a SKU create it once. Two requests with 2,000 overlapping SKUs in opposite orders do not deadlock: this test failed with a deadlock before rows were inserted in SKU order. A request waiting for another transaction's uncommitted insert of one of its SKUs rejects it if that transaction commits and creates it if it rolls back, at every default isolation level. POST also works over HTTP against uvicorn, including 10,000 products within a 30-second client timeout, with a reported processing time, parsed back into seconds, that does not exceed what the client measured. For reads, they cover create-then-get round trips, hiding soft-deleted products, gap-free and duplicate-free paging over unchanged data for every sort field and direction over the seeded catalog, search (including literal `%`, `_` and `\`), category, price and currency filters checked against `data/sample-products.json`, and UTC output under a non-UTC session time zone. For soft delete, they check that deleted rows stay stored with only `status`, `deleted_at`, `updated_at`, and `version` changed, that Get and List hide them, that a request with an unknown or already deleted ID and a request without product IDs leave every row unchanged, that SKUs stay reserved, that rows written by a server whose clock runs ahead can be deleted, that Get and List show each stored status, that concurrent requests delete a product once, that a request waiting for a locked product reports it as not found if it was deleted meanwhile, at every default isolation level, and that DELETE works over HTTP against uvicorn. For paging under change, they apply creations, soft deletions, sort-key updates, other updates, and filter-membership changes between page requests. Each resulting page must equal the slice of the current ordering, and the tests check the exact repeat or omission that follows. A commit injected between the count and the page query of one request shows that a response never mixes two states. Each test migrates a fresh schema and drops only that schema at cleanup. The fixture requires an explicit test URL and a dedicated `inventra_test` database and role. The role has permission to create schemas in that database and has neither superuser nor CREATEDB privileges. Without the test URL, a plain pytest run reports the PostgreSQL tests as skipped; `--require-postgres` refuses to run instead.
 
 IDE test runners such as PyCharm do not inherit variables set in a terminal. Instead of setting `INVENTRA_TEST_DATABASE_URL` in each run configuration, you can put it in a `.env` file in the project root. The file is git-ignored, and a variable set in the environment takes precedence:
 

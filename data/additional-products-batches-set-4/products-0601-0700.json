@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0601",
+    "name": "Black Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 21.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0602",
+    "name": "Ivory Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 22.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0603",
+    "name": "Navy Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 23.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0604",
+    "name": "Olive Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 25.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0605",
+    "name": "Slate Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 26.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0606",
+    "name": "Coral Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 27.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0607",
+    "name": "Sky Blue Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 28.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0608",
+    "name": "Tan Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 29.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0609",
+    "name": "Amber Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 30.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0610",
+    "name": "Violet Car Organizer - Standard - Series 4",
+    "description": "Standard car organizer in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 31.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0611",
+    "name": "Black Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 32.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0612",
+    "name": "Ivory Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 33.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0613",
+    "name": "Navy Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 34.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0614",
+    "name": "Olive Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 35.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0615",
+    "name": "Slate Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 36.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0616",
+    "name": "Coral Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 37.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0617",
+    "name": "Sky Blue Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 38.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0618",
+    "name": "Tan Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 39.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0619",
+    "name": "Amber Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 40.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0620",
+    "name": "Violet Car Organizer - Premium - Series 4",
+    "description": "Premium car organizer in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 41.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0621",
+    "name": "Black Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 24.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0622",
+    "name": "Ivory Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 25.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0623",
+    "name": "Navy Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 26.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0624",
+    "name": "Olive Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 27.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0625",
+    "name": "Slate Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 29.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0626",
+    "name": "Coral Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 30.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0627",
+    "name": "Sky Blue Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 31.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0628",
+    "name": "Tan Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 32.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0629",
+    "name": "Amber Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 33.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0630",
+    "name": "Violet Sunshade - Standard - Series 4",
+    "description": "Standard sunshade in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 34.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0631",
+    "name": "Black Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 35.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0632",
+    "name": "Ivory Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 36.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0633",
+    "name": "Navy Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 37.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0634",
+    "name": "Olive Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 38.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0635",
+    "name": "Slate Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 39.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0636",
+    "name": "Coral Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 40.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0637",
+    "name": "Sky Blue Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 41.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0638",
+    "name": "Tan Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 42.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0639",
+    "name": "Amber Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 43.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0640",
+    "name": "Violet Sunshade - Premium - Series 4",
+    "description": "Premium sunshade in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 44.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0641",
+    "name": "Black Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 27.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0642",
+    "name": "Ivory Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 28.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0643",
+    "name": "Navy Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 29.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0644",
+    "name": "Olive Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 30.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0645",
+    "name": "Slate Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 31.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0646",
+    "name": "Coral Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 33.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0647",
+    "name": "Sky Blue Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 34.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0648",
+    "name": "Tan Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 35.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0649",
+    "name": "Amber Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 36.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0650",
+    "name": "Violet Seat Storage Pocket - Standard - Series 4",
+    "description": "Standard seat storage pocket in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 37.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0651",
+    "name": "Black Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 38.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0652",
+    "name": "Ivory Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 39.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0653",
+    "name": "Navy Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 40.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0654",
+    "name": "Olive Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 41.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0655",
+    "name": "Slate Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 42.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0656",
+    "name": "Coral Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 43.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0657",
+    "name": "Sky Blue Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 44.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0658",
+    "name": "Tan Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 45.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0659",
+    "name": "Amber Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 46.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0660",
+    "name": "Violet Seat Storage Pocket - Premium - Series 4",
+    "description": "Premium seat storage pocket in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 47.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0661",
+    "name": "Black Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 30.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0662",
+    "name": "Ivory Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 31.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0663",
+    "name": "Navy Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 32.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0664",
+    "name": "Olive Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 33.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0665",
+    "name": "Slate Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 34.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0666",
+    "name": "Coral Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 35.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0667",
+    "name": "Sky Blue Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 37.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0668",
+    "name": "Tan Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 38.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0669",
+    "name": "Amber Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 39.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0670",
+    "name": "Violet Car Waste Bin - Standard - Series 4",
+    "description": "Standard car waste bin in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 40.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0671",
+    "name": "Black Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 41.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0672",
+    "name": "Ivory Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 42.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0673",
+    "name": "Navy Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 43.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0674",
+    "name": "Olive Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 44.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0675",
+    "name": "Slate Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 45.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0676",
+    "name": "Coral Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 46.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0677",
+    "name": "Sky Blue Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 47.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0678",
+    "name": "Tan Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 48.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0679",
+    "name": "Amber Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 49.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0680",
+    "name": "Violet Car Waste Bin - Premium - Series 4",
+    "description": "Premium car waste bin in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 50.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0681",
+    "name": "Black Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 33.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0682",
+    "name": "Ivory Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 34.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0683",
+    "name": "Navy Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 35.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0684",
+    "name": "Olive Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 36.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0685",
+    "name": "Slate Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 37.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0686",
+    "name": "Coral Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 38.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0687",
+    "name": "Sky Blue Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 39.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0688",
+    "name": "Tan Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 41.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0689",
+    "name": "Amber Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 42.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0690",
+    "name": "Violet Dashboard Mat - Standard - Series 4",
+    "description": "Standard dashboard mat in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 43.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0691",
+    "name": "Black Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in black for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 44.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0692",
+    "name": "Ivory Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in ivory for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 45.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0693",
+    "name": "Navy Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in navy for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 46.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0694",
+    "name": "Olive Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in olive for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 47.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0695",
+    "name": "Slate Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in slate for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 48.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0696",
+    "name": "Coral Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in coral for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 49.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0697",
+    "name": "Sky Blue Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in sky blue for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 50.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0698",
+    "name": "Tan Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in tan for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 51.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0699",
+    "name": "Amber Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in amber for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 52.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0700",
+    "name": "Violet Dashboard Mat - Premium - Series 4",
+    "description": "Premium dashboard mat in violet for everyday use.",
+    "category": "Automotive Accessories",
+    "price": {
+      "amount": 53.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

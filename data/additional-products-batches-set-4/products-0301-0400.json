@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0301",
+    "name": "Black Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 16.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0302",
+    "name": "Ivory Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 17.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0303",
+    "name": "Navy Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 18.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0304",
+    "name": "Olive Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 19.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0305",
+    "name": "Slate Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 20.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0306",
+    "name": "Coral Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 21.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0307",
+    "name": "Sky Blue Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 22.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0308",
+    "name": "Tan Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 23.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0309",
+    "name": "Amber Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 24.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0310",
+    "name": "Violet Serving Bowl - Standard - Series 4",
+    "description": "Standard serving bowl in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 25.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0311",
+    "name": "Black Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 26.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0312",
+    "name": "Ivory Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 27.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0313",
+    "name": "Navy Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 28.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0314",
+    "name": "Olive Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 29.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0315",
+    "name": "Slate Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 31.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0316",
+    "name": "Coral Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 32.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0317",
+    "name": "Sky Blue Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 33.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0318",
+    "name": "Tan Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 34.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0319",
+    "name": "Amber Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 35.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0320",
+    "name": "Violet Serving Bowl - Premium - Series 4",
+    "description": "Premium serving bowl in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 36.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0321",
+    "name": "Black Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 19.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0322",
+    "name": "Ivory Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 20.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0323",
+    "name": "Navy Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 21.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0324",
+    "name": "Olive Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 22.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0325",
+    "name": "Slate Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 23.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0326",
+    "name": "Coral Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 24.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0327",
+    "name": "Sky Blue Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 25.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0328",
+    "name": "Tan Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 26.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0329",
+    "name": "Amber Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 27.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0330",
+    "name": "Violet Dinner Plate - Standard - Series 4",
+    "description": "Standard dinner plate in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 28.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0331",
+    "name": "Black Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 29.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0332",
+    "name": "Ivory Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 30.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0333",
+    "name": "Navy Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 31.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0334",
+    "name": "Olive Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 32.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0335",
+    "name": "Slate Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 33.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0336",
+    "name": "Coral Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 35.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0337",
+    "name": "Sky Blue Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 36.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0338",
+    "name": "Tan Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 37.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0339",
+    "name": "Amber Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 38.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0340",
+    "name": "Violet Dinner Plate - Premium - Series 4",
+    "description": "Premium dinner plate in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 39.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0341",
+    "name": "Black Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 22.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0342",
+    "name": "Ivory Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 23.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0343",
+    "name": "Navy Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 24.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0344",
+    "name": "Olive Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 25.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0345",
+    "name": "Slate Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 26.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0346",
+    "name": "Coral Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 27.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0347",
+    "name": "Sky Blue Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 28.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0348",
+    "name": "Tan Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 29.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0349",
+    "name": "Amber Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 30.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0350",
+    "name": "Violet Salad Bowl - Standard - Series 4",
+    "description": "Standard salad bowl in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 31.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0351",
+    "name": "Black Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 32.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0352",
+    "name": "Ivory Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 33.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0353",
+    "name": "Navy Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 34.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0354",
+    "name": "Olive Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 35.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0355",
+    "name": "Slate Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 36.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0356",
+    "name": "Coral Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 37.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0357",
+    "name": "Sky Blue Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 39.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0358",
+    "name": "Tan Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 40.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0359",
+    "name": "Amber Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 41.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0360",
+    "name": "Violet Salad Bowl - Premium - Series 4",
+    "description": "Premium salad bowl in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 42.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0361",
+    "name": "Black Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 25.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0362",
+    "name": "Ivory Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 26.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0363",
+    "name": "Navy Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 27.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0364",
+    "name": "Olive Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 28.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0365",
+    "name": "Slate Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 29.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0366",
+    "name": "Coral Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 30.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0367",
+    "name": "Sky Blue Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 31.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0368",
+    "name": "Tan Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 32.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0369",
+    "name": "Amber Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 33.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0370",
+    "name": "Violet Serving Tray - Standard - Series 4",
+    "description": "Standard serving tray in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 34.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0371",
+    "name": "Black Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 35.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0372",
+    "name": "Ivory Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 36.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0373",
+    "name": "Navy Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 37.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0374",
+    "name": "Olive Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 38.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0375",
+    "name": "Slate Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 39.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0376",
+    "name": "Coral Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 40.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0377",
+    "name": "Sky Blue Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 41.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0378",
+    "name": "Tan Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 43.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0379",
+    "name": "Amber Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 44.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0380",
+    "name": "Violet Serving Tray - Premium - Series 4",
+    "description": "Premium serving tray in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 45.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0381",
+    "name": "Black Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 28.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0382",
+    "name": "Ivory Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 29.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0383",
+    "name": "Navy Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 30.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0384",
+    "name": "Olive Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 31.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0385",
+    "name": "Slate Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 32.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0386",
+    "name": "Coral Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 33.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0387",
+    "name": "Sky Blue Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 34.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0388",
+    "name": "Tan Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 35.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0389",
+    "name": "Amber Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 36.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0390",
+    "name": "Violet Napkin Holder - Standard - Series 4",
+    "description": "Standard napkin holder in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 37.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0391",
+    "name": "Black Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in black for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 38.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0392",
+    "name": "Ivory Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in ivory for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 39.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0393",
+    "name": "Navy Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in navy for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 40.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0394",
+    "name": "Olive Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in olive for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 41.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0395",
+    "name": "Slate Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in slate for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 42.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0396",
+    "name": "Coral Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in coral for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 43.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0397",
+    "name": "Sky Blue Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in sky blue for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 44.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0398",
+    "name": "Tan Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in tan for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 45.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0399",
+    "name": "Amber Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in amber for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 47.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0400",
+    "name": "Violet Napkin Holder - Premium - Series 4",
+    "description": "Premium napkin holder in violet for everyday use.",
+    "category": "Tableware",
+    "price": {
+      "amount": 48.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

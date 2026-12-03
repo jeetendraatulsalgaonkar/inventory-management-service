@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0801",
+    "name": "Black Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 25.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0802",
+    "name": "Ivory Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 26.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0803",
+    "name": "Navy Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 27.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0804",
+    "name": "Olive Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 28.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0805",
+    "name": "Slate Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 29.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0806",
+    "name": "Coral Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 30.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0807",
+    "name": "Sky Blue Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 31.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0808",
+    "name": "Tan Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 32.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0809",
+    "name": "Amber Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 33.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0810",
+    "name": "Violet Book Sleeve - Standard - Series 4",
+    "description": "Standard book sleeve in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 35.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0811",
+    "name": "Black Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 36.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0812",
+    "name": "Ivory Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 37.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0813",
+    "name": "Navy Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 38.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0814",
+    "name": "Olive Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 39.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0815",
+    "name": "Slate Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 40.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0816",
+    "name": "Coral Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 41.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0817",
+    "name": "Sky Blue Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 42.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0818",
+    "name": "Tan Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 43.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0819",
+    "name": "Amber Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 44.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0820",
+    "name": "Violet Book Sleeve - Premium - Series 4",
+    "description": "Premium book sleeve in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 45.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0821",
+    "name": "Black Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 28.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0822",
+    "name": "Ivory Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 29.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0823",
+    "name": "Navy Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 30.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0824",
+    "name": "Olive Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 31.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0825",
+    "name": "Slate Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 32.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0826",
+    "name": "Coral Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 33.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0827",
+    "name": "Sky Blue Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 34.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0828",
+    "name": "Tan Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 35.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0829",
+    "name": "Amber Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 36.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0830",
+    "name": "Violet Bookmark Set - Standard - Series 4",
+    "description": "Standard bookmark set in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 37.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0831",
+    "name": "Black Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 39.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0832",
+    "name": "Ivory Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 40.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0833",
+    "name": "Navy Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 41.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0834",
+    "name": "Olive Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 42.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0835",
+    "name": "Slate Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 43.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0836",
+    "name": "Coral Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 44.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0837",
+    "name": "Sky Blue Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 45.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0838",
+    "name": "Tan Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 46.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0839",
+    "name": "Amber Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 47.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0840",
+    "name": "Violet Bookmark Set - Premium - Series 4",
+    "description": "Premium bookmark set in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 48.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0841",
+    "name": "Black Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 31.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0842",
+    "name": "Ivory Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 32.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0843",
+    "name": "Navy Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 33.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0844",
+    "name": "Olive Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 34.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0845",
+    "name": "Slate Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 35.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0846",
+    "name": "Coral Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 36.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0847",
+    "name": "Sky Blue Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 37.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0848",
+    "name": "Tan Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 38.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0849",
+    "name": "Amber Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 39.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0850",
+    "name": "Violet Reading Stand - Standard - Series 4",
+    "description": "Standard reading stand in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 40.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0851",
+    "name": "Black Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 41.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0852",
+    "name": "Ivory Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 43.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0853",
+    "name": "Navy Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 44.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0854",
+    "name": "Olive Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 45.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0855",
+    "name": "Slate Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 46.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0856",
+    "name": "Coral Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 47.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0857",
+    "name": "Sky Blue Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 48.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0858",
+    "name": "Tan Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 49.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0859",
+    "name": "Amber Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 50.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0860",
+    "name": "Violet Reading Stand - Premium - Series 4",
+    "description": "Premium reading stand in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 51.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0861",
+    "name": "Black Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 34.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0862",
+    "name": "Ivory Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 35.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0863",
+    "name": "Navy Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 36.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0864",
+    "name": "Olive Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 37.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0865",
+    "name": "Slate Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 38.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0866",
+    "name": "Coral Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 39.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0867",
+    "name": "Sky Blue Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 40.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0868",
+    "name": "Tan Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 41.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0869",
+    "name": "Amber Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 42.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0870",
+    "name": "Violet Book Light Case - Standard - Series 4",
+    "description": "Standard book light case in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 43.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0871",
+    "name": "Black Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 44.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0872",
+    "name": "Ivory Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 45.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0873",
+    "name": "Navy Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 47.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0874",
+    "name": "Olive Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 48.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0875",
+    "name": "Slate Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 49.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0876",
+    "name": "Coral Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 50.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0877",
+    "name": "Sky Blue Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 51.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0878",
+    "name": "Tan Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 52.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0879",
+    "name": "Amber Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 53.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0880",
+    "name": "Violet Book Light Case - Premium - Series 4",
+    "description": "Premium book light case in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 54.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0881",
+    "name": "Black Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 37.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0882",
+    "name": "Ivory Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 38.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0883",
+    "name": "Navy Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 39.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0884",
+    "name": "Olive Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 40.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0885",
+    "name": "Slate Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 41.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0886",
+    "name": "Coral Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 42.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0887",
+    "name": "Sky Blue Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 43.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0888",
+    "name": "Tan Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 44.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0889",
+    "name": "Amber Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 45.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0890",
+    "name": "Violet Book Storage Box - Standard - Series 4",
+    "description": "Standard book storage box in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 46.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0891",
+    "name": "Black Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in black for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 47.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0892",
+    "name": "Ivory Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in ivory for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 48.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0893",
+    "name": "Navy Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in navy for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 49.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0894",
+    "name": "Olive Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in olive for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 51.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0895",
+    "name": "Slate Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in slate for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 52.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0896",
+    "name": "Coral Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in coral for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 53.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0897",
+    "name": "Sky Blue Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in sky blue for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 54.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0898",
+    "name": "Tan Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in tan for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 55.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0899",
+    "name": "Amber Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in amber for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 56.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0900",
+    "name": "Violet Book Storage Box - Premium - Series 4",
+    "description": "Premium book storage box in violet for everyday use.",
+    "category": "Book Accessories",
+    "price": {
+      "amount": 57.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

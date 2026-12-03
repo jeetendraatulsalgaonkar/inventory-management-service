@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-E9E047544C93-0001",
+    "name": "Black Headphone Case - Standard",
+    "description": "Standard headphone case in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 10.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0002",
+    "name": "Ivory Headphone Case - Standard",
+    "description": "Standard headphone case in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 11.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0003",
+    "name": "Navy Headphone Case - Standard",
+    "description": "Standard headphone case in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 12.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0004",
+    "name": "Olive Headphone Case - Standard",
+    "description": "Standard headphone case in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 13.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0005",
+    "name": "Slate Headphone Case - Standard",
+    "description": "Standard headphone case in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 14.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0006",
+    "name": "Coral Headphone Case - Standard",
+    "description": "Standard headphone case in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 16.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0007",
+    "name": "Sky Blue Headphone Case - Standard",
+    "description": "Standard headphone case in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 17.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0008",
+    "name": "Tan Headphone Case - Standard",
+    "description": "Standard headphone case in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 18.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0009",
+    "name": "Amber Headphone Case - Standard",
+    "description": "Standard headphone case in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 19.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0010",
+    "name": "Violet Headphone Case - Standard",
+    "description": "Standard headphone case in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0011",
+    "name": "Black Headphone Case - Premium",
+    "description": "Premium headphone case in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0012",
+    "name": "Ivory Headphone Case - Premium",
+    "description": "Premium headphone case in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0013",
+    "name": "Navy Headphone Case - Premium",
+    "description": "Premium headphone case in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0014",
+    "name": "Olive Headphone Case - Premium",
+    "description": "Premium headphone case in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0015",
+    "name": "Slate Headphone Case - Premium",
+    "description": "Premium headphone case in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0016",
+    "name": "Coral Headphone Case - Premium",
+    "description": "Premium headphone case in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0017",
+    "name": "Sky Blue Headphone Case - Premium",
+    "description": "Premium headphone case in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0018",
+    "name": "Tan Headphone Case - Premium",
+    "description": "Premium headphone case in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0019",
+    "name": "Amber Headphone Case - Premium",
+    "description": "Premium headphone case in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0020",
+    "name": "Violet Headphone Case - Premium",
+    "description": "Premium headphone case in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0021",
+    "name": "Black Microphone Stand - Standard",
+    "description": "Standard microphone stand in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 13.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0022",
+    "name": "Ivory Microphone Stand - Standard",
+    "description": "Standard microphone stand in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 14.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0023",
+    "name": "Navy Microphone Stand - Standard",
+    "description": "Standard microphone stand in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 15.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0024",
+    "name": "Olive Microphone Stand - Standard",
+    "description": "Standard microphone stand in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 16.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0025",
+    "name": "Slate Microphone Stand - Standard",
+    "description": "Standard microphone stand in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 17.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0026",
+    "name": "Coral Microphone Stand - Standard",
+    "description": "Standard microphone stand in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 18.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0027",
+    "name": "Sky Blue Microphone Stand - Standard",
+    "description": "Standard microphone stand in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0028",
+    "name": "Tan Microphone Stand - Standard",
+    "description": "Standard microphone stand in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0029",
+    "name": "Amber Microphone Stand - Standard",
+    "description": "Standard microphone stand in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0030",
+    "name": "Violet Microphone Stand - Standard",
+    "description": "Standard microphone stand in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0031",
+    "name": "Black Microphone Stand - Premium",
+    "description": "Premium microphone stand in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0032",
+    "name": "Ivory Microphone Stand - Premium",
+    "description": "Premium microphone stand in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0033",
+    "name": "Navy Microphone Stand - Premium",
+    "description": "Premium microphone stand in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0034",
+    "name": "Olive Microphone Stand - Premium",
+    "description": "Premium microphone stand in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0035",
+    "name": "Slate Microphone Stand - Premium",
+    "description": "Premium microphone stand in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0036",
+    "name": "Coral Microphone Stand - Premium",
+    "description": "Premium microphone stand in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0037",
+    "name": "Sky Blue Microphone Stand - Premium",
+    "description": "Premium microphone stand in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0038",
+    "name": "Tan Microphone Stand - Premium",
+    "description": "Premium microphone stand in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 31.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0039",
+    "name": "Amber Microphone Stand - Premium",
+    "description": "Premium microphone stand in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0040",
+    "name": "Violet Microphone Stand - Premium",
+    "description": "Premium microphone stand in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0041",
+    "name": "Black Speaker Mount - Standard",
+    "description": "Standard speaker mount in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 16.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0042",
+    "name": "Ivory Speaker Mount - Standard",
+    "description": "Standard speaker mount in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 17.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0043",
+    "name": "Navy Speaker Mount - Standard",
+    "description": "Standard speaker mount in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 18.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0044",
+    "name": "Olive Speaker Mount - Standard",
+    "description": "Standard speaker mount in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 19.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0045",
+    "name": "Slate Speaker Mount - Standard",
+    "description": "Standard speaker mount in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0046",
+    "name": "Coral Speaker Mount - Standard",
+    "description": "Standard speaker mount in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0047",
+    "name": "Sky Blue Speaker Mount - Standard",
+    "description": "Standard speaker mount in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0048",
+    "name": "Tan Speaker Mount - Standard",
+    "description": "Standard speaker mount in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0049",
+    "name": "Amber Speaker Mount - Standard",
+    "description": "Standard speaker mount in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0050",
+    "name": "Violet Speaker Mount - Standard",
+    "description": "Standard speaker mount in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0051",
+    "name": "Black Speaker Mount - Premium",
+    "description": "Premium speaker mount in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0052",
+    "name": "Ivory Speaker Mount - Premium",
+    "description": "Premium speaker mount in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0053",
+    "name": "Navy Speaker Mount - Premium",
+    "description": "Premium speaker mount in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0054",
+    "name": "Olive Speaker Mount - Premium",
+    "description": "Premium speaker mount in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0055",
+    "name": "Slate Speaker Mount - Premium",
+    "description": "Premium speaker mount in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 31.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0056",
+    "name": "Coral Speaker Mount - Premium",
+    "description": "Premium speaker mount in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0057",
+    "name": "Sky Blue Speaker Mount - Premium",
+    "description": "Premium speaker mount in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0058",
+    "name": "Tan Speaker Mount - Premium",
+    "description": "Premium speaker mount in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 34.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0059",
+    "name": "Amber Speaker Mount - Premium",
+    "description": "Premium speaker mount in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 35.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0060",
+    "name": "Violet Speaker Mount - Premium",
+    "description": "Premium speaker mount in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 36.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0061",
+    "name": "Black Audio Cable - Standard",
+    "description": "Standard audio cable in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 19.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0062",
+    "name": "Ivory Audio Cable - Standard",
+    "description": "Standard audio cable in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0063",
+    "name": "Navy Audio Cable - Standard",
+    "description": "Standard audio cable in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0064",
+    "name": "Olive Audio Cable - Standard",
+    "description": "Standard audio cable in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0065",
+    "name": "Slate Audio Cable - Standard",
+    "description": "Standard audio cable in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0066",
+    "name": "Coral Audio Cable - Standard",
+    "description": "Standard audio cable in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0067",
+    "name": "Sky Blue Audio Cable - Standard",
+    "description": "Standard audio cable in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0068",
+    "name": "Tan Audio Cable - Standard",
+    "description": "Standard audio cable in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0069",
+    "name": "Amber Audio Cable - Standard",
+    "description": "Standard audio cable in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0070",
+    "name": "Violet Audio Cable - Standard",
+    "description": "Standard audio cable in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0071",
+    "name": "Black Audio Cable - Premium",
+    "description": "Premium audio cable in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0072",
+    "name": "Ivory Audio Cable - Premium",
+    "description": "Premium audio cable in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 31.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0073",
+    "name": "Navy Audio Cable - Premium",
+    "description": "Premium audio cable in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0074",
+    "name": "Olive Audio Cable - Premium",
+    "description": "Premium audio cable in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0075",
+    "name": "Slate Audio Cable - Premium",
+    "description": "Premium audio cable in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 34.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0076",
+    "name": "Coral Audio Cable - Premium",
+    "description": "Premium audio cable in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 35.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0077",
+    "name": "Sky Blue Audio Cable - Premium",
+    "description": "Premium audio cable in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 36.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0078",
+    "name": "Tan Audio Cable - Premium",
+    "description": "Premium audio cable in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 37.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0079",
+    "name": "Amber Audio Cable - Premium",
+    "description": "Premium audio cable in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 38.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0080",
+    "name": "Violet Audio Cable - Premium",
+    "description": "Premium audio cable in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 39.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0081",
+    "name": "Black Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0082",
+    "name": "Ivory Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0083",
+    "name": "Navy Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0084",
+    "name": "Olive Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0085",
+    "name": "Slate Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0086",
+    "name": "Coral Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0087",
+    "name": "Sky Blue Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0088",
+    "name": "Tan Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0089",
+    "name": "Amber Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0090",
+    "name": "Violet Earbud Pouch - Standard",
+    "description": "Standard earbud pouch in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0091",
+    "name": "Black Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0092",
+    "name": "Ivory Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 34.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0093",
+    "name": "Navy Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 35.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0094",
+    "name": "Olive Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 36.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0095",
+    "name": "Slate Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 37.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0096",
+    "name": "Coral Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 38.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0097",
+    "name": "Sky Blue Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 39.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0098",
+    "name": "Tan Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 40.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0099",
+    "name": "Amber Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 41.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0100",
+    "name": "Violet Earbud Pouch - Premium",
+    "description": "Premium earbud pouch in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 42.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  }
+]

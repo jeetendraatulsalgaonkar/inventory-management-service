@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0001",
+    "name": "Black Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 10.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0002",
+    "name": "Ivory Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 11.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0003",
+    "name": "Navy Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 12.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0004",
+    "name": "Olive Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 13.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0005",
+    "name": "Slate Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 14.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0006",
+    "name": "Coral Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 16.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0007",
+    "name": "Sky Blue Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 17.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0008",
+    "name": "Tan Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 18.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0009",
+    "name": "Amber Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 19.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0010",
+    "name": "Violet Headphone Case - Standard - Series 4",
+    "description": "Standard headphone case in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0011",
+    "name": "Black Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0012",
+    "name": "Ivory Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0013",
+    "name": "Navy Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0014",
+    "name": "Olive Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0015",
+    "name": "Slate Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0016",
+    "name": "Coral Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0017",
+    "name": "Sky Blue Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0018",
+    "name": "Tan Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0019",
+    "name": "Amber Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0020",
+    "name": "Violet Headphone Case - Premium - Series 4",
+    "description": "Premium headphone case in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0021",
+    "name": "Black Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 13.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0022",
+    "name": "Ivory Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 14.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0023",
+    "name": "Navy Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 15.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0024",
+    "name": "Olive Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 16.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0025",
+    "name": "Slate Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 17.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0026",
+    "name": "Coral Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 18.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0027",
+    "name": "Sky Blue Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0028",
+    "name": "Tan Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0029",
+    "name": "Amber Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0030",
+    "name": "Violet Microphone Stand - Standard - Series 4",
+    "description": "Standard microphone stand in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0031",
+    "name": "Black Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0032",
+    "name": "Ivory Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0033",
+    "name": "Navy Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0034",
+    "name": "Olive Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0035",
+    "name": "Slate Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0036",
+    "name": "Coral Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0037",
+    "name": "Sky Blue Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0038",
+    "name": "Tan Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 31.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0039",
+    "name": "Amber Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0040",
+    "name": "Violet Microphone Stand - Premium - Series 4",
+    "description": "Premium microphone stand in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0041",
+    "name": "Black Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 16.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0042",
+    "name": "Ivory Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 17.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0043",
+    "name": "Navy Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 18.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0044",
+    "name": "Olive Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 19.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0045",
+    "name": "Slate Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0046",
+    "name": "Coral Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0047",
+    "name": "Sky Blue Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0048",
+    "name": "Tan Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0049",
+    "name": "Amber Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0050",
+    "name": "Violet Speaker Mount - Standard - Series 4",
+    "description": "Standard speaker mount in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0051",
+    "name": "Black Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0052",
+    "name": "Ivory Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0053",
+    "name": "Navy Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0054",
+    "name": "Olive Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0055",
+    "name": "Slate Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 31.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0056",
+    "name": "Coral Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0057",
+    "name": "Sky Blue Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0058",
+    "name": "Tan Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 34.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0059",
+    "name": "Amber Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 35.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0060",
+    "name": "Violet Speaker Mount - Premium - Series 4",
+    "description": "Premium speaker mount in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 36.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0061",
+    "name": "Black Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 19.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0062",
+    "name": "Ivory Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 20.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0063",
+    "name": "Navy Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 21.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0064",
+    "name": "Olive Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0065",
+    "name": "Slate Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0066",
+    "name": "Coral Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0067",
+    "name": "Sky Blue Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0068",
+    "name": "Tan Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0069",
+    "name": "Amber Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0070",
+    "name": "Violet Audio Cable - Standard - Series 4",
+    "description": "Standard audio cable in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0071",
+    "name": "Black Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0072",
+    "name": "Ivory Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 31.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0073",
+    "name": "Navy Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0074",
+    "name": "Olive Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0075",
+    "name": "Slate Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 34.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0076",
+    "name": "Coral Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 35.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0077",
+    "name": "Sky Blue Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 36.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0078",
+    "name": "Tan Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 37.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0079",
+    "name": "Amber Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 38.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0080",
+    "name": "Violet Audio Cable - Premium - Series 4",
+    "description": "Premium audio cable in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 39.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0081",
+    "name": "Black Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 22.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0082",
+    "name": "Ivory Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 23.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0083",
+    "name": "Navy Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 24.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0084",
+    "name": "Olive Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 25.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0085",
+    "name": "Slate Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 26.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0086",
+    "name": "Coral Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 27.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0087",
+    "name": "Sky Blue Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 28.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0088",
+    "name": "Tan Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 29.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0089",
+    "name": "Amber Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 30.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0090",
+    "name": "Violet Earbud Pouch - Standard - Series 4",
+    "description": "Standard earbud pouch in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 32.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0091",
+    "name": "Black Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in black for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 33.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0092",
+    "name": "Ivory Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in ivory for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 34.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0093",
+    "name": "Navy Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in navy for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 35.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0094",
+    "name": "Olive Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in olive for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 36.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0095",
+    "name": "Slate Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in slate for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 37.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0096",
+    "name": "Coral Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in coral for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 38.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0097",
+    "name": "Sky Blue Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in sky blue for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 39.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0098",
+    "name": "Tan Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in tan for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 40.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0099",
+    "name": "Amber Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in amber for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 41.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0100",
+    "name": "Violet Earbud Pouch - Premium - Series 4",
+    "description": "Premium earbud pouch in violet for everyday use.",
+    "category": "Audio Accessories",
+    "price": {
+      "amount": 42.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

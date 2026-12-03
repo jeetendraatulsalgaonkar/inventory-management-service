@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0001",
+    "name": "Graphite Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 9.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0002",
+    "name": "Cream Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 10.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0003",
+    "name": "Ocean Blue Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 10.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0004",
+    "name": "Forest Green Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 11.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0005",
+    "name": "Stone Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 12.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0006",
+    "name": "Terracotta Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 13.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0007",
+    "name": "Sky Blue Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 14.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0008",
+    "name": "Camel Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 15.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0009",
+    "name": "Mustard Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 15.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0010",
+    "name": "Plum Coffee Scoop - Standard",
+    "description": "Standard coffee scoop in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 16.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0011",
+    "name": "Graphite Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 17.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0012",
+    "name": "Cream Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 18.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0013",
+    "name": "Ocean Blue Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 19.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0014",
+    "name": "Forest Green Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 20.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0015",
+    "name": "Stone Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 21.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0016",
+    "name": "Terracotta Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 21.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0017",
+    "name": "Sky Blue Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 22.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0018",
+    "name": "Camel Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 23.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0019",
+    "name": "Mustard Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 24.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0020",
+    "name": "Plum Coffee Scoop - Deluxe",
+    "description": "Deluxe coffee scoop in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 25.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0021",
+    "name": "Graphite Filter Holder - Standard",
+    "description": "Standard filter holder in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 11.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0022",
+    "name": "Cream Filter Holder - Standard",
+    "description": "Standard filter holder in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 12.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0023",
+    "name": "Ocean Blue Filter Holder - Standard",
+    "description": "Standard filter holder in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 13.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0024",
+    "name": "Forest Green Filter Holder - Standard",
+    "description": "Standard filter holder in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 14.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0025",
+    "name": "Stone Filter Holder - Standard",
+    "description": "Standard filter holder in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 15.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0026",
+    "name": "Terracotta Filter Holder - Standard",
+    "description": "Standard filter holder in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 16.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0027",
+    "name": "Sky Blue Filter Holder - Standard",
+    "description": "Standard filter holder in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 17.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0028",
+    "name": "Camel Filter Holder - Standard",
+    "description": "Standard filter holder in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 17.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0029",
+    "name": "Mustard Filter Holder - Standard",
+    "description": "Standard filter holder in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 18.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0030",
+    "name": "Plum Filter Holder - Standard",
+    "description": "Standard filter holder in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 19.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0031",
+    "name": "Graphite Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 20.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0032",
+    "name": "Cream Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 21.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0033",
+    "name": "Ocean Blue Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 22.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0034",
+    "name": "Forest Green Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 22.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0035",
+    "name": "Stone Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 23.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0036",
+    "name": "Terracotta Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 24.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0037",
+    "name": "Sky Blue Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 25.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0038",
+    "name": "Camel Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 26.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0039",
+    "name": "Mustard Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 27.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0040",
+    "name": "Plum Filter Holder - Deluxe",
+    "description": "Deluxe filter holder in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 28.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0041",
+    "name": "Graphite Coffee Canister - Standard",
+    "description": "Standard coffee canister in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 14.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0042",
+    "name": "Cream Coffee Canister - Standard",
+    "description": "Standard coffee canister in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 15.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0043",
+    "name": "Ocean Blue Coffee Canister - Standard",
+    "description": "Standard coffee canister in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 16.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0044",
+    "name": "Forest Green Coffee Canister - Standard",
+    "description": "Standard coffee canister in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 17.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0045",
+    "name": "Stone Coffee Canister - Standard",
+    "description": "Standard coffee canister in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 18.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0046",
+    "name": "Terracotta Coffee Canister - Standard",
+    "description": "Standard coffee canister in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 18.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0047",
+    "name": "Sky Blue Coffee Canister - Standard",
+    "description": "Standard coffee canister in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 19.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0048",
+    "name": "Camel Coffee Canister - Standard",
+    "description": "Standard coffee canister in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 20.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0049",
+    "name": "Mustard Coffee Canister - Standard",
+    "description": "Standard coffee canister in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 21.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0050",
+    "name": "Plum Coffee Canister - Standard",
+    "description": "Standard coffee canister in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 22.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0051",
+    "name": "Graphite Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 23.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0052",
+    "name": "Cream Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 24.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0053",
+    "name": "Ocean Blue Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 24.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0054",
+    "name": "Forest Green Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 25.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0055",
+    "name": "Stone Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 26.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0056",
+    "name": "Terracotta Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 27.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0057",
+    "name": "Sky Blue Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 28.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0058",
+    "name": "Camel Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 29.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0059",
+    "name": "Mustard Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 29.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0060",
+    "name": "Plum Coffee Canister - Deluxe",
+    "description": "Deluxe coffee canister in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 30.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0061",
+    "name": "Graphite Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 17.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0062",
+    "name": "Cream Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 18.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0063",
+    "name": "Ocean Blue Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 19.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0064",
+    "name": "Forest Green Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 19.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0065",
+    "name": "Stone Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 20.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0066",
+    "name": "Terracotta Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 21.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0067",
+    "name": "Sky Blue Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 22.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0068",
+    "name": "Camel Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 23.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0069",
+    "name": "Mustard Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 24.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0070",
+    "name": "Plum Milk Pitcher - Standard",
+    "description": "Standard milk pitcher in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 25.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0071",
+    "name": "Graphite Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 25.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0072",
+    "name": "Cream Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 26.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0073",
+    "name": "Ocean Blue Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 27.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0074",
+    "name": "Forest Green Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 28.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0075",
+    "name": "Stone Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 29.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0076",
+    "name": "Terracotta Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 30.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0077",
+    "name": "Sky Blue Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 31.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0078",
+    "name": "Camel Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 31.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0079",
+    "name": "Mustard Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 32.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0080",
+    "name": "Plum Milk Pitcher - Deluxe",
+    "description": "Deluxe milk pitcher in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 33.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0081",
+    "name": "Graphite Cup Stand - Standard",
+    "description": "Standard cup stand in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 20.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0082",
+    "name": "Cream Cup Stand - Standard",
+    "description": "Standard cup stand in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 21.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0083",
+    "name": "Ocean Blue Cup Stand - Standard",
+    "description": "Standard cup stand in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 21.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0084",
+    "name": "Forest Green Cup Stand - Standard",
+    "description": "Standard cup stand in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 22.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0085",
+    "name": "Stone Cup Stand - Standard",
+    "description": "Standard cup stand in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 23.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0086",
+    "name": "Terracotta Cup Stand - Standard",
+    "description": "Standard cup stand in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 24.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0087",
+    "name": "Sky Blue Cup Stand - Standard",
+    "description": "Standard cup stand in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 25.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0088",
+    "name": "Camel Cup Stand - Standard",
+    "description": "Standard cup stand in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 26.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0089",
+    "name": "Mustard Cup Stand - Standard",
+    "description": "Standard cup stand in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 26.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0090",
+    "name": "Plum Cup Stand - Standard",
+    "description": "Standard cup stand in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 27.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0091",
+    "name": "Graphite Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in graphite for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 28.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0092",
+    "name": "Cream Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in cream for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 29.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0093",
+    "name": "Ocean Blue Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in ocean blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 30.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0094",
+    "name": "Forest Green Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in forest green for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 31.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0095",
+    "name": "Stone Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in stone for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 32.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0096",
+    "name": "Terracotta Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in terracotta for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 32.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0097",
+    "name": "Sky Blue Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in sky blue for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 33.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0098",
+    "name": "Camel Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in camel for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 34.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0099",
+    "name": "Mustard Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in mustard for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 35.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0100",
+    "name": "Plum Cup Stand - Deluxe",
+    "description": "Deluxe cup stand in plum for everyday use.",
+    "category": "Coffee Accessories",
+    "price": {
+      "amount": 36.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]

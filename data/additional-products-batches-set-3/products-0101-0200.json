@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-E9E047544C93-0101",
+    "name": "Black Camera Strap - Standard",
+    "description": "Standard camera strap in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 12.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0102",
+    "name": "Ivory Camera Strap - Standard",
+    "description": "Standard camera strap in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 13.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0103",
+    "name": "Navy Camera Strap - Standard",
+    "description": "Standard camera strap in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 14.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0104",
+    "name": "Olive Camera Strap - Standard",
+    "description": "Standard camera strap in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 15.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0105",
+    "name": "Slate Camera Strap - Standard",
+    "description": "Standard camera strap in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 16.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0106",
+    "name": "Coral Camera Strap - Standard",
+    "description": "Standard camera strap in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 17.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0107",
+    "name": "Sky Blue Camera Strap - Standard",
+    "description": "Standard camera strap in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 18.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0108",
+    "name": "Tan Camera Strap - Standard",
+    "description": "Standard camera strap in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 19.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0109",
+    "name": "Amber Camera Strap - Standard",
+    "description": "Standard camera strap in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0110",
+    "name": "Violet Camera Strap - Standard",
+    "description": "Standard camera strap in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0111",
+    "name": "Black Camera Strap - Premium",
+    "description": "Premium camera strap in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0112",
+    "name": "Ivory Camera Strap - Premium",
+    "description": "Premium camera strap in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0113",
+    "name": "Navy Camera Strap - Premium",
+    "description": "Premium camera strap in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0114",
+    "name": "Olive Camera Strap - Premium",
+    "description": "Premium camera strap in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0115",
+    "name": "Slate Camera Strap - Premium",
+    "description": "Premium camera strap in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0116",
+    "name": "Coral Camera Strap - Premium",
+    "description": "Premium camera strap in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0117",
+    "name": "Sky Blue Camera Strap - Premium",
+    "description": "Premium camera strap in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0118",
+    "name": "Tan Camera Strap - Premium",
+    "description": "Premium camera strap in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0119",
+    "name": "Amber Camera Strap - Premium",
+    "description": "Premium camera strap in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0120",
+    "name": "Violet Camera Strap - Premium",
+    "description": "Premium camera strap in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0121",
+    "name": "Black Lens Pouch - Standard",
+    "description": "Standard lens pouch in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 15.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0122",
+    "name": "Ivory Lens Pouch - Standard",
+    "description": "Standard lens pouch in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 16.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0123",
+    "name": "Navy Lens Pouch - Standard",
+    "description": "Standard lens pouch in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 17.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0124",
+    "name": "Olive Lens Pouch - Standard",
+    "description": "Standard lens pouch in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 18.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0125",
+    "name": "Slate Lens Pouch - Standard",
+    "description": "Standard lens pouch in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 19.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0126",
+    "name": "Coral Lens Pouch - Standard",
+    "description": "Standard lens pouch in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 20.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0127",
+    "name": "Sky Blue Lens Pouch - Standard",
+    "description": "Standard lens pouch in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0128",
+    "name": "Tan Lens Pouch - Standard",
+    "description": "Standard lens pouch in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0129",
+    "name": "Amber Lens Pouch - Standard",
+    "description": "Standard lens pouch in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0130",
+    "name": "Violet Lens Pouch - Standard",
+    "description": "Standard lens pouch in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0131",
+    "name": "Black Lens Pouch - Premium",
+    "description": "Premium lens pouch in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0132",
+    "name": "Ivory Lens Pouch - Premium",
+    "description": "Premium lens pouch in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0133",
+    "name": "Navy Lens Pouch - Premium",
+    "description": "Premium lens pouch in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0134",
+    "name": "Olive Lens Pouch - Premium",
+    "description": "Premium lens pouch in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0135",
+    "name": "Slate Lens Pouch - Premium",
+    "description": "Premium lens pouch in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0136",
+    "name": "Coral Lens Pouch - Premium",
+    "description": "Premium lens pouch in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0137",
+    "name": "Sky Blue Lens Pouch - Premium",
+    "description": "Premium lens pouch in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0138",
+    "name": "Tan Lens Pouch - Premium",
+    "description": "Premium lens pouch in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0139",
+    "name": "Amber Lens Pouch - Premium",
+    "description": "Premium lens pouch in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0140",
+    "name": "Violet Lens Pouch - Premium",
+    "description": "Premium lens pouch in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0141",
+    "name": "Black Tripod Bag - Standard",
+    "description": "Standard tripod bag in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 18.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0142",
+    "name": "Ivory Tripod Bag - Standard",
+    "description": "Standard tripod bag in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 19.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0143",
+    "name": "Navy Tripod Bag - Standard",
+    "description": "Standard tripod bag in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 20.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0144",
+    "name": "Olive Tripod Bag - Standard",
+    "description": "Standard tripod bag in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0145",
+    "name": "Slate Tripod Bag - Standard",
+    "description": "Standard tripod bag in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0146",
+    "name": "Coral Tripod Bag - Standard",
+    "description": "Standard tripod bag in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0147",
+    "name": "Sky Blue Tripod Bag - Standard",
+    "description": "Standard tripod bag in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0148",
+    "name": "Tan Tripod Bag - Standard",
+    "description": "Standard tripod bag in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0149",
+    "name": "Amber Tripod Bag - Standard",
+    "description": "Standard tripod bag in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0150",
+    "name": "Violet Tripod Bag - Standard",
+    "description": "Standard tripod bag in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0151",
+    "name": "Black Tripod Bag - Premium",
+    "description": "Premium tripod bag in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0152",
+    "name": "Ivory Tripod Bag - Premium",
+    "description": "Premium tripod bag in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0153",
+    "name": "Navy Tripod Bag - Premium",
+    "description": "Premium tripod bag in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0154",
+    "name": "Olive Tripod Bag - Premium",
+    "description": "Premium tripod bag in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0155",
+    "name": "Slate Tripod Bag - Premium",
+    "description": "Premium tripod bag in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0156",
+    "name": "Coral Tripod Bag - Premium",
+    "description": "Premium tripod bag in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0157",
+    "name": "Sky Blue Tripod Bag - Premium",
+    "description": "Premium tripod bag in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0158",
+    "name": "Tan Tripod Bag - Premium",
+    "description": "Premium tripod bag in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 36.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0159",
+    "name": "Amber Tripod Bag - Premium",
+    "description": "Premium tripod bag in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 37.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0160",
+    "name": "Violet Tripod Bag - Premium",
+    "description": "Premium tripod bag in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 38.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0161",
+    "name": "Black Memory Card Case - Standard",
+    "description": "Standard memory card case in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 21.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0162",
+    "name": "Ivory Memory Card Case - Standard",
+    "description": "Standard memory card case in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 22.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0163",
+    "name": "Navy Memory Card Case - Standard",
+    "description": "Standard memory card case in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 23.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0164",
+    "name": "Olive Memory Card Case - Standard",
+    "description": "Standard memory card case in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0165",
+    "name": "Slate Memory Card Case - Standard",
+    "description": "Standard memory card case in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0166",
+    "name": "Coral Memory Card Case - Standard",
+    "description": "Standard memory card case in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0167",
+    "name": "Sky Blue Memory Card Case - Standard",
+    "description": "Standard memory card case in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0168",
+    "name": "Tan Memory Card Case - Standard",
+    "description": "Standard memory card case in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0169",
+    "name": "Amber Memory Card Case - Standard",
+    "description": "Standard memory card case in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0170",
+    "name": "Violet Memory Card Case - Standard",
+    "description": "Standard memory card case in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0171",
+    "name": "Black Memory Card Case - Premium",
+    "description": "Premium memory card case in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0172",
+    "name": "Ivory Memory Card Case - Premium",
+    "description": "Premium memory card case in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0173",
+    "name": "Navy Memory Card Case - Premium",
+    "description": "Premium memory card case in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0174",
+    "name": "Olive Memory Card Case - Premium",
+    "description": "Premium memory card case in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0175",
+    "name": "Slate Memory Card Case - Premium",
+    "description": "Premium memory card case in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 36.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0176",
+    "name": "Coral Memory Card Case - Premium",
+    "description": "Premium memory card case in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 37.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0177",
+    "name": "Sky Blue Memory Card Case - Premium",
+    "description": "Premium memory card case in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 38.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0178",
+    "name": "Tan Memory Card Case - Premium",
+    "description": "Premium memory card case in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 39.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0179",
+    "name": "Amber Memory Card Case - Premium",
+    "description": "Premium memory card case in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 40.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0180",
+    "name": "Violet Memory Card Case - Premium",
+    "description": "Premium memory card case in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 41.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0181",
+    "name": "Black Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 24.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0182",
+    "name": "Ivory Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 25.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0183",
+    "name": "Navy Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 26.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0184",
+    "name": "Olive Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 27.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0185",
+    "name": "Slate Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 28.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0186",
+    "name": "Coral Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 29.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0187",
+    "name": "Sky Blue Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 30.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0188",
+    "name": "Tan Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 31.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0189",
+    "name": "Amber Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 32.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0190",
+    "name": "Violet Lens Cleaning Kit - Standard",
+    "description": "Standard lens cleaning kit in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 33.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0191",
+    "name": "Black Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in black for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 34.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0192",
+    "name": "Ivory Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in ivory for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 35.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0193",
+    "name": "Navy Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in navy for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 37.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0194",
+    "name": "Olive Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in olive for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 38.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0195",
+    "name": "Slate Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in slate for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 39.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0196",
+    "name": "Coral Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in coral for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 40.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0197",
+    "name": "Sky Blue Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in sky blue for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 41.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0198",
+    "name": "Tan Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in tan for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 42.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0199",
+    "name": "Amber Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in amber for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 43.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  },
+  {
+    "sku": "NEW-E9E047544C93-0200",
+    "name": "Violet Lens Cleaning Kit - Premium",
+    "description": "Premium lens cleaning kit in violet for everyday use.",
+    "category": "Photography",
+    "price": {
+      "amount": 44.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Practical Essentials"
+    }
+  }
+]

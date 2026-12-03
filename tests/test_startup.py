@@ -127,8 +127,10 @@ def test_restarts_preserve_products_and_never_reseed(blank_database, app_servers
         "price": {"amount": "12.3400", "currency": "EUR"}, "unitOfMeasure": "PIECE", "attributes": {},
     }])
     assert created.status_code == 201, created.text
-    ((user_product_id, user_product_sku),) = [(item["id"], item["sku"]) for item in created.json()]
-    assert user_product_sku == "USER-1"
+    assert created.json()["createdProducts"] == ["USER-1"]
+    (user_product_id,) = [
+        item["id"] for item in httpx.get(f"{first.base_url}{PRODUCTS}", params={"search": "USER-1"}, timeout=10).json()["items"]
+    ]
     first.stop()
 
     # Edits made while the application was down: an edited sample, a soft-deleted

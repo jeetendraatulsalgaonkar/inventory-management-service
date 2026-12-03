@@ -3,24 +3,12 @@ from datetime import UTC, datetime
 from decimal import Decimal
 from uuid import UUID, uuid4
 
-import psycopg
 from psycopg.types.json import Jsonb
-from sqlalchemy import String, any_, func, literal, or_, select
-from sqlalchemy.dialects.postgresql import ARRAY
+from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from inventory_management_service.models import Product
 from inventory_management_service.schemas import CreateProduct, ProductQuery, ProductSort, SortDirection
-
-
-class DuplicateSkus(Exception):
-    """SKUs of a batch that stored products already use, in request order.
-
-    Soft-deleted products keep their SKU reserved, so their SKUs are included.
-    """
-
-    def __init__(self, skus: list[str]):
-        self.skus = skus
 
 
 class ProductNotFound(Exception):
@@ -93,11 +81,14 @@ def new_product(command: CreateProduct, timestamp: datetime) -> NewProduct:
     )
 
 
-def is_sku_violation(error: psycopg.Error) -> bool:
-    return (
-        getattr(error, "sqlstate", None) == "23505"
-        and error.diag.constraint_name == "uk_products_sku"
-    )
+@dataclass(frozen=True)
+class CreatedProducts:
+    """The outcome of create: the products stored, and the SKUs that were not stored
+    because stored products already use them (soft-deleted ones included). Both are
+    in request order."""
+
+    created: list[NewProduct]
+    taken: list[str]
 
 
 # Columns written by create, in COPY order. deleted_at stays NULL.
@@ -105,70 +96,68 @@ COPY_COLUMNS = (
     "id", "sku", "name", "description", "category", "price_amount", "price_currency",
     "unit_of_measure", "attributes", "status", "created_at", "updated_at", "version",
 )
-COPY_PRODUCTS = f"COPY products ({', '.join(COPY_COLUMNS)}) FROM STDIN"
+# PostgreSQL types of those columns, for binary COPY. It is about twice as fast as text
+# COPY for large requests. The server still applies each column's length and precision.
+COPY_TYPES = (
+    "uuid", "varchar", "varchar", "varchar", "varchar", "numeric", "varchar",
+    "varchar", "jsonb", "varchar", "timestamptz", "timestamptz", "int8",
+)
+COLUMN_LIST = ", ".join(COPY_COLUMNS)
+# The staging table lives until the end of the transaction, and only this session sees it.
+STAGE_PRODUCTS = "CREATE TEMPORARY TABLE new_products (LIKE products) ON COMMIT DROP"
+COPY_PRODUCTS = f"COPY new_products ({COLUMN_LIST}) FROM STDIN (FORMAT BINARY)"
+# Inserting in SKU order keeps concurrent requests with overlapping SKUs free of
+# deadlocks: each waits for the other's uncommitted SKUs in the same order.
+INSERT_PRODUCTS = (
+    f"INSERT INTO products ({COLUMN_LIST}) SELECT {COLUMN_LIST} FROM new_products ORDER BY sku "
+    "ON CONFLICT ON CONSTRAINT uk_products_sku DO NOTHING RETURNING sku"
+)
 
 
-def copy_products(session: Session, products: list[NewProduct]) -> None:
-    """Stream the rows to PostgreSQL with COPY, in the session's current transaction.
+def create_products(session: Session, commands: list[CreateProduct]) -> CreatedProducts:
+    """Store every product whose SKU is free, in one transaction, and report the others.
+    There is no limit on the number of products.
 
-    COPY enforces every constraint, unique index, and lock that INSERT does, but
-    avoids per-row statement overhead: it stores 10,000 products about 15 times
-    faster than ORM or executemany inserts, and its time grows linearly.
-    """
-    cursor = session.connection().connection.cursor()
-    with cursor.copy(COPY_PRODUCTS) as copy:
-        for product in products:
-            copy.write_row((
-                product.id, product.sku, product.name, product.description, product.category,
-                product.price_amount, product.price_currency, product.unit_of_measure,
-                Jsonb(product.attributes), product.status, product.created_at, product.updated_at,
-                product.version,
-            ))
+    The rows are streamed with binary COPY into a temporary staging table, then moved
+    in SKU order with one INSERT ... ON CONFLICT DO NOTHING. PostgreSQL skips each row
+    whose SKU is taken, including by a concurrent request that commits while this one
+    waits for it, and RETURNING names the rows it stored. This is race-free, and the
+    SKU order keeps concurrent requests with overlapping SKUs free of deadlocks. The
+    README lists measured times.
 
-
-def taken_skus(session: Session, skus: list[str]) -> set[str]:
-    """The SKUs among `skus` that stored products use, deleted or not."""
-    # One array parameter, however many SKUs: an IN list would need a bind parameter
-    # per SKU, and PostgreSQL accepts at most 65,535 per statement.
-    with session.begin():
-        return set(session.scalars(
-            select(Product.sku).where(Product.sku == any_(literal(skus, ARRAY(String))))
-        ))
-
-
-def create_products(session: Session, commands: list[CreateProduct]) -> list[NewProduct]:
-    """Store every product in one transaction: all of them or none. There is no limit
-    on the number of products.
-
-    The products share one creation time and have random UUIDv4 ids. Sorting
-    by createdAt uses id as a tiebreaker and does not preserve batch request order. The SKUs must be
-    distinct; the API rejects repeated SKUs before calling this. If any SKU is already
-    used, including by a soft-deleted product or by a concurrent request that committed
-    first, nothing is created and DuplicateSkus lists every such SKU in request order.
+    The stored products share one creation time and have random UUIDv4 ids.
+    Their ids do not encode creation or request order. The SKUs must be distinct; the API rejects repeated SKUs first.
     """
     skus = [command.sku for command in commands]
     if len(set(skus)) != len(skus):
-        # Otherwise the unique violation would be reported as a conflict with stored data.
+        # ON CONFLICT would store the first and report the others as taken by stored products.
         raise ValueError("The SKUs of one batch must be distinct")
     if not commands:
-        return []
+        return CreatedProducts([], [])
     timestamp = datetime.now(UTC)
     products = [new_product(command, timestamp) for command in commands]
-    try:
-        with session.begin():
-            copy_products(session, products)
-    except psycopg.IntegrityError as error:
-        if not is_sku_violation(error):
-            raise
-        # PostgreSQL reports only the first conflicting row. The transaction rolled back,
-        # so look up every requested SKU that is taken. A new transaction sees the rows of
-        # concurrent requests that committed first, whatever the isolation level.
-        taken = taken_skus(session, skus)
-        if not taken:
-            # Products are never physically deleted, so this would be a new kind of failure.
-            raise
-        raise DuplicateSkus([sku for sku in skus if sku in taken]) from error
-    return products
+    with session.begin():
+        # READ COMMITTED whatever the database or role default. Under REPEATABLE READ or
+        # SERIALIZABLE, a conflict with a row committed by a concurrent request after this
+        # transaction's snapshot fails with a serialization error instead of being skipped.
+        connection = session.connection(execution_options={"isolation_level": "READ COMMITTED"})
+        cursor = connection.connection.cursor()
+        cursor.execute(STAGE_PRODUCTS)
+        with cursor.copy(COPY_PRODUCTS) as copy:
+            copy.set_types(COPY_TYPES)
+            for product in products:
+                copy.write_row((
+                    product.id, product.sku, product.name, product.description, product.category,
+                    product.price_amount, product.price_currency, product.unit_of_measure,
+                    Jsonb(product.attributes), product.status, product.created_at, product.updated_at,
+                    product.version,
+                ))
+        cursor.execute(INSERT_PRODUCTS)
+        stored = {sku for (sku,) in cursor.fetchall()}
+    return CreatedProducts(
+        created=[product for product in products if product.sku in stored],
+        taken=[product.sku for product in products if product.sku not in stored],
+    )
 
 
 def get_product(session: Session, product_id: UUID) -> Product:

@@ -46,12 +46,19 @@ def post_products(client, *products):
     return client.post(PRODUCTS, json=list(products))
 
 
+def product_by_sku(client, sku):
+    """The product with this canonical SKU, as List returns it."""
+    items = client.get(PRODUCTS, params={"search": sku, "size": 100}).json(parse_float=Decimal)["items"]
+    (product,) = [item for item in items if item["sku"] == sku]
+    return product
+
+
 def create_one(client, product):
-    """Create one product and return its representation."""
+    """Create one product and return its representation, read back by its SKU."""
     response = post_products(client, product)
     assert response.status_code == 201, response.text
-    (created,) = response.json(parse_float=Decimal)
-    return created
+    (sku,) = response.json()["createdProducts"]
+    return product_by_sku(client, sku)
 
 
 def test_persistence_and_duplicate(database, client, payload):
@@ -61,7 +68,7 @@ def test_persistence_and_duplicate(database, client, payload):
     assert duplicate.status_code == 409, duplicate.text
     assert duplicate.headers["content-type"] == "application/problem+json"
     assert duplicate.json()["type"] == "urn:inventra:problem:duplicate-sku"
-    assert duplicate.json()["skus"] == ["LAP-DELL-1"]
+    assert duplicate.json()["rejectedProducts"] == ["LAP-DELL-1"]
     with Session(engine) as session:
         product = session.scalars(select(Product).where(Product.sku == "LAP-DELL-1")).one()
         assert product.id == UUID(data["id"])
@@ -74,7 +81,7 @@ def test_persistence_and_duplicate(database, client, payload):
     assert post_products(client, payload | {"sku": "new-sku"}).status_code == 201
 
 
-def test_concurrent_create_has_one_winner(database, client, payload):
+def test_concurrent_requests_create_a_shared_sku_once(database, client, payload):
     engine, _ = database
     barrier = Barrier(2)
 
@@ -82,27 +89,27 @@ def test_concurrent_create_has_one_winner(database, client, payload):
         barrier.wait(timeout=10)
         return post_products(client, *(payload | {"sku": sku} for sku in skus))
 
-    # Two batches that share one SKU, spelled differently.
+    # Two requests that share one SKU, spelled differently.
     requests = [["lap-dell-1", "ONLY-FIRST"], ["ONLY-SECOND", " LAP-DELL-1 "]]
     with ThreadPoolExecutor(max_workers=2) as executor:
         responses = list(executor.map(create, requests))
-    assert sorted(response.status_code for response in responses) == [201, 409]
-    loser = next(response for response in responses if response.status_code == 409)
-    assert loser.json()["skus"] == ["LAP-DELL-1"]
-    winner = next(response for response in responses if response.status_code == 201).json()
+    # Each request creates its own SKU, so both are 201; exactly one creates the shared SKU.
+    assert [response.status_code for response in responses] == [201, 201]
+    bodies = [response.json() for response in responses]
+    assert sorted(sku for body in bodies for sku in body["createdProducts"]) == ["LAP-DELL-1", "ONLY-FIRST", "ONLY-SECOND"]
+    assert [sku for body in bodies for sku in body["rejectedProducts"]] == ["LAP-DELL-1"]
     with Session(engine) as session:
         stored = session.scalars(select(Product.sku).where(Product.sku.in_(
             ["LAP-DELL-1", "ONLY-FIRST", "ONLY-SECOND"]
         ))).all()
-    # The whole winning batch, and nothing of the losing one.
-    assert sorted(stored) == sorted(item["sku"] for item in winner)
+    assert sorted(stored) == ["LAP-DELL-1", "ONLY-FIRST", "ONLY-SECOND"]
 
 
 # ---------------------------------------------------------------------------
 # Create Products: batches
 # ---------------------------------------------------------------------------
 
-def test_batch_is_created_atomically_in_request_order(database, client, payload):
+def test_batch_is_created_in_one_transaction_in_request_order(database, client, payload, processing_seconds):
     engine, _ = database
     products = [
         payload | {"sku": "batch-c", "name": "Batch C"},
@@ -112,8 +119,11 @@ def test_batch_is_created_atomically_in_request_order(database, client, payload)
     response = post_products(client, *products)
     assert response.status_code == 201, response.text
     assert "location" not in response.headers
-    created = response.json(parse_float=Decimal)
-    assert [item["sku"] for item in created] == ["BATCH-C", "BATCH-A", "BATCH-B"]     # request order
+    body = response.json()
+    assert (body["createdCount"], body["rejectedCount"], body["rejectedProducts"]) == (3, 0, [])
+    assert body["createdProducts"] == ["BATCH-C", "BATCH-A", "BATCH-B"]          # request order
+    assert 0 <= processing_seconds(body["processingTime"]) < 60
+    created = [product_by_sku(client, sku) for sku in body["createdProducts"]]
     assert created[1]["price"] == {"amount": Decimal("0.0001"), "currency": "USD"}
     assert created[2]["description"] == "Second"
 
@@ -129,7 +139,7 @@ def test_batch_is_created_atomically_in_request_order(database, client, payload)
     assert len({row.tx for row in rows}) == 1
     assert len({(row.created_at, row.updated_at) for row in rows}) == 1
     assert {(row.status, row.version) for row in rows} == {("ACTIVE", 0)}
-    # Every product reads back exactly as the create response showed it ...
+    # Get shows every product exactly as List does ...
     for item in created:
         assert client.get(f"{PRODUCTS}/{item['id']}").json(parse_float=Decimal) == item
     # ... and sorting by createdAt breaks timestamp ties by random id.
@@ -137,8 +147,13 @@ def test_batch_is_created_atomically_in_request_order(database, client, payload)
     assert listed["items"] == sorted(created, key=lambda item: UUID(item["id"]))
 
 
+def changed_rows(before, after):
+    """Rows added or changed between two rows_by_id snapshots."""
+    return {key: row for key, row in after.items() if before.get(key) != row}
+
+
 @pytest.mark.parametrize("taken", ["seeded", "soft-deleted"])
-def test_batch_with_a_taken_sku_creates_nothing(database, client, payload, taken):
+def test_taken_skus_are_rejected_and_the_others_created(database, client, payload, taken):
     engine, _ = database
     if taken == "soft-deleted":
         # Soft-deleted products keep their SKUs reserved.
@@ -147,25 +162,57 @@ def test_batch_with_a_taken_sku_creates_nothing(database, client, payload, taken
     response = post_products(client, *(payload | {"sku": sku} for sku in [
         "fresh-1", "demo-mouse-001", "fresh-2", " Demo-Laptop-001 ", "fresh-3",
     ]))
-    assert response.status_code == 409, response.text
+    assert response.status_code == 201, response.text
     body = response.json()
-    assert body["type"] == "urn:inventra:problem:duplicate-sku"
-    # Every taken SKU, canonical and in request order, not only the first one the insert hit.
-    assert body["skus"] == ["DEMO-MOUSE-001", "DEMO-LAPTOP-001"]
-    assert body["detail"] == (
-        "Products with these SKUs already exist: DEMO-MOUSE-001, DEMO-LAPTOP-001. No product was created."
-    )
-    assert rows_by_id(engine) == before             # not even the fresh SKUs were stored
-    # The fresh SKUs are still free.
-    assert post_products(client, *(payload | {"sku": f"fresh-{n}"} for n in (1, 2, 3))).status_code == 201
+    assert (body["createdCount"], body["rejectedCount"]) == (3, 2)
+    assert body["createdProducts"] == ["FRESH-1", "FRESH-2", "FRESH-3"]
+    assert body["rejectedProducts"] == ["DEMO-MOUSE-001", "DEMO-LAPTOP-001"]     # canonical, in request order
+    # Exactly the created products were added; the products that own the taken SKUs are unchanged.
+    added = changed_rows(before, rows_by_id(engine))
+    assert sorted(row["sku"] for row in added.values()) == ["FRESH-1", "FRESH-2", "FRESH-3"]
 
 
-def test_batch_conflicting_with_a_product_created_by_an_earlier_batch(database, client, payload):
+def test_a_product_created_by_an_earlier_request_is_rejected(database, client, payload):
     engine, _ = database
     assert post_products(client, payload | {"sku": "A-1"}, payload | {"sku": "B-2"}).status_code == 201
-    before = rows_by_id(engine)
     response = post_products(client, payload | {"sku": "C-3"}, payload | {"sku": "b-2"})
-    assert (response.status_code, response.json()["skus"]) == (409, ["B-2"])
+    assert response.status_code == 201, response.text
+    assert (response.json()["createdProducts"], response.json()["rejectedProducts"]) == (["C-3"], ["B-2"])
+
+
+def test_every_kind_of_rejection_against_postgres(database, client, payload):
+    engine, _ = database
+    before = rows_by_id(engine)
+    products = [
+        payload | {"sku": "demo-laptop-001"},               # 0: taken by a seeded product
+        payload | {"sku": "mix-1"},                         # 1: created
+        None,                                               # 2: not an object
+        payload | {"sku": "MIX-1", "name": "Second"},       # 3: repeats product 1
+        payload | {"sku": "mix-2", "price": {"amount": -1, "currency": "EUR"}},   # 4: invalid
+        payload | {"sku": "mix-3"},                         # 5: created
+    ]
+    response = post_products(client, *products)
+    assert response.status_code == 201, response.text
+    body = response.json()
+    assert body["createdProducts"] == ["MIX-1", "MIX-3"]
+    assert body["rejectedProducts"] == ["DEMO-LAPTOP-001", None, "MIX-1", "MIX-2"]
+    added = changed_rows(before, rows_by_id(engine))
+    assert {row["sku"]: row["name"] for row in added.values()} == {"MIX-1": "Dell XPS", "MIX-3": "Dell XPS"}
+
+
+@pytest.mark.parametrize(("products", "status", "kind"), [
+    ([{"sku": "demo-laptop-001"}, {"sku": "DEMO-MOUSE-001"}], 409, "duplicate-sku"),
+    ([{"sku": "demo-laptop-001"}, {"sku": "new-1", "name": " "}], 409, "duplicate-sku"),
+    ([{"sku": "new-1", "name": " "}, {"sku": "new-2", "unitOfMeasure": "BARREL"}], 400, "validation-error"),
+], ids=["all-taken", "taken-and-invalid", "all-invalid"])
+def test_a_request_that_creates_nothing_stores_nothing(database, client, payload, products, status, kind):
+    engine, _ = database
+    before = rows_by_id(engine)
+    response = post_products(client, *(payload | changes for changes in products))
+    assert response.status_code == status, response.text
+    body = response.json()
+    assert body["type"] == f"urn:inventra:problem:{kind}"
+    assert (body["createdCount"], body["rejectedCount"], body["createdProducts"]) == (0, 2, [])
     assert rows_by_id(engine) == before
 
 
@@ -176,19 +223,10 @@ def test_batch_conflicting_with_a_product_created_by_an_earlier_batch(database, 
     ("{", "malformed-request", "The request body is not valid JSON."),
     ('"products"', "malformed-request", "The request body must be a JSON array of products, not a JSON string."),
     ("SINGLE", "malformed-request", "The request body must be a JSON array of products, not a single product object."),
-    ("NULL-ELEMENT", "malformed-request", "The request contains 1 invalid field(s) in 1 product(s)."),
-    ("INVALID-ELEMENT", "validation-error", "The request contains 1 invalid field(s) in 1 product(s)."),
-    ("REPEATED-SKU", "validation-error", "The request contains 1 invalid field(s) in 1 product(s)."),
 ])
-def test_rejected_create_requests_store_nothing(database, client, payload, raw, kind, detail):
+def test_rejected_request_bodies_store_nothing(database, client, payload, raw, kind, detail):
     engine, _ = database
-    valid = [payload | {"sku": f"REJECTED-{n}"} for n in range(3)]
-    raw = {
-        "SINGLE": json.dumps(payload),
-        "NULL-ELEMENT": json.dumps([valid[0], None, valid[2]]),
-        "INVALID-ELEMENT": json.dumps([valid[0], valid[1] | {"price": {"amount": -1, "currency": "EUR"}}, valid[2]]),
-        "REPEATED-SKU": json.dumps([valid[0], valid[1], valid[2] | {"sku": "rejected-0"}]),
-    }.get(raw, raw)
+    raw = json.dumps(payload) if raw == "SINGLE" else raw
     before = rows_by_id(engine)
     response = client.post(PRODUCTS, content=raw, headers={"Content-Type": "application/json"})
     assert response.status_code == 400, response.text
@@ -206,7 +244,7 @@ def varied_products(payload, count, prefix):
     return [
         payload | {
             "sku": f"{prefix}-{n}",
-            "name": f"Product {n} \t tab \\ backslash \n line 'quote' \"double\" Käse 🧀",
+            "name": f"Product {n} \t tab \\ backslash \n line 'quote' \"double\" KÃƒÆ’Ã‚Â¤se ÃƒÂ°Ã…Â¸Ã‚Â§Ã¢â€šÂ¬",
             "description": None if n % 3 == 0 else f"Description {n}\r\n",
             "price": {"amount": f"{n}.{n % 10000:04}" if n % 2 else n, "currency": "USD" if n % 5 == 0 else "EUR"},
             "unitOfMeasure": units[n % len(units)],
@@ -221,8 +259,9 @@ def test_ten_thousand_products_are_created_in_one_request(database, client, payl
     products = varied_products(payload, 10_000, "BULK")
     response = post_products(client, *products)
     assert response.status_code == 201, response.text
-    created = response.json(parse_float=Decimal)
-    assert [item["sku"] for item in created] == [f"BULK-{n}" for n in range(10_000)]
+    body = response.json()
+    assert (body["createdCount"], body["rejectedCount"]) == (10_000, 0)
+    assert body["createdProducts"] == [f"BULK-{n}" for n in range(10_000)]
     with engine.connect() as connection:
         rows = {row.sku: row for row in connection.execute(text(
             "SELECT *, xmin::text AS tx FROM products WHERE sku LIKE 'BULK-%'"
@@ -231,43 +270,43 @@ def test_ten_thousand_products_are_created_in_one_request(database, client, payl
     assert len({row.tx for row in rows.values()}) == 1            # one transaction
     assert len({row.created_at for row in rows.values()}) == 1    # one creation time
     # Every stored value matches the request exactly, including text that COPY escapes.
-    for product, item in zip(products, created):
-        row = rows[item["sku"]]
-        assert str(row.id) == item["id"]
+    for product, sku in zip(products, body["createdProducts"]):
+        row = rows[sku]
         assert (row.name, row.description) == (product["name"], (product["description"] or "").strip() or None)
         assert row.price_amount == Decimal(str(product["price"]["amount"]))
         assert (row.price_currency, row.unit_of_measure) == (product["price"]["currency"], product["unitOfMeasure"])
         assert row.attributes == product["attributes"]
         assert (row.status, row.version, row.deleted_at) == ("ACTIVE", 0, None)
-    # Get and List show each product exactly as the create response did.
-    for item in created[::997]:
-        assert client.get(f"{PRODUCTS}/{item['id']}").json(parse_float=Decimal) == item
+    # List sorts timestamp ties by id, independently of request order.
+    order = [row.id for row in sorted(rows.values(), key=lambda row: row.id)]
+    assert len(set(order)) == 10_000
+    expected_skus = [row.sku for row in sorted(rows.values(), key=lambda row: row.id)]
     for page in (1, 37, 100):
         listed = client.get(PRODUCTS, params={"search": "BULK-", "sort": "createdAt", "size": 100, "page": page})
-        body = listed.json(parse_float=Decimal)
-        assert body["totalItems"] == 10_000
-        assert body["items"] == sorted(created, key=lambda item: UUID(item["id"]))[(page - 1) * 100:page * 100]
+        items = listed.json(parse_float=Decimal)["items"]
+        assert listed.json()["totalItems"] == 10_000
+        assert [item["sku"] for item in items] == expected_skus[(page - 1) * 100:page * 100]
+        assert client.get(f"{PRODUCTS}/{items[0]['id']}").json(parse_float=Decimal) == items[0]
 
 
-def test_a_large_request_with_one_taken_sku_creates_nothing(database, client, payload):
+def test_a_large_request_with_taken_and_invalid_products_creates_the_rest(database, client, payload):
     engine, _ = database
-    before = rows_by_id(engine)
-    products = varied_products(payload, 5_000, "BULK")
-    products[4_321] = products[4_321] | {"sku": "demo-mouse-001"}
-    response = post_products(client, *products)
-    assert (response.status_code, response.json()["skus"]) == (409, ["DEMO-MOUSE-001"])
-    assert rows_by_id(engine) == before
-
-
-def test_a_large_request_with_an_invalid_product_creates_nothing(database, client, payload):
-    engine, _ = database
-    before = rows_by_id(engine)
-    products = varied_products(payload, 5_000, "BULK")
+    # 1,000 SKUs are already stored: 2 seeded samples and 998 from an earlier request.
+    earlier = varied_products(payload, 998, "BULK")
+    assert post_products(client, *earlier).status_code == 201
+    products = varied_products(payload, 10_000, "BULK")
+    products[4_000] = products[4_000] | {"sku": "demo-mouse-001"}
+    products[4_001] = products[4_001] | {"sku": "demo-laptop-001"}
     products[-1] = products[-1] | {"unitOfMeasure": "BARREL"}
+    before = rows_by_id(engine)
     response = post_products(client, *products)
-    assert response.status_code == 400, response.text
-    assert [item["field"] for item in response.json()["errors"]] == ["4999.unitOfMeasure"]
-    assert rows_by_id(engine) == before
+    assert response.status_code == 201, response.text
+    body = response.json()
+    assert (body["createdCount"], body["rejectedCount"]) == (8_999, 1_001)
+    assert body["rejectedProducts"] == [f"BULK-{n}" for n in range(998)] + ["DEMO-MOUSE-001", "DEMO-LAPTOP-001", "BULK-9999"]
+    added = changed_rows(before, rows_by_id(engine))
+    assert {row["sku"] for row in added.values()} == set(body["createdProducts"])
+    assert len(added) == 8_999
 
 
 def test_concurrent_disjoint_batches_all_succeed(database, client, payload):
@@ -287,13 +326,37 @@ def test_concurrent_disjoint_batches_all_succeed(database, client, payload):
     assert stored == requests * size
 
 
+def test_concurrent_requests_with_overlapping_skus_in_any_order_do_not_deadlock(database, client, payload):
+    """Two requests insert the same SKUs in opposite orders. Each waits for the other's
+    uncommitted rows, which would deadlock unless rows are inserted in one global order.
+    Every SKU is created exactly once, and neither request fails."""
+    engine, _ = database
+    skus = [f"OVERLAP-{n:04}" for n in range(2000)]
+    for attempt in range(3):
+        batch = [sku + f"-{attempt}" for sku in skus]
+        barrier = Barrier(2)
+
+        def create(order):
+            barrier.wait(timeout=10)
+            return post_products(client, *(payload | {"sku": sku} for sku in order))
+
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            responses = list(executor.map(create, [batch, batch[::-1]]))
+        assert [response.status_code for response in responses].count(500) == 0, [r.text[:300] for r in responses]
+        bodies = [response.json() for response in responses]
+        created = [sku for body in bodies for sku in body["createdProducts"]]
+        assert sorted(created) == sorted(batch)                 # each SKU created exactly once
+        assert sum(body["rejectedCount"] for body in bodies) == len(batch)
+
+
 @pytest.mark.parametrize("isolation", [None, "repeatable read", "serializable"],
                          ids=["server-default", "repeatable-read", "serializable"])
 @pytest.mark.parametrize("other_transaction", ["commits", "rolls-back"])
 def test_batch_waits_for_a_concurrent_insert_of_its_sku(database, client, payload, isolation, other_transaction):
     """Another transaction has inserted, but not committed, one SKU of the batch. The
-    insert waits for it. If it commits, the request reports that SKU as taken (409,
-    never a 500) and stores nothing; if it rolls back, the whole batch is created."""
+    insert waits for it. If it commits, the request rejects that SKU as taken (never a
+    500 serialization failure, whatever the default isolation level) and creates the
+    others; if it rolls back, the whole batch is created."""
     engine, _ = database
     with engine.connect() as connection:
         schema = connection.scalar(text("SELECT current_schema()"))
@@ -332,13 +395,14 @@ def test_batch_waits_for_a_concurrent_insert_of_its_sku(database, client, payloa
         stored = dict(connection.execute(text(
             "SELECT sku, name FROM products WHERE sku IN ('WAIT-1', 'RACE-1', 'WAIT-2')"
         )).all())
+    assert response.status_code == 201, response.text
+    body = response.json()
     if other_transaction == "commits":
-        assert response.status_code == 409, response.text
-        assert response.json()["skus"] == ["RACE-1"]
-        assert stored == {"RACE-1": "Racing product"}          # the request stored nothing
+        # The SKU the other transaction committed is rejected; the rest is created.
+        assert (body["createdProducts"], body["rejectedProducts"]) == (["WAIT-1", "WAIT-2"], ["RACE-1"])
+        assert stored == {"WAIT-1": "Dell XPS", "RACE-1": "Racing product", "WAIT-2": "Dell XPS"}
     else:
-        assert response.status_code == 201, response.text
-        assert [item["sku"] for item in response.json()] == ["WAIT-1", "RACE-1", "WAIT-2"]
+        assert (body["createdProducts"], body["rejectedProducts"]) == (["WAIT-1", "RACE-1", "WAIT-2"], [])
         assert stored == dict.fromkeys(["WAIT-1", "RACE-1", "WAIT-2"], "Dell XPS")
 
 
@@ -586,9 +650,7 @@ def test_currency_filter(client, payload):
 
 def test_timestamps_are_utc_in_any_session_time_zone(database, client, payload):
     engine, _ = database
-    created = post_products(client, payload)
-    assert created.status_code == 201, created.text
-    (created,) = created.json()
+    created = create_one(client, payload)
     with engine.connect() as connection:
         schema = connection.scalar(text("SELECT current_schema()"))
     local = create_engine(
@@ -991,7 +1053,7 @@ def test_deleted_products_keep_their_sku(database, client, payload):
     assert delete_ids(client, [laptop]).status_code == 204
     conflict = post_products(client, payload | {"sku": "demo-laptop-001"})
     assert conflict.status_code == 409
-    assert conflict.json()["skus"] == ["DEMO-LAPTOP-001"]
+    assert conflict.json()["rejectedProducts"] == ["DEMO-LAPTOP-001"]
 
 
 def test_reads_show_the_stored_status_until_a_product_is_deleted(database, client):
@@ -1109,7 +1171,7 @@ def test_delete_waits_for_a_locked_product(database, client, isolation, other_tr
         assert states == [("DELETED", 1), ("DELETED", 1)]
 
 
-def test_running_server_creates_products_over_http(database, app_servers, payload):
+def test_running_server_creates_products_over_http(database, app_servers, payload, processing_seconds):
     """The JSON array travels over a real socket to uvicorn, as it does for users."""
     engine, _ = database
     with engine.connect() as connection:
@@ -1120,8 +1182,11 @@ def test_running_server_creates_products_over_http(database, app_servers, payloa
     with httpx.Client(base_url=server.base_url, timeout=10) as http:
         created = http.post(PRODUCTS, json=[payload | {"sku": "http-1"}, payload | {"sku": "http-2"}])
         assert created.status_code == 201, created.text
-        items = created.json(parse_float=Decimal)
-        assert [item["sku"] for item in items] == ["HTTP-1", "HTTP-2"]
+        assert created.json()["createdProducts"] == ["HTTP-1", "HTTP-2"]
+        assert processing_seconds(created.json()["processingTime"]) >= 0
+        items = http.get(PRODUCTS, params={"search": "HTTP-", "sort": "createdAt"}).json(parse_float=Decimal)["items"]
+        assert {item["sku"] for item in items} == {"HTTP-1", "HTTP-2"}
+        assert [UUID(item["id"]) for item in items] == sorted(UUID(item["id"]) for item in items)
         for item in items:
             assert http.get(f"{PRODUCTS}/{item['id']}").json(parse_float=Decimal) == item
         headers = {"Content-Type": "application/json"}
@@ -1129,9 +1194,12 @@ def test_running_server_creates_products_over_http(database, app_servers, payloa
             rejected = http.post(PRODUCTS, content=raw, headers=headers)
             assert rejected.status_code == 400, rejected.text
             assert detail in rejected.json()["detail"]
-        conflict = http.post(PRODUCTS, json=[payload | {"sku": "http-3"}, payload | {"sku": "HTTP-2"}])
-        assert (conflict.status_code, conflict.json()["skus"]) == (409, ["HTTP-2"])
-        assert http.get(PRODUCTS, params={"size": 1}).json()["totalItems"] == 117
+        partial = http.post(PRODUCTS, json=[payload | {"sku": "http-3"}, payload | {"sku": "HTTP-2"}])
+        assert partial.status_code == 201, partial.text
+        assert (partial.json()["createdProducts"], partial.json()["rejectedProducts"]) == (["HTTP-3"], ["HTTP-2"])
+        conflict = http.post(PRODUCTS, json=[payload | {"sku": "HTTP-2"}])
+        assert (conflict.status_code, conflict.json()["rejectedProducts"]) == (409, ["HTTP-2"])
+        assert http.get(PRODUCTS, params={"size": 1}).json()["totalItems"] == 118
 
         # 10,000 products in one request, well within a 30-second timeout as gateways
         # commonly apply; a slower response fails with httpx.ReadTimeout.
@@ -1139,9 +1207,11 @@ def test_running_server_creates_products_over_http(database, app_servers, payloa
         bulk = http.post(PRODUCTS, json=varied_products(payload, 10_000, "HTTP-BULK"), timeout=30)
         elapsed = time.monotonic() - started
         assert bulk.status_code == 201, bulk.text
-        assert len(bulk.json()) == 10_000
+        assert bulk.json()["createdCount"] == 10_000
         assert elapsed < 30
-        assert http.get(PRODUCTS, params={"size": 1}).json()["totalItems"] == 10_117
+        # The server's processing time is part of what the client waited for.
+        assert 0 < processing_seconds(bulk.json()["processingTime"]) <= elapsed + 0.005
+        assert http.get(PRODUCTS, params={"size": 1}).json()["totalItems"] == 10_118
 
 
 def test_running_server_soft_deletes_over_http(database, app_servers):
@@ -1168,3 +1238,4 @@ def test_running_server_soft_deletes_over_http(database, app_servers):
             "SELECT status, deleted_at IS NOT NULL FROM products WHERE id = ANY(:ids)"
         ), {"ids": [UUID(product_id) for product_id in ids]}).all()
     assert stored == [("DELETED", True)] * 2
+

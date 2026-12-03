@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-7AB4635EF2AF-0501",
+    "name": "Black Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 20.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0502",
+    "name": "Ivory Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 21.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0503",
+    "name": "Navy Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 22.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0504",
+    "name": "Olive Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 23.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0505",
+    "name": "Slate Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 24.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0506",
+    "name": "Coral Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 25.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0507",
+    "name": "Sky Blue Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 26.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0508",
+    "name": "Tan Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 27.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0509",
+    "name": "Amber Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 28.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0510",
+    "name": "Violet Sewing Kit - Standard - Series 4",
+    "description": "Standard sewing kit in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 29.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0511",
+    "name": "Black Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 30.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0512",
+    "name": "Ivory Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 31.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0513",
+    "name": "Navy Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 32.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0514",
+    "name": "Olive Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 33.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0515",
+    "name": "Slate Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 34.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0516",
+    "name": "Coral Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 35.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0517",
+    "name": "Sky Blue Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 36.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0518",
+    "name": "Tan Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 37.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0519",
+    "name": "Amber Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 38.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0520",
+    "name": "Violet Sewing Kit - Premium - Series 4",
+    "description": "Premium sewing kit in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 39.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0521",
+    "name": "Black Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 22.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0522",
+    "name": "Ivory Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 24.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0523",
+    "name": "Navy Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 25.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0524",
+    "name": "Olive Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 26.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0525",
+    "name": "Slate Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 27.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0526",
+    "name": "Coral Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 28.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0527",
+    "name": "Sky Blue Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 29.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0528",
+    "name": "Tan Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 30.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0529",
+    "name": "Amber Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 31.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0530",
+    "name": "Violet Thread Organizer - Standard - Series 4",
+    "description": "Standard thread organizer in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 32.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0531",
+    "name": "Black Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 33.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0532",
+    "name": "Ivory Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 34.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0533",
+    "name": "Navy Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 35.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0534",
+    "name": "Olive Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 36.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0535",
+    "name": "Slate Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 37.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0536",
+    "name": "Coral Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 38.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0537",
+    "name": "Sky Blue Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 39.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0538",
+    "name": "Tan Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 40.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0539",
+    "name": "Amber Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 41.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0540",
+    "name": "Violet Thread Organizer - Premium - Series 4",
+    "description": "Premium thread organizer in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 42.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0541",
+    "name": "Black Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 25.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0542",
+    "name": "Ivory Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 26.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0543",
+    "name": "Navy Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 28.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0544",
+    "name": "Olive Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 29.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0545",
+    "name": "Slate Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 30.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0546",
+    "name": "Coral Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 31.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0547",
+    "name": "Sky Blue Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 32.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0548",
+    "name": "Tan Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 33.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0549",
+    "name": "Amber Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 34.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0550",
+    "name": "Violet Pin Cushion - Standard - Series 4",
+    "description": "Standard pin cushion in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 35.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0551",
+    "name": "Black Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 36.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0552",
+    "name": "Ivory Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 37.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0553",
+    "name": "Navy Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 38.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0554",
+    "name": "Olive Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 39.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0555",
+    "name": "Slate Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 40.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0556",
+    "name": "Coral Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 41.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0557",
+    "name": "Sky Blue Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 42.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0558",
+    "name": "Tan Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 43.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0559",
+    "name": "Amber Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 44.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0560",
+    "name": "Violet Pin Cushion - Premium - Series 4",
+    "description": "Premium pin cushion in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 45.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0561",
+    "name": "Black Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 28.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0562",
+    "name": "Ivory Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 29.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0563",
+    "name": "Navy Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 30.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0564",
+    "name": "Olive Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 32.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0565",
+    "name": "Slate Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 33.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0566",
+    "name": "Coral Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 34.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0567",
+    "name": "Sky Blue Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 35.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0568",
+    "name": "Tan Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 36.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0569",
+    "name": "Amber Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 37.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0570",
+    "name": "Violet Fabric Scissors - Standard - Series 4",
+    "description": "Standard fabric scissors in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 38.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0571",
+    "name": "Black Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 39.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0572",
+    "name": "Ivory Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 40.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0573",
+    "name": "Navy Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 41.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0574",
+    "name": "Olive Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 42.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0575",
+    "name": "Slate Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 43.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0576",
+    "name": "Coral Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 44.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0577",
+    "name": "Sky Blue Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 45.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0578",
+    "name": "Tan Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 46.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0579",
+    "name": "Amber Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 47.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0580",
+    "name": "Violet Fabric Scissors - Premium - Series 4",
+    "description": "Premium fabric scissors in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 48.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0581",
+    "name": "Black Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 31.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0582",
+    "name": "Ivory Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 32.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0583",
+    "name": "Navy Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 33.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0584",
+    "name": "Olive Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 34.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0585",
+    "name": "Slate Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 36.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0586",
+    "name": "Coral Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 37.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0587",
+    "name": "Sky Blue Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 38.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0588",
+    "name": "Tan Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 39.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0589",
+    "name": "Amber Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 40.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0590",
+    "name": "Violet Measuring Tape - Standard - Series 4",
+    "description": "Standard measuring tape in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 41.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Standard",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0591",
+    "name": "Black Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in black for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 42.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Black",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0592",
+    "name": "Ivory Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in ivory for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 43.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ivory",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0593",
+    "name": "Navy Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in navy for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 44.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Navy",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0594",
+    "name": "Olive Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in olive for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 45.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Olive",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0595",
+    "name": "Slate Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in slate for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 46.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Slate",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0596",
+    "name": "Coral Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in coral for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 47.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Coral",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0597",
+    "name": "Sky Blue Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in sky blue for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 48.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0598",
+    "name": "Tan Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in tan for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 49.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Tan",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0599",
+    "name": "Amber Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in amber for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 50.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Amber",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  },
+  {
+    "sku": "NEW-7AB4635EF2AF-0600",
+    "name": "Violet Measuring Tape - Premium - Series 4",
+    "description": "Premium measuring tape in violet for everyday use.",
+    "category": "Sewing",
+    "price": {
+      "amount": 51.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Violet",
+      "edition": "Premium",
+      "collection": "Essentials Series 4"
+    }
+  }
+]

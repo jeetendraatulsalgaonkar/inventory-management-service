@@ -1,4 +1,5 @@
 import os
+import re
 import socket
 import subprocess
 import sys
@@ -232,20 +233,27 @@ class FakeSession:
     """In-memory stand-in for the SQLAlchemy Session used by the service layer.
 
     It supports the calls the services make (begin, add, add_all, connection, scalar,
-    scalars, and COPY through the driver cursor of ``connection()``), records them in
-    ``events`` in call order, and returns queued ``results``; a queued exception is
-    raised instead. ``copied`` holds the rows of every COPY whose transaction committed. This lets unit
-    tests check service logic and the statements it issues without PostgreSQL.
-    ``commit_error`` fails the next commit only, as a failed transaction does; later
-    transactions of the session commit normally.
+    and scalars, and execute, COPY, and fetchall on the driver cursor of
+    ``connection()``), records them in ``events`` in call order, and returns queued
+    ``results``; a queued exception is raised instead. This lets unit tests check
+    service logic and the statements it issues without PostgreSQL.
+
+    Create stages rows with COPY and moves them with INSERT ... ON CONFLICT DO NOTHING
+    RETURNING sku. The fake models that: the INSERT skips the staged rows whose SKU is
+    in ``stored_skus`` and returns the others, which ``copied`` holds once their
+    transaction commits. ``commit_error`` fails the next commit only, as a failed
+    transaction does; later transactions of the session commit normally.
     """
 
     def __init__(self, *results):
         self.results = list(results)
         self.events = []
         self.added = []
-        self.copied = []
-        self.pending_rows = []          # copied in the current transaction, not yet committed
+        self.copied = []                # rows stored by committed INSERTs
+        self.stored_skus = set()        # SKUs of stored products, for ON CONFLICT
+        self.staged_rows = []           # rows COPY wrote to the staging table
+        self.pending_rows = []          # inserted in the current transaction, not yet committed
+        self.fetched = []
         self.commit_error = None
         self.in_transaction = False
 
@@ -261,6 +269,7 @@ class FakeSession:
                 self.events.append(("rollback",))
                 raise error
             self.copied += self.pending_rows
+            self.stored_skus |= {row[1] for row in self.pending_rows}
             # A real flush assigns the initial optimistic-locking version.
             for instance in self.added:
                 if instance.version is None:
@@ -268,7 +277,7 @@ class FakeSession:
             self.events.append(("commit",))
         finally:
             self.in_transaction = False
-            self.pending_rows = []
+            self.staged_rows, self.pending_rows = [], []
 
     def add(self, instance):
         assert self.in_transaction, "add() must run inside a transaction"
@@ -283,14 +292,31 @@ class FakeSession:
         assert self.in_transaction, "connection() must run inside a transaction"
         self.events.append(("connection", execution_options or {}))
         # session.connection().connection.cursor() is the driver cursor.
-        return SimpleNamespace(connection=SimpleNamespace(cursor=lambda: SimpleNamespace(copy=self.copy)))
+        cursor = SimpleNamespace(copy=self.copy, execute=self.execute, fetchall=self.fetchall)
+        return SimpleNamespace(connection=SimpleNamespace(cursor=lambda: cursor))
+
+    def execute(self, statement):
+        assert self.in_transaction, "statements must run inside a transaction"
+        self.events.append(("execute", statement))
+        if statement.startswith("INSERT"):
+            # ON CONFLICT DO NOTHING: rows whose SKU is stored are skipped; RETURNING sku.
+            inserted = [row for row in self.staged_rows if row[1] not in self.stored_skus]
+            self.pending_rows += inserted
+            self.fetched = [(row[1],) for row in inserted]
+
+    def fetchall(self):
+        fetched, self.fetched = self.fetched, []
+        return fetched
 
     @contextmanager
     def copy(self, statement):
         assert self.in_transaction, "COPY must run inside a transaction"
         rows = []
-        yield SimpleNamespace(write_row=lambda row: rows.append(tuple(row)))
-        self.pending_rows += rows
+        yield SimpleNamespace(
+            write_row=lambda row: rows.append(tuple(row)),
+            set_types=lambda types: self.events.append(("copy-types", tuple(types))),
+        )
+        self.staged_rows += rows
         self.events.append(("copy", statement, rows))
 
     def next_result(self):
@@ -312,6 +338,29 @@ class FakeSession:
     @property
     def statements(self):
         return [event[1] for event in self.events if event[0] in ("scalar", "scalars")]
+
+
+def processing_seconds(text):
+    """Parse a create response's processingTime back into seconds.
+
+    The format is "12.47 seconds" under a minute and "2 minutes, 5 seconds" from a
+    minute on, with singular units for 1. Anything else fails the test.
+    """
+    if match := re.fullmatch(r"([0-9]+\.[0-9]{2}) seconds", text):
+        seconds = float(match[1])
+        assert seconds < 60, f"{text!r} should be given in minutes and seconds"
+        return seconds
+    match = re.fullmatch(r"([0-9]+) (minutes?), ([0-9]+) (seconds?)", text)
+    assert match, f"{text!r} is not a processing time"
+    minutes, minute_unit, rest, second_unit = int(match[1]), match[2], int(match[3]), match[4]
+    assert minutes >= 1 and rest < 60, text
+    assert (minute_unit == "minute") == (minutes == 1) and (second_unit == "second") == (rest == 1), text
+    return minutes * 60 + rest
+
+
+@pytest.fixture(name="processing_seconds")
+def processing_seconds_fixture():
+    return processing_seconds
 
 
 @pytest.fixture

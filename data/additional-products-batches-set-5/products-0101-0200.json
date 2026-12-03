@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0101",
+    "name": "Graphite Tea Infuser - Standard",
+    "description": "Standard tea infuser in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 11.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0102",
+    "name": "Cream Tea Infuser - Standard",
+    "description": "Standard tea infuser in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 11.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0103",
+    "name": "Ocean Blue Tea Infuser - Standard",
+    "description": "Standard tea infuser in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 12.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0104",
+    "name": "Forest Green Tea Infuser - Standard",
+    "description": "Standard tea infuser in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 13.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0105",
+    "name": "Stone Tea Infuser - Standard",
+    "description": "Standard tea infuser in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 14.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0106",
+    "name": "Terracotta Tea Infuser - Standard",
+    "description": "Standard tea infuser in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 15.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0107",
+    "name": "Sky Blue Tea Infuser - Standard",
+    "description": "Standard tea infuser in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 16.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0108",
+    "name": "Camel Tea Infuser - Standard",
+    "description": "Standard tea infuser in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 17.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0109",
+    "name": "Mustard Tea Infuser - Standard",
+    "description": "Standard tea infuser in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 17.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0110",
+    "name": "Plum Tea Infuser - Standard",
+    "description": "Standard tea infuser in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 18.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0111",
+    "name": "Graphite Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 19.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0112",
+    "name": "Cream Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 20.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0113",
+    "name": "Ocean Blue Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 21.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0114",
+    "name": "Forest Green Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 22.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0115",
+    "name": "Stone Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 23.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0116",
+    "name": "Terracotta Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 23.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0117",
+    "name": "Sky Blue Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 24.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0118",
+    "name": "Camel Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 25.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0119",
+    "name": "Mustard Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 26.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0120",
+    "name": "Plum Tea Infuser - Deluxe",
+    "description": "Deluxe tea infuser in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 27.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0121",
+    "name": "Graphite Tea Caddy - Standard",
+    "description": "Standard tea caddy in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 13.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0122",
+    "name": "Cream Tea Caddy - Standard",
+    "description": "Standard tea caddy in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 14.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0123",
+    "name": "Ocean Blue Tea Caddy - Standard",
+    "description": "Standard tea caddy in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 15.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0124",
+    "name": "Forest Green Tea Caddy - Standard",
+    "description": "Standard tea caddy in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 16.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0125",
+    "name": "Stone Tea Caddy - Standard",
+    "description": "Standard tea caddy in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 17.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0126",
+    "name": "Terracotta Tea Caddy - Standard",
+    "description": "Standard tea caddy in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 18.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0127",
+    "name": "Sky Blue Tea Caddy - Standard",
+    "description": "Standard tea caddy in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 18.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0128",
+    "name": "Camel Tea Caddy - Standard",
+    "description": "Standard tea caddy in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 19.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0129",
+    "name": "Mustard Tea Caddy - Standard",
+    "description": "Standard tea caddy in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 20.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0130",
+    "name": "Plum Tea Caddy - Standard",
+    "description": "Standard tea caddy in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 21.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0131",
+    "name": "Graphite Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 22.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0132",
+    "name": "Cream Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 23.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0133",
+    "name": "Ocean Blue Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 24.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0134",
+    "name": "Forest Green Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 24.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0135",
+    "name": "Stone Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 25.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0136",
+    "name": "Terracotta Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 26.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0137",
+    "name": "Sky Blue Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 27.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0138",
+    "name": "Camel Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 28.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0139",
+    "name": "Mustard Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 29.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0140",
+    "name": "Plum Tea Caddy - Deluxe",
+    "description": "Deluxe tea caddy in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 30.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0141",
+    "name": "Graphite Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 16.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0142",
+    "name": "Cream Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 17.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0143",
+    "name": "Ocean Blue Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 18.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0144",
+    "name": "Forest Green Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 19.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0145",
+    "name": "Stone Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 20.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0146",
+    "name": "Terracotta Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 20.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0147",
+    "name": "Sky Blue Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 21.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0148",
+    "name": "Camel Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 22.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0149",
+    "name": "Mustard Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 23.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0150",
+    "name": "Plum Teapot Trivet - Standard",
+    "description": "Standard teapot trivet in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 24.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0151",
+    "name": "Graphite Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 25.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0152",
+    "name": "Cream Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 25.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0153",
+    "name": "Ocean Blue Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 26.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0154",
+    "name": "Forest Green Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 27.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0155",
+    "name": "Stone Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 28.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0156",
+    "name": "Terracotta Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 29.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0157",
+    "name": "Sky Blue Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 30.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0158",
+    "name": "Camel Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 31.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0159",
+    "name": "Mustard Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 31.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0160",
+    "name": "Plum Teapot Trivet - Deluxe",
+    "description": "Deluxe teapot trivet in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 32.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0161",
+    "name": "Graphite Tea Strainer - Standard",
+    "description": "Standard tea strainer in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 19.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0162",
+    "name": "Cream Tea Strainer - Standard",
+    "description": "Standard tea strainer in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 20.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0163",
+    "name": "Ocean Blue Tea Strainer - Standard",
+    "description": "Standard tea strainer in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 21.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0164",
+    "name": "Forest Green Tea Strainer - Standard",
+    "description": "Standard tea strainer in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 21.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0165",
+    "name": "Stone Tea Strainer - Standard",
+    "description": "Standard tea strainer in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 22.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0166",
+    "name": "Terracotta Tea Strainer - Standard",
+    "description": "Standard tea strainer in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 23.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0167",
+    "name": "Sky Blue Tea Strainer - Standard",
+    "description": "Standard tea strainer in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 24.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0168",
+    "name": "Camel Tea Strainer - Standard",
+    "description": "Standard tea strainer in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 25.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0169",
+    "name": "Mustard Tea Strainer - Standard",
+    "description": "Standard tea strainer in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 26.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0170",
+    "name": "Plum Tea Strainer - Standard",
+    "description": "Standard tea strainer in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 27.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0171",
+    "name": "Graphite Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 27.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0172",
+    "name": "Cream Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 28.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0173",
+    "name": "Ocean Blue Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 29.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0174",
+    "name": "Forest Green Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 30.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0175",
+    "name": "Stone Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 31.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0176",
+    "name": "Terracotta Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 32.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0177",
+    "name": "Sky Blue Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 32.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0178",
+    "name": "Camel Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 33.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0179",
+    "name": "Mustard Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 34.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0180",
+    "name": "Plum Tea Strainer - Deluxe",
+    "description": "Deluxe tea strainer in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 35.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0181",
+    "name": "Graphite Tea Scoop - Standard",
+    "description": "Standard tea scoop in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 22.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0182",
+    "name": "Cream Tea Scoop - Standard",
+    "description": "Standard tea scoop in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 22.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0183",
+    "name": "Ocean Blue Tea Scoop - Standard",
+    "description": "Standard tea scoop in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 23.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0184",
+    "name": "Forest Green Tea Scoop - Standard",
+    "description": "Standard tea scoop in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 24.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0185",
+    "name": "Stone Tea Scoop - Standard",
+    "description": "Standard tea scoop in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 25.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0186",
+    "name": "Terracotta Tea Scoop - Standard",
+    "description": "Standard tea scoop in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 26.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0187",
+    "name": "Sky Blue Tea Scoop - Standard",
+    "description": "Standard tea scoop in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 27.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0188",
+    "name": "Camel Tea Scoop - Standard",
+    "description": "Standard tea scoop in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 28.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0189",
+    "name": "Mustard Tea Scoop - Standard",
+    "description": "Standard tea scoop in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 28.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0190",
+    "name": "Plum Tea Scoop - Standard",
+    "description": "Standard tea scoop in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 29.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0191",
+    "name": "Graphite Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in graphite for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 30.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0192",
+    "name": "Cream Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in cream for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 31.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0193",
+    "name": "Ocean Blue Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in ocean blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 32.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0194",
+    "name": "Forest Green Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in forest green for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 33.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0195",
+    "name": "Stone Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in stone for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 34.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0196",
+    "name": "Terracotta Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in terracotta for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 34.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0197",
+    "name": "Sky Blue Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in sky blue for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 35.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0198",
+    "name": "Camel Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in camel for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 36.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0199",
+    "name": "Mustard Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in mustard for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 37.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0200",
+    "name": "Plum Tea Scoop - Deluxe",
+    "description": "Deluxe tea scoop in plum for everyday use.",
+    "category": "Tea Accessories",
+    "price": {
+      "amount": 38.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]

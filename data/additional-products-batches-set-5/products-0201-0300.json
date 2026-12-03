@@ -1,0 +1,1602 @@
+[
+  {
+    "sku": "NEW-0884C1CF6E0E-0201",
+    "name": "Graphite Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 13.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0202",
+    "name": "Cream Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 13.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0203",
+    "name": "Ocean Blue Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 14.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0204",
+    "name": "Forest Green Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 15.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0205",
+    "name": "Stone Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 16.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0206",
+    "name": "Terracotta Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 17.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0207",
+    "name": "Sky Blue Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 18.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0208",
+    "name": "Camel Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 19.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0209",
+    "name": "Mustard Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 19.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0210",
+    "name": "Plum Umbrella Holder - Standard",
+    "description": "Standard umbrella holder in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 20.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0211",
+    "name": "Graphite Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 21.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0212",
+    "name": "Cream Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 22.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0213",
+    "name": "Ocean Blue Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 23.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0214",
+    "name": "Forest Green Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 24.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0215",
+    "name": "Stone Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 24.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0216",
+    "name": "Terracotta Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 25.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0217",
+    "name": "Sky Blue Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 26.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0218",
+    "name": "Camel Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 27.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0219",
+    "name": "Mustard Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 28.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0220",
+    "name": "Plum Umbrella Holder - Deluxe",
+    "description": "Deluxe umbrella holder in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 29.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0221",
+    "name": "Graphite Key Bowl - Standard",
+    "description": "Standard key bowl in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 15.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0222",
+    "name": "Cream Key Bowl - Standard",
+    "description": "Standard key bowl in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 16.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0223",
+    "name": "Ocean Blue Key Bowl - Standard",
+    "description": "Standard key bowl in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 17.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0224",
+    "name": "Forest Green Key Bowl - Standard",
+    "description": "Standard key bowl in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 18.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0225",
+    "name": "Stone Key Bowl - Standard",
+    "description": "Standard key bowl in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 19.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0226",
+    "name": "Terracotta Key Bowl - Standard",
+    "description": "Standard key bowl in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 20.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0227",
+    "name": "Sky Blue Key Bowl - Standard",
+    "description": "Standard key bowl in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 20.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0228",
+    "name": "Camel Key Bowl - Standard",
+    "description": "Standard key bowl in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 21.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0229",
+    "name": "Mustard Key Bowl - Standard",
+    "description": "Standard key bowl in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 22.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0230",
+    "name": "Plum Key Bowl - Standard",
+    "description": "Standard key bowl in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 23.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0231",
+    "name": "Graphite Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 24.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0232",
+    "name": "Cream Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 25.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0233",
+    "name": "Ocean Blue Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 26.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0234",
+    "name": "Forest Green Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 26.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0235",
+    "name": "Stone Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 27.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0236",
+    "name": "Terracotta Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 28.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0237",
+    "name": "Sky Blue Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 29.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0238",
+    "name": "Camel Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 30.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0239",
+    "name": "Mustard Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 31.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0240",
+    "name": "Plum Key Bowl - Deluxe",
+    "description": "Deluxe key bowl in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 31.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0241",
+    "name": "Graphite Door Mat - Standard",
+    "description": "Standard door mat in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 18.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0242",
+    "name": "Cream Door Mat - Standard",
+    "description": "Standard door mat in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 19.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0243",
+    "name": "Ocean Blue Door Mat - Standard",
+    "description": "Standard door mat in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 20.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0244",
+    "name": "Forest Green Door Mat - Standard",
+    "description": "Standard door mat in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 21.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0245",
+    "name": "Stone Door Mat - Standard",
+    "description": "Standard door mat in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 21.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0246",
+    "name": "Terracotta Door Mat - Standard",
+    "description": "Standard door mat in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 22.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0247",
+    "name": "Sky Blue Door Mat - Standard",
+    "description": "Standard door mat in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 23.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0248",
+    "name": "Camel Door Mat - Standard",
+    "description": "Standard door mat in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 24.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0249",
+    "name": "Mustard Door Mat - Standard",
+    "description": "Standard door mat in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 25.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0250",
+    "name": "Plum Door Mat - Standard",
+    "description": "Standard door mat in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 26.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0251",
+    "name": "Graphite Door Mat - Deluxe",
+    "description": "Deluxe door mat in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 27.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0252",
+    "name": "Cream Door Mat - Deluxe",
+    "description": "Deluxe door mat in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 27.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0253",
+    "name": "Ocean Blue Door Mat - Deluxe",
+    "description": "Deluxe door mat in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 28.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0254",
+    "name": "Forest Green Door Mat - Deluxe",
+    "description": "Deluxe door mat in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 29.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0255",
+    "name": "Stone Door Mat - Deluxe",
+    "description": "Deluxe door mat in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 30.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0256",
+    "name": "Terracotta Door Mat - Deluxe",
+    "description": "Deluxe door mat in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 31.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0257",
+    "name": "Sky Blue Door Mat - Deluxe",
+    "description": "Deluxe door mat in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 32.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0258",
+    "name": "Camel Door Mat - Deluxe",
+    "description": "Deluxe door mat in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 33.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0259",
+    "name": "Mustard Door Mat - Deluxe",
+    "description": "Deluxe door mat in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 33.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0260",
+    "name": "Plum Door Mat - Deluxe",
+    "description": "Deluxe door mat in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 34.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0261",
+    "name": "Graphite Wall Pocket - Standard",
+    "description": "Standard wall pocket in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 21.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0262",
+    "name": "Cream Wall Pocket - Standard",
+    "description": "Standard wall pocket in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 22.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0263",
+    "name": "Ocean Blue Wall Pocket - Standard",
+    "description": "Standard wall pocket in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 23.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0264",
+    "name": "Forest Green Wall Pocket - Standard",
+    "description": "Standard wall pocket in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 23.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0265",
+    "name": "Stone Wall Pocket - Standard",
+    "description": "Standard wall pocket in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 24.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0266",
+    "name": "Terracotta Wall Pocket - Standard",
+    "description": "Standard wall pocket in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 25.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0267",
+    "name": "Sky Blue Wall Pocket - Standard",
+    "description": "Standard wall pocket in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 26.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0268",
+    "name": "Camel Wall Pocket - Standard",
+    "description": "Standard wall pocket in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 27.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0269",
+    "name": "Mustard Wall Pocket - Standard",
+    "description": "Standard wall pocket in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 28.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0270",
+    "name": "Plum Wall Pocket - Standard",
+    "description": "Standard wall pocket in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 28.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0271",
+    "name": "Graphite Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 29.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0272",
+    "name": "Cream Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 30.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0273",
+    "name": "Ocean Blue Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 31.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0274",
+    "name": "Forest Green Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 32.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0275",
+    "name": "Stone Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 33.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0276",
+    "name": "Terracotta Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 34.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0277",
+    "name": "Sky Blue Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 34.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0278",
+    "name": "Camel Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 35.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0279",
+    "name": "Mustard Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 36.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0280",
+    "name": "Plum Wall Pocket - Deluxe",
+    "description": "Deluxe wall pocket in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 37.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0281",
+    "name": "Graphite Shoe Tray - Standard",
+    "description": "Standard shoe tray in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 24.09,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0282",
+    "name": "Cream Shoe Tray - Standard",
+    "description": "Standard shoe tray in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 24.94,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0283",
+    "name": "Ocean Blue Shoe Tray - Standard",
+    "description": "Standard shoe tray in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 25.79,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0284",
+    "name": "Forest Green Shoe Tray - Standard",
+    "description": "Standard shoe tray in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 26.64,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0285",
+    "name": "Stone Shoe Tray - Standard",
+    "description": "Standard shoe tray in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 27.49,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0286",
+    "name": "Terracotta Shoe Tray - Standard",
+    "description": "Standard shoe tray in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 28.34,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0287",
+    "name": "Sky Blue Shoe Tray - Standard",
+    "description": "Standard shoe tray in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 29.19,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0288",
+    "name": "Camel Shoe Tray - Standard",
+    "description": "Standard shoe tray in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 30.04,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0289",
+    "name": "Mustard Shoe Tray - Standard",
+    "description": "Standard shoe tray in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 30.89,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0290",
+    "name": "Plum Shoe Tray - Standard",
+    "description": "Standard shoe tray in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 31.74,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Standard",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0291",
+    "name": "Graphite Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in graphite for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 32.59,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Graphite",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0292",
+    "name": "Cream Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in cream for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 33.44,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Cream",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0293",
+    "name": "Ocean Blue Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in ocean blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 34.29,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Ocean Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0294",
+    "name": "Forest Green Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in forest green for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 35.14,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Forest Green",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0295",
+    "name": "Stone Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in stone for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 35.99,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Stone",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0296",
+    "name": "Terracotta Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in terracotta for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 36.84,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Terracotta",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0297",
+    "name": "Sky Blue Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in sky blue for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 37.69,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Sky Blue",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0298",
+    "name": "Camel Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in camel for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 38.54,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Camel",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0299",
+    "name": "Mustard Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in mustard for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 39.39,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Mustard",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  },
+  {
+    "sku": "NEW-0884C1CF6E0E-0300",
+    "name": "Plum Shoe Tray - Deluxe",
+    "description": "Deluxe shoe tray in plum for everyday use.",
+    "category": "Entryway",
+    "price": {
+      "amount": 40.24,
+      "currency": "EUR"
+    },
+    "unitOfMeasure": "PIECE",
+    "attributes": {
+      "color": "Plum",
+      "edition": "Deluxe",
+      "collection": "Everyday Collection 5"
+    }
+  }
+]
